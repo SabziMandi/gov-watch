@@ -1,22 +1,22 @@
 [
   {
-    "ts": "2026-11-05T13:51:52+00:00",
+    "ts": "2026-11-06T04:44:32+00:00",
     "slug": "mea",
     "name": "Ministry of External Affairs",
     "url": "https://www.mea.gov.in/",
     "type": "error",
-    "detail": "Error: Page.goto: net::ERR_NETWORK_IO_SUSPENDED at https://www.mea.gov.in/\nCall log:\n  - navigating to \"https://www.mea.gov.in/\", waiting until \"domcontentloaded\"\n"
+    "detail": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.mea.gov.in/\nCall log:\n  - navigating to \"https://www.mea.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T13:55:27+00:00",
+    "ts": "2026-11-06T04:44:45+00:00",
     "slug": "agriculture",
     "name": "Agriculture and Farmers Welfare",
     "url": "https://agriwelfare.gov.in/",
     "type": "error",
-    "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://agriwelfare.gov.in/\", waiting until \"domcontentloaded\"\n"
+    "detail": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://agriwelfare.gov.in/\nCall log:\n  - navigating to \"https://agriwelfare.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T13:56:26+00:00",
+    "ts": "2026-11-06T04:52:31+00:00",
     "slug": "mca",
     "name": "Corporate Affairs",
     "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
@@ -24,31 +24,31 @@
     "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.mca.gov.in/content/mca/global/en/home.html\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T14:03:39+00:00",
+    "ts": "2026-11-06T04:52:42+00:00",
     "slug": "defence",
     "name": "Defence",
     "url": "https://www.mod.gov.in/",
     "type": "error",
-    "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.mod.gov.in/\", waiting until \"domcontentloaded\"\n"
+    "detail": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.mod.gov.in/\nCall log:\n  - navigating to \"https://www.mod.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T14:19:40+00:00",
+    "ts": "2026-11-06T04:52:55+00:00",
     "slug": "earth-sciences",
     "name": "Earth Sciences",
     "url": "https://www.moes.gov.in/",
     "type": "error",
-    "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.moes.gov.in/\", waiting until \"domcontentloaded\"\n"
+    "detail": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.moes.gov.in/\nCall log:\n  - navigating to \"https://www.moes.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T14:36:13+00:00",
+    "ts": "2026-11-06T04:53:07+00:00",
     "slug": "meity",
     "name": "Electronics and IT",
     "url": "https://www.meity.gov.in/",
     "type": "error",
-    "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.meity.gov.in/\", waiting until \"domcontentloaded\"\n"
+    "detail": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.meity.gov.in/\nCall log:\n  - navigating to \"https://www.meity.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T14:46:46+00:00",
+    "ts": "2026-11-06T05:24:00+00:00",
     "slug": "labour",
     "name": "Labour and Employment",
     "url": "https://www.labour.gov.in/",
@@ -56,15 +56,15 @@
     "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.labour.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T14:47:00+00:00",
+    "ts": "2026-11-06T05:39:42+00:00",
     "slug": "msme",
     "name": "MSME",
     "url": "https://www.msme.gov.in/",
     "type": "error",
-    "detail": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.msme.gov.in/\nCall log:\n  - navigating to \"https://www.msme.gov.in/\", waiting until \"domcontentloaded\"\n"
+    "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.msme.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T15:04:08+00:00",
+    "ts": "2026-11-06T05:57:39+00:00",
     "slug": "jal-shakti-dowr",
     "name": "Jal Shakti \u2014 water resources",
     "url": "https://www.jalshakti-dowr.gov.in/",
@@ -72,7 +72,7 @@
     "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.jalshakti-dowr.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T15:19:50+00:00",
+    "ts": "2026-11-06T06:05:37+00:00",
     "slug": "power",
     "name": "Power",
     "url": "https://www.powermin.gov.in/",
@@ -80,15 +80,15 @@
     "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.powermin.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T15:36:48+00:00",
+    "ts": "2026-11-06T06:05:47+00:00",
     "slug": "railways",
     "name": "Indian Railways",
     "url": "https://www.indianrailways.gov.in/",
     "type": "error",
-    "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.indianrailways.gov.in/\", waiting until \"domcontentloaded\"\n"
+    "detail": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.indianrailways.gov.in/\nCall log:\n  - navigating to \"https://www.indianrailways.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T16:10:21+00:00",
+    "ts": "2026-11-06T06:09:32+00:00",
     "slug": "msde",
     "name": "Skill Development and Entrepreneurship",
     "url": "https://www.msde.gov.in/",
@@ -96,7 +96,7 @@
     "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.msde.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T16:42:05+00:00",
+    "ts": "2026-11-06T06:20:44+00:00",
     "slug": "tourism",
     "name": "Tourism",
     "url": "https://www.tourism.gov.in/",
@@ -104,7 +104,7 @@
     "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.tourism.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T16:53:23+00:00",
+    "ts": "2026-11-06T06:21:30+00:00",
     "slug": "textiles",
     "name": "Textiles",
     "url": "https://www.texmin.gov.in/",
@@ -112,27 +112,77 @@
     "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.texmin.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-05T17:08:47+00:00",
+    "ts": "2026-11-06T06:22:09+00:00",
     "slug": "cbi",
     "name": "Central Bureau of Investigation",
     "url": "https://cbi.gov.in/",
-    "type": "error",
-    "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cbi.gov.in/\", waiting until \"domcontentloaded\"\n"
+    "notes": "",
+    "type": "change",
+    "added": 9,
+    "removed": 8,
+    "sample_added": [
+      "05-11-2026",
+      "CBI Arrests Absconding accused in Bank Fraud Case after 18 Years",
+      "05-11-2026",
+      "Three Accused sentenced to Three Years Imprisonment for illegally selling Leopard Skin",
+      "04-11-2026",
+      "CBI COORDINATES RETURN OF WANTED FUGITIVE OF DELHI POLICE, SAJEER PALLI MOOPPAM, FROM UAE",
+      "04-11-2026",
+      "Inauguration of ITEC Course on \u201cInvestigation of Anti-Corruption Cases and Asset Recovery\u201d at CBI Academy",
+      "CBI Arrests Office Assistant and Accomplice in Rs. 10.24 Crore Greater Noida PNB Fraud Case"
+    ],
+    "sample_removed": [
+      "CBI CONDUCTS SEARCHES IN BANK FRAUD CASE AGAINST M/s AAJ KA ANAND PAPERS PRIVATE Ltd.",
+      "CBI Registers Bank Fraud Case of Rs. 210.13 Crore against M/s Chandra Proteco Limited and Conducts Searches",
+      "28-10-2026",
+      "CBI Arrests Income Tax Inspector while accepting Rs. 15 Lakh Bribe",
+      "28-10-2026",
+      "CBI files 22nd Chargesheet against Builder Company and its Promoter/ Director in the Homebuyers Fraud Cases",
+      "28-10-2026",
+      "CBI Court Sentences Ex-Archivist of National Archives of India, Jaipur to Three Years RI in Bribery Case"
+    ],
+    "diff": "@@ -136,4 +136,14 @@\n MORE RELEASES\n+05-11-2026\n+CBI Arrests Absconding accused in Bank Fraud Case after 18 Years\n+05-11-2026\n+Three Accused sentenced to Three Years Imprisonment for illegally selling Leopard Skin\n+04-11-2026\n+CBI COORDINATES RETURN OF WANTED FUGITIVE OF DELHI POLICE, SAJEER PALLI MOOPPAM, FROM UAE\n+04-11-2026\n+Inauguration of ITEC Course on \u201cInvestigation of Anti-Corruption Cases and Asset Recovery\u201d at CBI Academy\n 03-11-2026\n CBI Court Sentences ex-Bank of Baroda Manager to Four Years Imprisonment in Bribery Case\n+03-11-2026\n+CBI Arrests Office Assistant and Accomplice in Rs. 10.24 Crore Greater Noida PNB Fraud Case\n 02-11-2026\n@@ -146,12 +156,2 @@\n CBI CONDUCTS SEARCHES IN BANK FRAUD CASE AGAINST M/s AVAYA INDUSTRIES Ltd.\n-29-10-2026\n-CBI CONDUCTS SEARCHES IN BANK FRAUD CASE AGAINST M/s AAJ KA ANAND PAPERS PRIVATE Ltd.\n-29-10-2026\n-CBI Registers Bank Fraud Case of Rs. 210.13 Crore against M/s Chandra Proteco Limited and Conducts Searches\n-28-10-2026\n-CBI Arrests Income Tax Inspector while accepting Rs. 15 Lakh Bribe\n-28-10-2026\n-CBI files 22nd Chargesheet against Builder Company and its Promoter/ Director in the Homebuyers Fraud Cases\n-28-10-2026\n-CBI Court Sentences Ex-Archivist of National Archives of India, Jaipur to Three Years RI in Bribery Case\n MORE RELEASES"
   },
   {
-    "ts": "2026-11-05T17:26:31+00:00",
+    "ts": "2026-11-06T06:22:21+00:00",
     "slug": "cbdt",
     "name": "Income Tax Department (CBDT)",
     "url": "https://incometaxindia.gov.in/",
-    "type": "error",
-    "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://incometaxindia.gov.in/\", waiting until \"domcontentloaded\"\n"
+    "notes": "",
+    "type": "change",
+    "added": 3,
+    "removed": 2,
+    "sample_added": [
+      "Draft Recruitment (Amendment) Rules of ITI, 2026",
+      "Notification No. 140/2026 [F. No. 300196/73/2018-ITA-I] / SO 6011(E) : Corrigendum in the case of Andhra Pradesh Electricity Regulatory Commission Hyderabad",
+      "Notification No. 141/2026 [F. No. 275/17/2026-IT(B)] / SO 6016(E) : Exemption of TDS from any income in nature of dividend paid by unit of IFSC to a company being unit of IFSC engaged in leasing of aircraft"
+    ],
+    "sample_removed": [
+      "Verification of claim of Deduction/Exemptions under various sections by CPC with respect to approved/Rejected Notification issued by ITA-I Division, CBDT",
+      "Notification No. 138/2026 [F.No. 275/44/2026-IT(B)] / SO 5855(E) : Exemption from Tax Deducted/Collected at Source (TDS/TCS) to the International Rice Research Institute (IRRI)"
+    ],
+    "diff": "@@ -87,2 +87,3 @@\n Upcoming Due Dates\n+Due date for deposit of Tax deducted/collected for the month of October 2026. However, all sum deducted/collected by an office of the government shall be paid to the credit of the Central Government on the same day where tax is paid without production of challan\n Uploading of declarations received in\n@@ -90,3 +91,2 @@\n (Income-tax Rules, 2026) from the buyer in the month of October, 2026\n-Due date for deposit of Tax deducted/collected for the month of October 2026. However, all sum deducted/collected by an office of the government shall be paid to the credit of the Central Government on the same day where tax is paid without production of challan\n Diwali (Deepavali)\n@@ -173,2 +173,3 @@\n Upcoming Due Dates\n+Due date for deposit of Tax deducted/collected for the month of October 2026. However, all sum deducted/collected by an office of the government shall be paid to the credit of the Central Government on the same day where tax is paid without production of challan\n Uploading of declarations received in\n@@ -176,3 +177,2 @@\n (Income-tax Rules, 2026) from the buyer in the month of October, 2026\n-Due date for deposit of Tax deducted/collected for the month of October 2026. However, all sum deducted/collected by an office of the government shall be paid to the credit of the Central Government on the same day where tax is paid without production of challan\n Diwali (Deepavali)\n@@ -258,7 +258,7 @@\n flip\n+Draft Recruitment (Amendment) Rules of ITI, 2026\n+Notification No. 140/2026 [F. No. 300196/73/2018-ITA-I] / SO 6011(E) : Corrigendum in the case of Andhra Pradesh Electricity Regulatory Commission Hyderabad\n+Notification No. 141/2026 [F. No. 275/17/2026-IT(B)] / SO 6016(E) : Exemption of TDS from any income in nature of dividend paid by unit of IFSC to a company being unit of IFSC engaged in leasing of aircraft\n List of cases approved u/s 35(1)(ii)/(iii) of the Income Tax Act, 1961 for the period from 28.09.2026 to Till Date\n Notification No. 139/2026 [F. No. 370142/32/2026-TPL] / G.S.R. 961(E) : Amendment of the Income tax Rules, 2026 to provide conditions which a registered non profit organisation shall require to fulfil for merger under section 352(4) (Table Sl. No. 8) and 354A of the Income tax Act, 2025\n-Verification of claim of Deduction/Exemptions under various sections by CPC with respect to approved/Rejected Notification issued by ITA-I Division, CBDT\n-Notification No. 138/2026 [F.No. 275/44/2026-IT(B)] / SO 5855(E) : Exemption from Tax Deducted/Collected at Source (TDS/TCS) to the International Rice Research Institute (IRRI)\n-Candidates selected in CBDT through Stenographer Grade C & D, Examination, 2025 \u2013 Click here to submit their region preference\n What's New"
   },
   {
-    "ts": "2026-11-05T17:42:36+00:00",
+    "ts": "2026-11-06T06:22:29+00:00",
     "slug": "dgft",
     "name": "DGFT \u2014 trade notifications",
     "url": "https://www.dgft.gov.in/",
-    "type": "error",
-    "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.dgft.gov.in/\", waiting until \"domcontentloaded\"\n"
+    "notes": "",
+    "type": "change",
+    "added": 4,
+    "removed": 3,
+    "sample_added": [
+      "39/2026-27",
+      "Inviting TRQ Applications under India\u2013United Kingdom Comprehensive Economic and Trade Agreement (CETA) for Calendar Year (CY) 2027 \u2013 reg.",
+      "06/11/2026",
+      "05-11-2026"
+    ],
+    "sample_removed": [
+      "Amendments and Clarifications to the Guidelines for Support for Alternative Trade Instruments under Export Promotion Mission (EPM) \u2013 Niryat Protsahan",
+      "26/10/2026",
+      "04-11-2026"
+    ],
+    "diff": "@@ -198,2 +198,7 @@\n Trade Notices\n+39/2026-27\n+Inviting TRQ Applications under India\u2013United Kingdom Comprehensive Economic and Trade Agreement (CETA) for Calendar Year (CY) 2027 \u2013 reg.\n+06/11/2026\n+|\n+Download (Type : PDF)\n 38/2026-27\n@@ -216,6 +221,2 @@\n 30/10/2026\n-|\n-Download (Type : PDF)\n-Amendments and Clarifications to the Guidelines for Support for Alternative Trade Instruments under Export Promotion Mission (EPM) \u2013 Niryat Protsahan\n-26/10/2026\n |\n@@ -338,3 +339,3 @@\n dgftedi[at]nic[dot]in\n-04-11-2026\n+05-11-2026\n |"
   }
 ]

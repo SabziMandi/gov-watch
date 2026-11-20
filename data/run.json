@@ -1,6 +1,6 @@
 [
   {
-    "ts": "2026-11-18T04:50:18+00:00",
+    "ts": "2026-11-20T04:40:38+00:00",
     "slug": "mea",
     "name": "Ministry of External Affairs",
     "url": "https://www.mea.gov.in/",
@@ -8,15 +8,15 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.mea.gov.in/\nCall log:\n  - navigating to \"https://www.mea.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:23:02+00:00",
+    "ts": "2026-11-20T04:54:28+00:00",
     "slug": "agriculture",
     "name": "Agriculture and Farmers Welfare",
     "url": "https://agriwelfare.gov.in/",
     "type": "error",
-    "detail": "TimeoutError: BrowserType.launch: Timeout 180000ms exceeded.\nCall log:\n  - <launching> /Users/faroon01/Library/Caches/ms-playwright/chromium_headless_shell-1223/chrome-headless-shell-mac-arm64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-tim"
+    "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://agriwelfare.gov.in/\nCall log:\n  - navigating to \"https://agriwelfare.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:23:04+00:00",
+    "ts": "2026-11-20T04:54:29+00:00",
     "slug": "mca",
     "name": "Corporate Affairs",
     "url": "https://www.mca.gov.in/content/mca/global/en/home.html",
@@ -24,7 +24,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.mca.gov.in/content/mca/global/en/home.html\nCall log:\n  - navigating to \"https://www.mca.gov.in/content/mca/global/en/home.html\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:26:50+00:00",
+    "ts": "2026-11-20T04:54:30+00:00",
     "slug": "defence",
     "name": "Defence",
     "url": "https://www.mod.gov.in/",
@@ -32,7 +32,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.mod.gov.in/\nCall log:\n  - navigating to \"https://www.mod.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:26:54+00:00",
+    "ts": "2026-11-20T04:54:31+00:00",
     "slug": "earth-sciences",
     "name": "Earth Sciences",
     "url": "https://www.moes.gov.in/",
@@ -40,7 +40,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.moes.gov.in/\nCall log:\n  - navigating to \"https://www.moes.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:26:57+00:00",
+    "ts": "2026-11-20T04:54:32+00:00",
     "slug": "meity",
     "name": "Electronics and IT",
     "url": "https://www.meity.gov.in/",
@@ -48,7 +48,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.meity.gov.in/\nCall log:\n  - navigating to \"https://www.meity.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:27:01+00:00",
+    "ts": "2026-11-20T04:54:38+00:00",
     "slug": "labour",
     "name": "Labour and Employment",
     "url": "https://www.labour.gov.in/",
@@ -56,7 +56,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.labour.gov.in/\nCall log:\n  - navigating to \"https://www.labour.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:27:04+00:00",
+    "ts": "2026-11-20T04:54:41+00:00",
     "slug": "msme",
     "name": "MSME",
     "url": "https://www.msme.gov.in/",
@@ -64,7 +64,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.msme.gov.in/\nCall log:\n  - navigating to \"https://www.msme.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:27:07+00:00",
+    "ts": "2026-11-20T04:54:44+00:00",
     "slug": "jal-shakti-dowr",
     "name": "Jal Shakti \u2014 water resources",
     "url": "https://www.jalshakti-dowr.gov.in/",
@@ -72,7 +72,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.jalshakti-dowr.gov.in/\nCall log:\n  - navigating to \"https://www.jalshakti-dowr.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:27:11+00:00",
+    "ts": "2026-11-20T04:54:47+00:00",
     "slug": "power",
     "name": "Power",
     "url": "https://www.powermin.gov.in/",
@@ -80,7 +80,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.powermin.gov.in/\nCall log:\n  - navigating to \"https://www.powermin.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:27:15+00:00",
+    "ts": "2026-11-20T04:54:50+00:00",
     "slug": "railways",
     "name": "Indian Railways",
     "url": "https://www.indianrailways.gov.in/",
@@ -88,7 +88,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.indianrailways.gov.in/\nCall log:\n  - navigating to \"https://www.indianrailways.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:27:18+00:00",
+    "ts": "2026-11-20T04:54:53+00:00",
     "slug": "msde",
     "name": "Skill Development and Entrepreneurship",
     "url": "https://www.msde.gov.in/",
@@ -96,7 +96,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.msde.gov.in/\nCall log:\n  - navigating to \"https://www.msde.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:27:22+00:00",
+    "ts": "2026-11-20T04:54:56+00:00",
     "slug": "tourism",
     "name": "Tourism",
     "url": "https://www.tourism.gov.in/",
@@ -104,7 +104,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.tourism.gov.in/\nCall log:\n  - navigating to \"https://www.tourism.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:27:26+00:00",
+    "ts": "2026-11-20T04:55:00+00:00",
     "slug": "textiles",
     "name": "Textiles",
     "url": "https://www.texmin.gov.in/",
@@ -112,7 +112,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.texmin.gov.in/\nCall log:\n  - navigating to \"https://www.texmin.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:27:29+00:00",
+    "ts": "2026-11-20T04:55:03+00:00",
     "slug": "cbi",
     "name": "Central Bureau of Investigation",
     "url": "https://cbi.gov.in/",
@@ -120,7 +120,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://cbi.gov.in/\nCall log:\n  - navigating to \"https://cbi.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:27:30+00:00",
+    "ts": "2026-11-20T04:55:06+00:00",
     "slug": "cbdt",
     "name": "Income Tax Department (CBDT)",
     "url": "https://incometaxindia.gov.in/",
@@ -128,7 +128,7 @@
     "detail": "Error: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://incometaxindia.gov.in/\nCall log:\n  - navigating to \"https://incometaxindia.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-11-18T05:27:31+00:00",
+    "ts": "2026-11-20T04:55:09+00:00",
     "slug": "dgft",
     "name": "DGFT \u2014 trade notifications",
     "url": "https://www.dgft.gov.in/",

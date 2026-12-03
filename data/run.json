@@ -1,131 +1,58 @@
 [
   {
-    "ts": "2026-12-02T11:28:15+00:00",
-    "slug": "civil-aviation",
-    "name": "Civil Aviation",
-    "url": "https://www.civilaviation.gov.in/",
-    "notes": "",
-    "type": "change",
-    "added": 4,
-    "removed": 5,
-    "sample_added": [
-      "\"The aviation sector is",
-      "also advancing very rapidly, creating tremendous opportunities for our young people. New airports, new routes and new employment opportunities are being created \"",
-      "Air Suvidha 2.0",
-      "02/12/2026"
-    ],
-    "sample_removed": [
-      "\u201c",
-      "The aviation sector is",
-      "also advancing very rapidly, creating tremendous opportunities for our young people. New airports, new routes and new employment opportunities are being created",
-      "VIEW MORE",
-      "01/12/2026"
-    ],
-    "diff": "@@ -83,5 +83,4 @@\n NEW\n-\u201c\n-The aviation sector is\n-also advancing very rapidly, creating tremendous opportunities for our young people. New airports, new routes and new employment opportunities are being created\n+\"The aviation sector is\n+also advancing very rapidly, creating tremendous opportunities for our young people. New airports, new routes and new employment opportunities are being created \"\n \u0935\u093f\u092e\u093e\u0928\u0928 \u0915\u094d\u0937\u0947\u0924\u094d\u0930 \u092d\u0940 \u092c\u0939\u0941\u0924 \u0924\u0947\u091c\u0940 \u0938\u0947 \u0906\u0917\u0947 \u092c\u0922\u093c \u0930\u0939\u093e \u0939\u0948, \u091c\u093f\u0938\u0938\u0947 \u0939\u092e\u093e\u0930\u0947 \u092f\u0941\u0935\u093e\u0913\u0902 \u0915\u0947 \u0932\u093f\u090f \u0905\u092a\u093e\u0930 \u0905\u0935\u0938\u0930 \u092a\u0948\u0926\u093e \u0939\u094b \u0930\u0939\u0947 \u0939\u0948\u0902\u0964 \u0928\u090f \u0939\u0935\u093e\u0908 \u0905\u0921\u094d\u0921\u0947, \u0928\u090f \u092e\u093e\u0930\u094d\u0917 \u0914\u0930 \u0930\u094b\u091c\u0917\u093e\u0930 \u0915\u0947 \u0928\u090f \u0905\u0935\u0938\u0930 \u0938\u0943\u091c\u093f\u0924 \u0939\u094b \u0930\u0939\u0947 \u0939\u0948\u0902\u0964\n@@ -113,7 +112,7 @@\n Vacancies / \u0930\u093f\u0915\u094d\u0924\u093f\u092f\u093e\u0901\n+UDAN\n+AirSewa\n+Digi Yatra\n+Air Suvidha 2.0\n Digital Sky\n-Digi Yatra\n-AirSewa\n-UDAN\n-VIEW MORE\n Loading content ...\n@@ -171,3 +170,3 @@\n Visitors :\n-01/12/2026\n+02/12/2026\n Copyright \u00a9 2026 - All Rights Reserved, Ministry of Civil Aviation"
-  },
-  {
-    "ts": "2026-12-02T11:29:16+00:00",
+    "ts": "2026-12-03T03:24:49+00:00",
     "slug": "coal",
     "name": "Coal",
     "url": "https://coal.nic.in/",
-    "type": "error",
-    "detail": "ConnectTimeout: HTTPSConnectionPool(host='coal.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='coal.nic.in', port=443) at 0x7e650ecc9310>, 'Connection to coal.nic.in timed out. (connect timeout=30)'))"
-  },
-  {
-    "ts": "2026-12-02T11:29:27+00:00",
-    "slug": "mohua",
-    "name": "Housing and Urban Affairs",
-    "url": "https://www.mohua.gov.in/",
     "notes": "",
     "type": "change",
-    "added": 13,
-    "removed": 0,
+    "added": 2,
+    "removed": 2,
     "sample_added": [
-      "Swachh Bharat Mission",
-      "Atal Mission for Rejuvenation and Urban Transformation -AMRUT 2.0",
-      "Urban Challenge Fund",
-      "Pradhan Mantri Awas Yojana - Urban 2.0",
-      "PM-eBus Sewa",
-      "What\u2019s New",
-      "Standard Specifications and guidelines for Urban",
-      "Brochure for Ph.D. Sponsorship Programme 2026-27",
-      "Recent Documents",
-      "Powers under Section 84 of the RERA Act, 2016",
-      "Amendment to Section 68 of the RERA Act, 2016",
-      "Under Section 2(f) of the NCR Planning Board Act, 1985",
-      "Director (Printing) designated as the appointing and disciplinary authority"
-    ],
-    "sample_removed": [],
-    "diff": "@@ -173,2 +173,39 @@\n Key Offerings\n+Schemes and Services\n+Vacancies\n+Tenders\n+Swachh Bharat Mission\n+arrow_forward_ios\n+Atal Mission for Rejuvenation and Urban Transformation -AMRUT 2.0\n+arrow_forward_ios\n+Urban Challenge Fund\n+arrow_forward_ios\n+Pradhan Mantri Awas Yojana - Urban 2.0\n+arrow_forward_ios\n+PM-eBus Sewa\n+arrow_forward_ios\n+View more\n+chevron_right\n+What\u2019s New\n+Standard Specifications and guidelines for Urban\n+arrow_forward_ios\n+Annual Capacity Building Plan (ACBP), FY 2026-27\n+arrow_forward_ios\n+National Urban Conclave 2026 \u2014 Watch the Livestream Now!\n+arrow_forward_ios\n+Brochure for Ph.D. Sponsorship Programme 2026-27\n+arrow_forward_ios\n+Master Plan for Delhi 2047 (MPD-2047) (Hindi)\n+arrow_forward_ios\n+View more\n+chevron_right\n+Recent Documents\n+Gazettes Notifications\n+Powers under Section 84 of the RERA Act, 2016\n+Gazettes Notifications\n+Amendment to Section 68 of the RERA Act, 2016\n+Gazettes Notifications\n+Under Section 2(f) of the NCR Planning Board Act, 1985\n+Gazettes Notifications\n+Director (Printing) designated as the appointing and disciplinary authority\n View more"
-  },
-  {
-    "ts": "2026-12-02T11:29:31+00:00",
-    "slug": "mib",
-    "name": "Information and Broadcasting",
-    "url": "https://www.mib.gov.in/",
-    "notes": "",
-    "type": "change",
-    "added": 1,
-    "removed": 1,
-    "sample_added": [
-      "02 \u0926\u093f\u0938\u092e\u094d\u092c\u0930 2026"
+      "National Lignite Index with Base Year 2021-22 for the month of October 2026",
+      "1.59 MB (02/12/2026)"
     ],
     "sample_removed": [
-      "01 \u0926\u093f\u0938\u092e\u094d\u092c\u0930 2026"
+      "Notice inviting suggestions from the Stakeholders under rule_8_1 of Coal Exchange Rules 2026- MCXCEIL",
+      "6.37 MB (15/10/2026)"
     ],
-    "diff": "@@ -222,2 +222,2 @@\n \u0905\u0902\u0924\u093f\u092e \u0905\u0926\u094d\u092f\u0924\u0928:\n-01 \u0926\u093f\u0938\u092e\u094d\u092c\u0930 2026\n+02 \u0926\u093f\u0938\u092e\u094d\u092c\u0930 2026"
+    "diff": "@@ -191,2 +191,4 @@\n What\u2019s New\n+National Lignite Index with Base Year 2021-22 for the month of October 2026\n+1.59 MB (02/12/2026)\n RFP Clause 6.3, 5.4, & 8.1 against GeM Bid No. GEM/2026/B/8235901\n@@ -229,4 +231,2 @@\n 5.23 MB (15/10/2026)\n-Notice inviting suggestions from the Stakeholders under rule_8_1 of Coal Exchange Rules 2026- MCXCEIL\n-6.37 MB (15/10/2026)\n View More"
   },
   {
-    "ts": "2026-12-02T11:29:41+00:00",
+    "ts": "2026-12-03T03:25:15+00:00",
     "slug": "mines",
     "name": "Mines",
     "url": "https://mines.gov.in/webportal/home",
     "notes": "",
     "type": "change",
-    "added": 5,
-    "removed": 4,
+    "added": 1,
+    "removed": 1,
     "sample_added": [
-      "Circular for seeking comments of stakeholders on revision of Recruitment Rules of GSI, Finance Stream in GSII",
-      "Odisha Mineral Exploration Corporation Limited (OMECL)",
-      "Rashtriya Ispat Nigam Limited (RINL)",
-      "Singareni Collieries Company Limited (SCCL)",
-      "Inaugurated the Centre of Excellence under NCMM at IIT Bombay on 23rd August 2025"
+      "No data found"
     ],
     "sample_removed": [
-      "Hiring of project management unit to establish National Core repository for National Mineral...",
-      "vacancy circular for the various posts on deputation basis in National Mineral Exploration and...",
-      "engagement of a Retired Government Servant as Consultant (Accountant) on contract basis in the...",
-      "EKPedMaakeNaam Campaign"
+      "Inaugurated the Centre of Excellence under NCMM at IIT Bombay on 23rd August 2025"
     ],
-    "diff": "@@ -114,2 +114,3 @@\n campaign\n+Circular for seeking comments of stakeholders on revision of Recruitment Rules of GSI, Finance Stream in GSII\n Extension of the last date for extension of application of Mineral exchange\n@@ -201,7 +202,7 @@\n chevron_right\n-Hiring of project management unit to establish National Core repository for National Mineral...\n-chevron_right\n-vacancy circular for the various posts on deputation basis in National Mineral Exploration and...\n-chevron_right\n-engagement of a Retired Government Servant as Consultant (Accountant) on contract basis in the...\n+Odisha Mineral Exploration Corporation Limited (OMECL)\n+chevron_right\n+Rashtriya Ispat Nigam Limited (RINL)\n+chevron_right\n+Singareni Collieries Company Limited (SCCL)\n chevron_right\n@@ -254,3 +255,3 @@\n Your browser does not support the video tag.\n-EKPedMaakeNaam Campaign\n+Inaugurated the Centre of Excellence under NCMM at IIT Bombay on 23rd August 2025\n My Gov: A Platform for Citizen Engagement towards Good Governance in India"
+    "diff": "@@ -255,3 +255,3 @@\n Your browser does not support the video tag.\n-Inaugurated the Centre of Excellence under NCMM at IIT Bombay on 23rd August 2025\n+No data found\n My Gov: A Platform for Citizen Engagement towards Good Governance in India"
   },
   {
-    "ts": "2026-12-02T11:29:57+00:00",
+    "ts": "2026-12-03T03:26:48+00:00",
     "slug": "morth",
     "name": "Road Transport and Highways",
     "url": "https://morth.gov.in/",
-    "notes": "Hash-routed single-page app: fetched with a headless browser after the JS settles. The bare domain is used because the #/ fragment is never sent to the server.",
-    "type": "change",
-    "added": 2,
-    "removed": 0,
-    "sample_added": [
-      "Amendment and Corrigendum to the Revised Model Concession Agreement (MCA) for Hybrid Annuity Model (HAM) Projects.",
-      "Amendment and Corrigendum to the Revised Model Concession Agreement (MCA) for Hybrid Annuity Model (HAM) Projects."
-    ],
-    "sample_removed": [],
-    "diff": "@@ -115,2 +115,6 @@\n ::\n+G.S.R. 723(E) dated the 29th September, 2025 regarding Procedure for issuance and payment of challan\n+::\n+Office Order dated 11.11.2025 regarding appointment of Shri Ashish Nath, IDSE (1999) to the post of Chief Vigilance Officer, National Highways Authority of India (NHAI)\n+::\n Additional Augmented and Systematic Remedial Measures to Address Concerns regarding Construction of National Highways in Hilly Regions and Amendments to the RFP for DPR/EPC Document thereof\n@@ -121,5 +125,3 @@\n ::\n-G.S.R. 723(E) dated the 29th September, 2025 regarding Procedure for issuance and payment of challan\n-::\n-Office Order dated 11.11.2025 regarding appointment of Shri Ashish Nath, IDSE (1999) to the post of Chief Vigilance Officer, National Highways Authority of India (NHAI)\n+Amendment and Corrigendum to the Revised Model Concession Agreement (MCA) for Hybrid Annuity Model (HAM) Projects.\n ::\n@@ -977,6 +979,6 @@\n ::\n+Invitation of public comments\n+::\n INVITATION OF PUBLIC COMMENTS-permission for underground road crossing for laying Irrigation Water Pipeline by Trenchless (HDD Method) on NH- 45, (1) Ch. 113.700 (RHS) at, Village\u2013Bilugawan, (2) Ch. 114.991 (RHS) at, Village \u2013Bilguwan (3)Ch.128.895 (RHS)\n ::\n-Invitation of public comments\n-::\n RO Gujarat office letter no. D-964 date 29.04.2026, reg. IPC for GWSSB-Navsari for laying & crossing at Km 312+610 on NH-48 in Samroli village [efile-314355 dated 25.04.2026]\n@@ -989,8 +991,10 @@\n ::\n+Allocation of funds to the NHAI for projects under NH (O) - General during the FY 2026-27\n+::\n+Allocation and release of funds to NHIDCL for incurring expenditure under SARDP-NE Scheme during the financial year 2026-27\n+::\n+Allocation and release of funds to the NHIDCL for incurring expenditure on the Maintenance and Repairs of National Highways during the FY 2026-27\n+::\n Allocation and release fund to NHIDCL for incurring expenditure on the EAP Works, Japan International Cooperation Agency (JICA) Counterpart during the Financial Year 2026-27\n ::\n-Allocation and release of funds to NHIDCL for incurring expenditure under SARDP-NE Scheme during the financial year 2026-27\n-::\n-Allocation and release of funds to the NHIDCL for incurring expenditure on the Maintenance and Repairs of National Highways during the FY 2026-27\n-::\n Allocation and release fund to NHIDCL for incurring expenditure on the EAP Works, Japan International Cooperation Agency (JICA) Loanpart during the Financial Year 2026-27\n@@ -1009,4 +1013,2 @@\n ::\n-Allocation of funds to the NHAI for projects under NH (O) - General during the FY 2026-27\n-::\n Release of Toll fund to NHAI under Toll Remittances for the Financial Year 2026-27\n@@ -1019,8 +1021,8 @@\n ::\n+Invitation of Public Comments\n+::\n+ROW permission required on NH-130 A for Laying of Water Pipeline left & right side along the road between Chainage 19+750 to 19+984 Km (Both Side), Chainage 19+984 to 20+229 Km (Both Side), Chainage-20+229 to 20+525 Km (Both Side), Chainage-20+535 to 20+ 791 Km (LHS), Chainage-20+535 to 20+913 Km (RHS), Chainage-20+ 791 to 21 +304 Km (LHS), Chainage-20+913 to 21 +335 Km (RHS), Chainage-21+304 to 21+375 Km (LHS), Chainage-21+375 to 21+522 Km(LHS), Chainage-21+522 to 21+742 Km (LHS), Chainage-21+742 to 22+140 Km (LHS), Chainage-21+335 to 22+101 Km (RHS), Chainage-22+140 to 22+163 Km (RHS), Chainage-22+163 to 22+245 Km (RHS), 21+243 to 22+100 (RHS), 21+335 to 21+360 (RHS), 19+984 to 21+335 (RHS) by Open Trenching method & Chainage for Crossing 1: 19+984 km(2Nos), Crossing 2: 21+337 km, Crossing 3: 21+380 km, Crossing 4: 22+140 km, by HOD/Pushing Pipe method at Bilaspur-Takhatpur-Mungeli in the State of Chhattisgarh - Reg.\n+::\n Invitation of Public Comments - reg.\n ::\n-Invitation of Public Comments\n-::\n-ROW permission required on NH-130 A for Laying of Water Pipeline left & right side along the road between Chainage 19+750 to 19+984 Km (Both Side), Chainage 19+984 to 20+229 Km (Both Side), Chainage-20+229 to 20+525 Km (Both Side), Chainage-20+535 to 20+ 791 Km (LHS), Chainage-20+535 to 20+913 Km (RHS), Chainage-20+ 791 to 21 +304 Km (LHS), Chainage-20+913 to 21 +335 Km (RHS), Chainage-21+304 to 21+375 Km (LHS), Chainage-21+375 to 21+522 Km(LHS), Chainage-21+522 to 21+742 Km (LHS), Chainage-21+742 to 22+140 Km (LHS), Chainage-21+335 to 22+101 Km (RHS), Chainage-22+140 to 22+163 Km (RHS), Chainage-22+163 to 22+245 Km (RHS), 21+243 to 22+100 (RHS), 21+335 to 21+360 (RHS), 19+984 to 21+335 (RHS) by Open Trenching method & Chainage for Crossing 1: 19+984 km(2Nos), Crossing 2: 21+337 km, Crossing 3: 21+380 km, Crossing 4: 22+140 km, by HOD/Pushing Pipe method at Bilaspur-Takhatpur-Mungeli in the State of Chhattisgarh - Reg.\n-::\n Combined Single Stage RFP for BOT (Toll) Projects\n@@ -1029,2 +1031,4 @@\n ::\n+Cost Escalation Compensation Mechanism for National Highway projects on EPC / HAM / PBMC due to significant increase in bitumen prices - reg.\n+::\n Cost Escalation Compensation Mechanism for National Highway Projects due to surge in fuel, Construction Material Prices and Logistics Cost-reg.\n@@ -1033,4 +1037,2 @@\n ::\n-Cost Escalation Compensation Mechanism for National Highway projects on EPC / HAM / PBMC due to significant increase in bitumen prices - reg.\n-::\n INVITATION OF PUBLIC COMMENTS-Deori-Kesli Multi Village Rural Water Supply Scheme District- Sagar. Regarding permission for excavation and laying of DI & HDPE Pipe along & across the NH-44.\n@@ -1055,2 +1057,6 @@\n ::\n+\u0938\u093e\u0930\u094d\u0935\u091c\u0928\u093f\u0915 \u091f\u093f\u092a\u094d\u092a\u0923\u0940\u092f\u094b \u0915\u093e \u0906\u092e\u0902\u0924\u094d\u0930\u0923 - \u092a\u0941\u0923\u0947 \u0938\u094b\u0932\u093e\u092a\u0942\u0930 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u092e\u0939\u093e\u092e\u093e\u0930\u094d\u0917 \u0915\u094d\u0930. \u096c\u096b - \u0938\u094b\u0932\u093e\u092a\u0942\u0930 \u0936\u0939\u0930 \u092d\u0942\u092e\u093f\u0917\u0924 \u091c\u0932 \u0928\u093f\u0915\u093e\u0938\u0940 \u092a\u093e\u0908\u092a\u0932\u093e\u0908\u0928 \u0915\u094b \u092a\u093e\u0930 \u0915\u0930\u0928\u0947 \u0939\u0947\u0924\u0942 \u0906\u0930\u0913\u0921\u092c\u094d\u0932\u094d\u092f\u0942 \u0905\u0928\u0941\u092e\u0924\u0940 \u092a\u094d\u0930\u093e\u092a\u094d\u0924 \u0915\u0930\u0928\u0947 \u0915\u0947 \u0932\u093f\u092f\u0947 \u092a\u094d\u0930\u0938\u094d\u0924\u093e\u0935 \u092a\u094d\u0930\u0938\u094d\u0924\u0941\u0924 \u0915\u0930\u0928\u0947 \u0915\u093f \u0905\u0928\u0941\u092e\u0924\u0940 I\n+::\n+NHAI-PIU-NSK - Lr. No. 0964, Dtd. 23.04.2026 - PNG - Invitation of Public Comments - MSEDCL NSK\n+::\n Letter No. 21147, Invitation of Public Comments: our Laning of Demow (Km 534+800) to End of Moran Bypass (Km 561+700) of NH-37 including Emergency Landing Facility (ELF) in the state of Assam on EPC Mode: Permission for crossing of NH-02 (old NH-37) at Km. 537.665 in between Demow and Moran by 20 Nos. 4\u201d (100mm) Hydrocarbon Transportation Pipeline between MFK, MFK-II & MGO to GGS-Lakwagaon -Reg.\n@@ -1059,6 +1065,2 @@\n ::\n-NHAI-PIU-NSK - Lr. No. 0964, Dtd. 23.04.2026 - PNG - Invitation of Public Comments - MSEDCL NSK\n-::\n-\u0938\u093e\u0930\u094d\u0935\u091c\u0928\u093f\u0915 \u091f\u093f\u092a\u094d\u092a\u0923\u0940\u092f\u094b \u0915\u093e \u0906\u092e\u0902\u0924\u094d\u0930\u0923 - \u092a\u0941\u0923\u0947 \u0938\u094b\u0932\u093e\u092a\u0942\u0930 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u092e\u0939\u093e\u092e\u093e\u0930\u094d\u0917 \u0915\u094d\u0930. \u096c\u096b - \u0938\u094b\u0932\u093e\u092a\u0942\u0930 \u0936\u0939\u0930 \u092d\u0942\u092e\u093f\u0917\u0924 \u091c\u0932 \u0928\u093f\u0915\u093e\u0938\u0940 \u092a\u093e\u0908\u092a\u0932\u093e\u0908\u0928 \u0915\u094b \u092a\u093e\u0930 \u0915\u0930\u0928\u0947 \u0939\u0947\u0924\u0942 \u0906\u0930\u0913\u0921\u092c\u094d\u0932\u094d\u092f\u0942 \u0905\u0928\u0941\u092e\u0924\u0940 \u092a\u094d\u0930\u093e\u092a\u094d\u0924 \u0915\u0930\u0928\u0947 \u0915\u0947 \u0932\u093f\u092f\u0947 \u092a\u094d\u0930\u0938\u094d\u0924\u093e\u0935 \u092a\u094d\u0930\u0938\u094d\u0924\u0941\u0924 \u0915\u0930\u0928\u0947 \u0915\u093f \u0905\u0928\u0941\u092e\u0924\u0940 I\n-::\n Minutes of the Meeting of 43rd Transport Development Council (TDC) held on 08.01.2026- reg.\n@@ -1073,17 +1075,25 @@\n ::\n+768-2026-NHAI- RO-Kerala-Invitation of Public Comments\u2013Four Laning of Thiruvananthapuram Bypass from Kazhakuttom to Mukkola section of NH 66-Laying of 11 KV HT 3C*300 Sqmm XLPE UG Cable in Underground manner by HDD between Km.2+859 to Km.2+920 (RHS)-Reg\n+::\n+NOC proposal for laying of Sewerage pipeline of M/s Vardhman Spinning and General Mills through Mr. Deepak Sood (Vice President) from Ch. 85.358 to Ch. 85.232 (RHS) on NH-05 (Kharar Ludhiana) the state of Punjab.\n+::\n+\u0938\u093e\u0930\u094d\u0935\u091c\u0928\u093f\u0915 \u091f\u093f\u092a\u094d\u092a\u0923\u0940\u092f\u094b \u0915\u093e \u0906\u092e\u0902\u0924\u094d\u0930\u0923 - \u092a\u0941\u0923\u0947 \u0938\u094b\u0932\u093e\u092a\u0942\u0930 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u092e\u0939\u093e\u092e\u093e\u0930\u094d\u0917 \u0915\u094d\u0930. \u096c\u096b \u092a\u0930 \u0915\u093f.\u092e\u0940. \u0968\u096a\u096d/\u096f\u0966\u0966 \u0938\u0947 \u0915\u093f.\u092e\u0940. \u0968\u096a\u096e/\u0968\u0966\u0966 (\u090f\u0932 \u090f\u091a \u090f\u0938 ) \u0915\u093f.\u092e\u0940. \u0968\u096a\u096e/\u0968\u0966\u0966 \u0938\u0947 \u0915\u093f.\u092e\u0940. \u0968\u096a\u096d/\u096f\u0966\u0966 (\u0906\u0930 \u090f\u091a \u090f\u0938 ) \u0914\u0930 \u0915\u093f.\u092e\u0940. \u0968\u096a\u096e/\u0968\u0966\u0966 \u092a\u0930 \u0915\u094d\u0930\u0949\u0938\u093f\u0902\u0917 \u0915\u0947 \u0932\u093f\u092f\u0947 \u096e\"/\u0967\u0968\" \u0935\u094d\u092f\u093e\u0938 \u0915\u093f \u0938\u094d\u091f\u0940\u0932 \u092a\u093e\u0908\u092a\u0932\u093e\u0908\u0928 \u092c\u093f\u091b\u093e\u0928\u0947 \u0939\u0947\u0924\u0942 \u0906\u0930\u0913\u0921\u092c\u094d\n+::\n+INVITATION OF PUBLIC COMMENTS - Submission of proposal for obtaining RoW permission for laying of 8\"/12\" dia. steel pipeline from Km. 247+900 to 248+200 (LHS), Km. 248+200 to 247+900 (RHS) and crossing at Km. 248+200 on NH-65 -Reg\n+::\n+773-2026-NHAI- RO-Kerala-Invitation of Public Comments\u2013Kazhakuttom-Mukkola section of NH-66- Laying of 11 KV underground cable by HDD method along NH 66 from Km 3+760 to Km 3+880 RHS-Reg\n+::\n+769-2026-NHAI- RO-Kerala-Invitation of Public Comments\u2013\n+::\n+NHAI-PIU-NSK - Lr. No. 0956, Dtd. 22.04.2026 - PNG - Invitation of Public Comments -\n+::\n 770-2026-NHAI- RO-Kerala-Invitation of Public Comments\u2013Laying 11 KV HT 3C \u00d7 300SQ MM XLPE Aluminium Armoured UG in underground manner by HDD method from Km.7+256 to Km.8+187 RHS about 931 meters-Reg\n ::\n-773-2026-NHAI- RO-Kerala-Invitation of Public Comments\u2013Kazhakuttom-Mukkola section of NH-66- Laying of 11 KV underground cable by HDD method along NH 66 from Km 3+760 to Km 3+880 RHS-Reg\n-::\n-NOC proposal for laying of Sewerage pipeline of M/s Vardhman Spinning and General Mills through Mr. Deepak Sood (Vice President) from Ch. 85.358 to Ch. 85.232 (RHS) on NH-05 (Kharar Ludhiana) the state of Punjab.\n-::\n-NHAI-PIU-NSK - Lr. No. 0956, Dtd. 22.04.2026 - PNG - Invitation of Public Comments -\n-::\n-\u0938\u093e\u0930\u094d\u0935\u091c\u0928\u093f\u0915 \u091f\u093f\u092a\u094d\u092a\u0923\u0940\u092f\u094b \u0915\u093e \u0906\u092e\u0902\u0924\u094d\u0930\u0923 - \u092a\u0941\u0923\u0947 \u0938\u094b\u0932\u093e\u092a\u0942\u0930 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u092e\u0939\u093e\u092e\u093e\u0930\u094d\u0917 \u0915\u094d\u0930. \u096c\u096b \u092a\u0930 \u0915\u093f.\u092e\u0940. \u0968\u096a\u096d/\u096f\u0966\u0966 \u0938\u0947 \u0915\u093f.\u092e\u0940. \u0968\u096a\u096e/\u0968\u0966\u0966 (\u090f\u0932 \u090f\u091a \u090f\u0938 ) \u0915\u093f.\u092e\u0940. \u0968\u096a\u096e/\u0968\u0966\u0966 \u0938\u0947 \u0915\u093f.\u092e\u0940. \u0968\u096a\u096d/\u096f\u0966\u0966 (\u0906\u0930 \u090f\u091a \u090f\u0938 ) \u0914\u0930 \u0915\u093f.\u092e\u0940. \u0968\u096a\u096e/\u0968\u0966\u0966 \u092a\u0930 \u0915\u094d\u0930\u0949\u0938\u093f\u0902\u0917 \u0915\u0947 \u0932\u093f\u092f\u0947 \u096e\"/\u0967\u0968\" \u0935\u094d\u092f\u093e\u0938 \u0915\u093f \u0938\u094d\u091f\u0940\u0932 \u092a\u093e\u0908\u092a\u0932\u093e\u0908\u0928 \u092c\u093f\u091b\u093e\u0928\u0947 \u0939\u0947\u0924\u0942 \u0906\u0930\u0913\u0921\u092c\u094d\n-::\n-INVITATION OF PUBLIC COMMENTS - Submission of proposal for obtaining RoW permission for laying of 8\"/12\" dia. steel pipeline from Km. 247+900 to 248+200 (LHS), Km. 248+200 to 247+900 (RHS) and crossing at Km. 248+200 on NH-65 -Reg\n-::\n-768-2026-NHAI- RO-Kerala-Invitation of Public Comments\u2013Four Laning of Thiruvananthapuram Bypass from Kazhakuttom to Mukkola section of NH 66-Laying of 11 KV HT 3C*300 Sqmm XLPE UG Cable in Underground manner by HDD between Km.2+859 to Km.2+920 (RHS)-Reg\n-::\n-769-2026-NHAI- RO-Kerala-Invitation of Public Comments\u2013\n+Allocation of funds for maintenance by Border Road Development Board during the FY 2026-27\n+::\n+Allocation of funds to the State/UTs/PIUs for incurring expenditure on PBMC works being uted through State / UT PWDs / RCDs during the FY 2026-27-Reg\n+::\n+allocation of funds to the States / UTs /PIUs for incurring expenditure on the NH (O) works being uted through State / UT PWDs / RCDs / MoRTH PIUs / BRO for the FY 2026-27 -Reg.\n+::\n+Allocation of funds for the project under NHDP-IV implemented by Ministry through State PWD/Agency for the FY 2026-27 Reg.\n ::\n@@ -1103,10 +1113,2 @@\n ::\n-Allocation of funds for maintenance by Border Road Development Board during the FY 2026-27\n-::\n-Allocation of funds for the project under NHDP-IV implemented by Ministry through State PWD/Agency for the FY 2026-27 Reg.\n-::\n-Allocation of funds to the State/UTs/PIUs for incurring expenditure on PBMC works being uted through State / UT PWDs / RCDs during the FY 2026-27-Reg\n-::\n-allocation of funds to the States / UTs /PIUs for incurring expenditure on the NH (O) works being uted through State / UT PWDs / RCDs / MoRTH PIUs / BRO for the FY 2026-27 -Reg.\n-::\n Cost Escalation Compensation Mechanism for National Highway projects due to surge in fuel, Construction Material Prices and Logistics Cost in respect ofdue to surge in fuel, Construction Material Prices and Logistics Cost in respect of STMC & Item Rate work-reg.STMC & Item Rate work-reg\n@@ -1115,16 +1117,16 @@\n ::\n+Proposal for grant of permission to utive Engineer Punjab Water Supply & Sewerage Division no.02 Hoshiarpur for laying of proposed sewerage pipe line from Ch.2.165 to 2.827 (LHS) Ch.2.827 to 3.314 (RHS) and 6 numbers of road Crossing length 14.00M each (6x14.00=84m) = total Length =1233M (from St. Soldier Diviine Public School to Bajwara Bhatta), along NH-503A, village Bajwara, Hoshiarpur to Una road, Tehsil & Distt. Hoshiarpur in the state of Punjab - Provisional NOC.\n+::\n Submission/permission for overhead line crossing of 220 KV D/C Alwar- Sikri high tension transmission line by RRVPNL Jaipur for crossing of NH148B between Ch no. 80+000 to 81+000 from Paniyala Alwar Barodameo near village Jugrawar Tehsil Ramgarh Distt. Alwar (Raj).\n ::\n-Proposal for grant of permission to utive Engineer Punjab Water Supply & Sewerage Division no.02 Hoshiarpur for laying of proposed sewerage pipe line from Ch.2.165 to 2.827 (LHS) Ch.2.827 to 3.314 (RHS) and 6 numbers of road Crossing length 14.00M each (6x14.00=84m) = total Length =1233M (from St. Soldier Diviine Public School to Bajwara Bhatta), along NH-503A, village Bajwara, Hoshiarpur to Una road, Tehsil & Distt. Hoshiarpur in the state of Punjab - Provisional NOC.\n-::\n Cost Escalation Compensation Mechanism for National Highway projects due to surge in fuel, Construction Material Prices and Logistics Cost in respect ofdue to surge in fuel, Construction Material Prices and Logistics Cost in respect of STMC & Item Rate work-reg.STMC & Item Rate work-reg\n ::\n+D-872 dated 17.04.2026 reg. IPC_US_Gujarat Water Infrastructure Limited, Kesariya_PIU-Bhavnagar - 313302\n+::\n+Lr No. 535 dt. 17.04.2026- NHAI - PIU Coimbatore - NH 209 New No. 83 - Pollachi to Coimbatore Section - Invitation of public Comments - Request for approval for laying underground water pipelline - Km 129/640- Reg.\n+::\n+Lr NO 498 - Proposal seeking permission for laying of Water Supply Pipe Line of 500mm, 450m & 400mm Dia DI K7 pipe, along the road from Km.21/750 to Km. 26/010(LHS), Km.32/300 to Km.34/100 (LHS), Km.37/160 to Km.37/460 (LHS), Km.39/190 to Km.39/590 (LHS), Km.40/870 to Km.45/615 (LHS), Km. 46/750 to Km.48/070 (LHS) & Km.48/070 to Km.49/200 (RHS) by Trench method and crossing of 600mm MS Casing pipe by HDD method at Km.48/070 for a length of 14013 meters by M/s. TWAD Board, Salem - Approval requested \u2013 Reg.\n+::\n Proposal for laying of water pipeline by \"GOS Ispat Private Limited\" 350mm dia underground ductile iron water pipeline from Ch. 2+345 to Ch. 3+365 (RHS) & 700mm dia underground mild steel water pipeline crossing at Ch. 3+365 on NH No. 130, Simga - Sargaon\n ::\n-Lr NO 498 - Proposal seeking permission for laying of Water Supply Pipe Line of 500mm, 450m & 400mm Dia DI K7 pipe, along the road from Km.21/750 to Km. 26/010(LHS), Km.32/300 to Km.34/100 (LHS), Km.37/160 to Km.37/460 (LHS), Km.39/190 to Km.39/590 (LHS), Km.40/870 to Km.45/615 (LHS), Km. 46/750 to Km.48/070 (LHS) & Km.48/070 to Km.49/200 (RHS) by Trench method and crossing of 600mm MS Casing pipe by HDD method at Km.48/070 for a length of 14013 meters by M/s. TWAD Board, Salem - Approval requested \u2013 Reg.\n-::\n-Lr No. 535 dt. 17.04.2026- NHAI - PIU Coimbatore - NH 209 New No. 83 - Pollachi to Coimbatore Section - Invitation of public Comments - Request for approval for laying underground water pipelline - Km 129/640- Reg.\n-::\n-D-872 dated 17.04.2026 reg. IPC_US_Gujarat Water Infrastructure Limited, Kesariya_PIU-Bhavnagar - 313302\n-::\n D-873 dated 17.04.2026 reg. IPC_US_NTPC Renewable Energy Limited_PIU-Godhra - 312742\n@@ -1315,5 +1317,5 @@\n ::\n+Revised allocation of funds for the project under NHDP-IV implemented by Ministry through State PWD/Agency for the FY 2025-26 Reg.\n+::\n Release of fund to NHAI under NHAI investment for the financial year 2025-26 regarding (5th Installment )\n-::\n-Revised allocation of funds for the project under NHDP-IV implemented by Ministry through State PWD/Agency for the FY 2025-26 Reg.\n ::\n@@ -2055,2 +2057,3 @@\n What's New\n+Amendment and Corrigendum to the Revised Model Concession Agreement (MCA) for Hybrid Annuity Model (HAM) Projects.\n Standard Request for proposal (RFP) for National Highways works proposed to be implemented on Hybrid Annuity Model (HAM) Projects\n@@ -2060,3 +2063,2 @@\n Distribution of Consolidated Fee deposited in the National Permit Account among the States & territories on pro-rata basis for the month of October'26.\n-Distribution of Consolidated Fee deposited in the All Indian Tourist Vehicles Permit among the States & territories on pro-rata basis for the month of October'2026.\n View More"
+    "type": "error",
+    "detail": "TimeoutError: Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://morth.gov.in/\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "ts": "2026-12-02T11:30:06+00:00",
+    "ts": "2026-12-03T03:26:58+00:00",
     "slug": "rural",
     "name": "Rural Development",
     "url": "https://www.rural.gov.in/",
     "notes": "",
     "type": "change",
-    "added": 0,
-    "removed": 49,
-    "sample_added": [],
-    "sample_removed": [
+    "added": 49,
+    "removed": 0,
+    "sample_added": [
       "English",
       "Hindi",
       "(\u0939\u093f\u0928\u094d\u0926\u0940)",
@@ -167,35 +94,30 @@
       "(\u0633\u0646\u068c\u064a)",
       "Tamil"
     ],
-    "diff": "@@ -7,48 +7,2 @@\n Accept all cookies\n-English\n-Hindi\n-(\u0939\u093f\u0928\u094d\u0926\u0940)\n-Assamese\n-(\u0985\u09b8\u09ae\u09c0\u09af\u09bc\u09be)\n-Bengali\n-(\u09ac\u09be\u0982\u09b2\u09be)\n-Bodo\n-(\u092c\u0921\u093c\u094b)\n-Dogri\n-(\u0921\u094b\u0917\u0930\u0940)\n-Goan Konkani\n-(\u0917\u094b\u0935\u093e \u0915\u094b\u0902\u0915\u0923\u0940)\n-Gujarati\n-(\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0)\n-Kannada\n-(\u0c95\u0ca8\u0ccd\u0ca8\u0ca1)\n-Kashmiri\n-(\u0915\u0936\u094d\u092e\u0940\u0930\u0940)\n-Maithili\n-(\u092e\u0948\u0925\u093f\u0932\u0940)\n-Malayalam\n-(\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02)\n-Manipuri\n-(\u09ae\u09a3\u09bf\u09aa\u09c1\u09b0\u09c0)\n-Marathi\n-(\u092e\u0930\u093e\u0920\u0940)\n-Nepali\n-(\u0928\u0947\u092a\u093e\u0932\u0940)\n-Odia\n-(\u0b13\u0b21\u0b3c\u0b3f\u0b06)\n-Punjabi\n-(\u0a2a\u0a70\u0a1c\u0a3e\u0a2c\u0a40)\n-Sanskrit\n-(\u0938\u0902\u0938\u094d\u0915\u0943\u0924)\n-Santali\n-(\u0938\u0902\u0924\u093e\u0932\u0940)\n-Sindhi\n-(\u0633\u0646\u068c\u064a)\n-Tamil\n-(\u0ba4\u0bae\u0bbf\u0bb4\u0bcd)\n-Telugu\n-(\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41)\n-Urdu\n-(\u0627\u0631\u062f\u0648)\n-Powered by\n Government of India\n@@ -67,4 +21 @@\n In Social Media\n-Rate this translation\n-Do you like to give feedback\n-Submit"
+    "sample_removed": [],
+    "diff": "@@ -7,2 +7,48 @@\n Accept all cookies\n+English\n+Hindi\n+(\u0939\u093f\u0928\u094d\u0926\u0940)\n+Assamese\n+(\u0985\u09b8\u09ae\u09c0\u09af\u09bc\u09be)\n+Bengali\n+(\u09ac\u09be\u0982\u09b2\u09be)\n+Bodo\n+(\u092c\u0921\u093c\u094b)\n+Dogri\n+(\u0921\u094b\u0917\u0930\u0940)\n+Goan Konkani\n+(\u0917\u094b\u0935\u093e \u0915\u094b\u0902\u0915\u0923\u0940)\n+Gujarati\n+(\u0a97\u0ac1\u0a9c\u0ab0\u0abe\u0aa4\u0ac0)\n+Kannada\n+(\u0c95\u0ca8\u0ccd\u0ca8\u0ca1)\n+Kashmiri\n+(\u0915\u0936\u094d\u092e\u0940\u0930\u0940)\n+Maithili\n+(\u092e\u0948\u0925\u093f\u0932\u0940)\n+Malayalam\n+(\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02)\n+Manipuri\n+(\u09ae\u09a3\u09bf\u09aa\u09c1\u09b0\u09c0)\n+Marathi\n+(\u092e\u0930\u093e\u0920\u0940)\n+Nepali\n+(\u0928\u0947\u092a\u093e\u0932\u0940)\n+Odia\n+(\u0b13\u0b21\u0b3c\u0b3f\u0b06)\n+Punjabi\n+(\u0a2a\u0a70\u0a1c\u0a3e\u0a2c\u0a40)\n+Sanskrit\n+(\u0938\u0902\u0938\u094d\u0915\u0943\u0924)\n+Santali\n+(\u0938\u0902\u0924\u093e\u0932\u0940)\n+Sindhi\n+(\u0633\u0646\u068c\u064a)\n+Tamil\n+(\u0ba4\u0bae\u0bbf\u0bb4\u0bcd)\n+Telugu\n+(\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41)\n+Urdu\n+(\u0627\u0631\u062f\u0648)\n+Powered by\n Government of India\n@@ -21 +67,4 @@\n In Social Media\n+Rate this translation\n+Do you like to give feedback\n+Submit"
   },
   {
-    "ts": "2026-12-02T11:30:22+00:00",
+    "ts": "2026-12-03T03:27:14+00:00",
     "slug": "mospi",
     "name": "Statistics and Programme Implementation",
     "url": "https://www.mospi.gov.in/",
     "notes": "GDP, CPI and IIP releases. Repoint at the press-release listing once confirmed.",
     "type": "change",
-    "added": 5,
-    "removed": 5,
+    "added": 2,
+    "removed": 2,
     "sample_added": [
-      "MoSPI \u092e\u0947\u0902 \u0924\u0948\u0928\u093e\u0924 \u0905\u0927\u093f\u0915\u093e\u0930\u093f\u092f\u094b\u0902/\u0915\u0930\u094d\u092e\u091a\u093e\u0930\u093f\u092f\u094b\u0902 \u0938\u0947 IICA \u0926\u094d\u0935\u093e\u0930\u093e \u0906\u092f\u094b\u091c\u093f\u0924 \u0915\u093f\u090f \u091c\u093e\u0928\u0947 \u0935\u093e\u0932\u0947 \u201c\u0938\u093e\u0930\u094d\u0935\u091c\u0928\u093f\u0915 \u0916\u0930\u0940\u0926 (\u0928\u0940\u0924\u093f \u090f\u0935\u0902 \u092a\u094d\u0930\u0915\u094d\u0930\u093f\u092f\u093e)\u201d \u0935\u093f\u0937\u092f \u092a\u0930 \u090f\u0915 \u0938\u092a\u094d\u0924\u093e\u0939 \u0915\u0947 \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e \u0915\u0947 \u0932\u093f\u090f \u0928\u093e\u092e\u093e\u0902\u0915\u0928 \u0906\u092e\u0902\u0924\u094d\u0930\u093f\u0924 \u0915\u093f\u090f \u091c\u093e\u0924\u0947 \u0939\u0948\u0902\u0964",
-      "PDF Size: 494.31 KB",
-      "MoSPI \u092e\u0947\u0902 \u0924\u0948\u0928\u093e\u0924 \u0905\u0927\u093f\u0915\u093e\u0930\u093f\u092f\u094b\u0902/\u0915\u0930\u094d\u092e\u091a\u093e\u0930\u093f\u092f\u094b\u0902 \u0938\u0947 \"\u0938\u0930\u0915\u093e\u0930\u0940 \u0908-\u092e\u093e\u0930\u094d\u0915\u0947\u091f\u092a\u094d\u0932\u0947\u0938 , \u0930\u0923\u0928\u0940\u0924\u093f\u0915 \u0935\u093f\u0915\u094d\u0930\u0947\u0924\u093e \u092a\u094d\u0930\u092c\u0902\u0927\u0928 \u0914\u0930 \u0905\u0928\u0941\u092c\u0902\u0927 \u092a\u094d\u0930\u0936\u093e\u0938\u0928\" \u0935\u093f\u0937\u092f \u092a\u0930 \u0924\u0940\u0928 \u0926\u093f\u0935\u0938\u0940\u092f \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e \u0915\u0947 \u0932\u093f\u090f \u0928\u093e\u092e\u093e\u0902\u0915\u0928 \u0906\u092e\u0902\u0924\u094d\u0930\u093f\u0924 \u0939\u0948\u0902\u0964",
-      "PDF Size: 2.14 MB",
-      "\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3229392"
+      "\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3229402",
+      "\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 03/12/2026 08:30AM"
     ],
     "sample_removed": [
-      "2026-27 \u0915\u0947 \u0932\u093f\u090f APAR \u092a\u093e\u0920\u094d\u092f\u0915\u094d\u0930\u092e \u0914\u0930 iGOT \u092a\u094d\u0932\u0947\u091f\u092b\u093c\u0949\u0930\u094d\u092e \u092a\u0930 \u0939\u0930 \u092e\u0939\u0940\u0928\u0947 \u090f\u0915 \u0918\u0902\u091f\u0947 \u0915\u093e \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923 \u092a\u0942\u0930\u093e \u0915\u0930\u0928\u093e - \u092a\u0902\u091c\u0940\u0915\u0930\u0923\u0964",
-      "PDF Size: 249.08 KB",
-      "\u091c\u094d\u091e\u093e\u0928 \u092a\u094d\u0930\u0923\u093e\u0932\u093f\u092f\u094b\u0902 \u092a\u0930 \u0938\u092e\u093f\u0924\u093f \u0915\u0940 \u0930\u093f\u092a\u094b\u0930\u094d\u091f - \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e \u092e\u0947\u0902 \u091c\u094d\u091e\u093e\u0928 \u0914\u0930 \u091c\u094d\u091e\u093e\u0928-\u0909\u0924\u094d\u092a\u093e\u0926\u094b\u0902 \u0915\u0947 \u092f\u094b\u0917\u0926\u093e\u0928 \u0915\u094b \u092e\u093e\u092a\u0928\u0947 \u0915\u0947 \u0922\u093e\u0902\u091a\u0947 \u092a\u0930 \u0915\u093e\u0930\u094d\u0930\u0935\u093e\u0908 \u092f\u094b\u0917\u094d\u092f \u0928\u0940\u0924\u093f \u092a\u0924\u094d\u0930",
-      "PDF Size: 1.46 MB",
-      "\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3229379"
+      "\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3229392",
+      "\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 01/12/2026 11:30AM"
     ],
-    "diff": "@@ -143,10 +143,12 @@\n \u0918\u094b\u0937\u0923\u093e\u090f\u0902\n+New\n+MoSPI \u092e\u0947\u0902 \u0924\u0948\u0928\u093e\u0924 \u0905\u0927\u093f\u0915\u093e\u0930\u093f\u092f\u094b\u0902/\u0915\u0930\u094d\u092e\u091a\u093e\u0930\u093f\u092f\u094b\u0902 \u0938\u0947 IICA \u0926\u094d\u0935\u093e\u0930\u093e \u0906\u092f\u094b\u091c\u093f\u0924 \u0915\u093f\u090f \u091c\u093e\u0928\u0947 \u0935\u093e\u0932\u0947 \u201c\u0938\u093e\u0930\u094d\u0935\u091c\u0928\u093f\u0915 \u0916\u0930\u0940\u0926 (\u0928\u0940\u0924\u093f \u090f\u0935\u0902 \u092a\u094d\u0930\u0915\u094d\u0930\u093f\u092f\u093e)\u201d \u0935\u093f\u0937\u092f \u092a\u0930 \u090f\u0915 \u0938\u092a\u094d\u0924\u093e\u0939 \u0915\u0947 \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e \u0915\u0947 \u0932\u093f\u090f \u0928\u093e\u092e\u093e\u0902\u0915\u0928 \u0906\u092e\u0902\u0924\u094d\u0930\u093f\u0924 \u0915\u093f\u090f \u091c\u093e\u0924\u0947 \u0939\u0948\u0902\u0964\n+PDF Size: 494.31 KB\n+New\n+MoSPI \u092e\u0947\u0902 \u0924\u0948\u0928\u093e\u0924 \u0905\u0927\u093f\u0915\u093e\u0930\u093f\u092f\u094b\u0902/\u0915\u0930\u094d\u092e\u091a\u093e\u0930\u093f\u092f\u094b\u0902 \u0938\u0947 \"\u0938\u0930\u0915\u093e\u0930\u0940 \u0908-\u092e\u093e\u0930\u094d\u0915\u0947\u091f\u092a\u094d\u0932\u0947\u0938 , \u0930\u0923\u0928\u0940\u0924\u093f\u0915 \u0935\u093f\u0915\u094d\u0930\u0947\u0924\u093e \u092a\u094d\u0930\u092c\u0902\u0927\u0928 \u0914\u0930 \u0905\u0928\u0941\u092c\u0902\u0927 \u092a\u094d\u0930\u0936\u093e\u0938\u0928\" \u0935\u093f\u0937\u092f \u092a\u0930 \u0924\u0940\u0928 \u0926\u093f\u0935\u0938\u0940\u092f \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e \u0915\u0947 \u0932\u093f\u090f \u0928\u093e\u092e\u093e\u0902\u0915\u0928 \u0906\u092e\u0902\u0924\u094d\u0930\u093f\u0924 \u0939\u0948\u0902\u0964\n+PDF Size: 2.14 MB\n+21 \u0938\u0947 25 \u0926\u093f\u0938\u0902\u092c\u0930 2026 \u0924\u0915 \u0906\u092f\u094b\u091c\u093f\u0924 \u0939\u094b\u0928\u0947 \u0935\u093e\u0932\u0947 \"\u091f\u0940\u092e \u0928\u093f\u0930\u094d\u092e\u093e\u0923 \u0914\u0930 \u0928\u0947\u0924\u0943\u0924\u094d\u0935 \u0938\u093e\u0939\u0938\u093f\u0915 \u0936\u093f\u0935\u093f\u0930\u094b\u0902\" \u092a\u0930 \u0906\u0927\u093e\u0930\u093f\u0924 \u092a\u0941\u0928\u0930\u093e\u0935\u0932\u094b\u0915\u0928 \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e \u0915\u0947 \u0932\u093f\u090f \u090f\u0938\u090f\u0938\u0913 \u0914\u0930 \u091c\u0947\u090f\u0938\u0913 \u0915\u0947 \u0928\u093e\u092e\u093e\u0902\u0915\u0928 \u0939\u0947\u0924\u0941 \u0905\u0928\u0941\u0930\u094b\u0927\u0964\n+PDF Size: 761.79 KB\n \u0909\u0924\u094d\u0924\u0930\u0915\u093e\u0936\u0940 \u092e\u0947\u0902 \"\u090f\u0921\u0935\u0947\u0902\u091a\u0930 \u0915\u0948\u0902\u092a\u094b\u0902 \u092e\u0947\u0902 \u091f\u0940\u092e \u0928\u093f\u0930\u094d\u092e\u093e\u0923 \u0914\u0930 \u0928\u0947\u0924\u0943\u0924\u094d\u0935\" \u0935\u093f\u0937\u092f \u092a\u0930 \u0930\u093f\u092b\u094d\u0930\u0947\u0936\u0930 \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e MoSPI \u092e\u0947\u0902 \u0924\u0948\u0928\u093e\u0924 \u0938\u094d\u0924\u0930 6 \u0938\u0947 9 \u0924\u0915 \u0915\u0947 \u0938\u0940\u090f\u0938\u090f\u0938, \u0938\u0940\u090f\u0938\u090f\u0938, \u0938\u0940\u090f\u0938\u0938\u0940\u090f\u0938 \u0914\u0930 \u0905\u0928\u094d\u092f \u0905\u0927\u093f\u0915\u093e\u0930\u093f\u092f\u094b\u0902 \u0915\u0947 \u0928\u093e\u092e\u093e\u0902\u0915\u0928 \u0939\u0947\u0924\u0941 \u0905\u0928\u0941\u0930\u094b\u0927\u0964\n PDF Size: 946.94 KB\n-21 \u0938\u0947 25 \u0926\u093f\u0938\u0902\u092c\u0930 2026 \u0924\u0915 \u0906\u092f\u094b\u091c\u093f\u0924 \u0939\u094b\u0928\u0947 \u0935\u093e\u0932\u0947 \"\u091f\u0940\u092e \u0928\u093f\u0930\u094d\u092e\u093e\u0923 \u0914\u0930 \u0928\u0947\u0924\u0943\u0924\u094d\u0935 \u0938\u093e\u0939\u0938\u093f\u0915 \u0936\u093f\u0935\u093f\u0930\u094b\u0902\" \u092a\u0930 \u0906\u0927\u093e\u0930\u093f\u0924 \u092a\u0941\u0928\u0930\u093e\u0935\u0932\u094b\u0915\u0928 \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e \u0915\u0947 \u0932\u093f\u090f \u090f\u0938\u090f\u0938\u0913 \u0914\u0930 \u091c\u0947\u090f\u0938\u0913 \u0915\u0947 \u0928\u093e\u092e\u093e\u0902\u0915\u0928 \u0939\u0947\u0924\u0941 \u0905\u0928\u0941\u0930\u094b\u0927\u0964\n-PDF Size: 761.79 KB\n-2026-27 \u0915\u0947 \u0932\u093f\u090f APAR \u092a\u093e\u0920\u094d\u092f\u0915\u094d\u0930\u092e \u0914\u0930 iGOT \u092a\u094d\u0932\u0947\u091f\u092b\u093c\u0949\u0930\u094d\u092e \u092a\u0930 \u0939\u0930 \u092e\u0939\u0940\u0928\u0947 \u090f\u0915 \u0918\u0902\u091f\u0947 \u0915\u093e \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923 \u092a\u0942\u0930\u093e \u0915\u0930\u0928\u093e - \u092a\u0902\u091c\u0940\u0915\u0930\u0923\u0964\n-PDF Size: 249.08 KB\n-\u091c\u094d\u091e\u093e\u0928 \u092a\u094d\u0930\u0923\u093e\u0932\u093f\u092f\u094b\u0902 \u092a\u0930 \u0938\u092e\u093f\u0924\u093f \u0915\u0940 \u0930\u093f\u092a\u094b\u0930\u094d\u091f - \u0905\u0930\u094d\u0925\u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e \u092e\u0947\u0902 \u091c\u094d\u091e\u093e\u0928 \u0914\u0930 \u091c\u094d\u091e\u093e\u0928-\u0909\u0924\u094d\u092a\u093e\u0926\u094b\u0902 \u0915\u0947 \u092f\u094b\u0917\u0926\u093e\u0928 \u0915\u094b \u092e\u093e\u092a\u0928\u0947 \u0915\u0947 \u0922\u093e\u0902\u091a\u0947 \u092a\u0930 \u0915\u093e\u0930\u094d\u0930\u0935\u093e\u0908 \u092f\u094b\u0917\u094d\u092f \u0928\u0940\u0924\u093f \u092a\u0924\u094d\u0930\n-PDF Size: 1.46 MB\n \u0914\u0930 \u092a\u0922\u093c\u0947\u0902\n@@ -224,3 +226,3 @@\n Links to install GoIStats app\n-\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3229379\n+\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3229392\n Sourced from Google Analytics"
+    "diff": "@@ -226,5 +226,5 @@\n Links to install GoIStats app\n-\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3229392\n+\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3229402\n Sourced from Google Analytics\n-\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 01/12/2026 11:30AM\n+\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 03/12/2026 08:30AM\n \u0917\u094b\u092a\u0928\u0940\u092f\u0924\u093e \u0928\u0940\u0924\u093f"
   },
   {
-    "ts": "2026-12-02T11:30:26+00:00",
+    "ts": "2026-12-03T03:27:17+00:00",
     "slug": "mnre",
     "name": "New and Renewable Energy",
     "url": "https://mnre.gov.in/",
@@ -203,7 +125,7 @@
     "detail": "only 0 chars extracted (floor 400)"
   },
   {
-    "ts": "2026-12-02T11:30:28+00:00",
+    "ts": "2026-12-03T03:27:19+00:00",
     "slug": "dst",
     "name": "Science and Technology",
     "url": "https://dst.gov.in/",
@@ -211,31 +133,28 @@
     "detail": "only 0 chars extracted (floor 400)"
   },
   {
-    "ts": "2026-12-02T11:30:33+00:00",
+    "ts": "2026-12-03T03:27:25+00:00",
     "slug": "cag",
     "name": "Comptroller and Auditor General",
     "url": "https://cag.gov.in/en",
     "notes": "Audit reports land here before they are tabled in the press.",
     "type": "change",
-    "added": 2,
+    "added": 0,
     "removed": 0,
-    "sample_added": [
-      "28 Nov, 2026",
-      "PRESS RELEASE - 28th November 2026 - CAG approved 249 reports in 2025-26, Audit interventions led to recovery of Rs 4,251 crore"
-    ],
+    "sample_added": [],
     "sample_removed": [],
-    "diff": "@@ -296,5 +296,5 @@\n 12-August, 2026\n+Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...\n+12-August, 2026\n Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...\n-12-August, 2026\n-Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...\n 02-April, 2026\n@@ -559,2 +559,4 @@\n View All\n+28 Nov, 2026\n+PRESS RELEASE - 28th November 2026 - CAG approved 249 reports in 2025-26, Audit interventions led to recovery of Rs 4,251 crore\n 27 Nov, 2026\n@@ -590,3 +592,3 @@\n 23 Mar, 2026\n-PRESS RELEASE - 24th March 2026 - Audit report on Revenue Sector and Economic, Social and General Sectors and PSUs Submitted in Delhi Assembly\n+PRESS RELEASE - 24th March 2026 - Audit Report on State Finances of Government of NCT Delhi for the year ended 31 March 2023 Submitted in Assembly\n 23 Mar, 2026\n@@ -604,3 +606,3 @@\n 23 Mar, 2026\n-PRESS RELEASE - 24th March 2026 - Audit Report on State Finances of Government of NCT Delhi for the year ended 31 March 2023 Submitted in Assembly\n+PRESS RELEASE - 24th March 2026 - Audit report on Revenue Sector and Economic, Social and General Sectors and PSUs Submitted in Delhi Assembly\n 08 Mar, 2026\n@@ -622,33 +624,33 @@\n 17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG COMPLIANCE AUDIT REPORT ON CIVIL AND COMMERCIAL TABLED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON DEFENCE PUBLIC SECTOR UNDERTAKINGS TABLED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON SCIENTIFIC AND ENVIRONMENTAL MINISTRIES/DEPARTMENTS PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON EX-SERVICEMEN CONTRIBUTORY HEALTH SCHEME PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON RAILWAYS PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON CPSEs - GOVERNMENT (COMMERCIAL) PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT on DUTY DRAWBACK SCHEME PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON GST PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON DEEN DAYAL UPADHYAYA GRAM JYOTI YOJANA / PRADHAN MANTRI SAHAJ BIJLI HAR GHAR YOJANA PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAGs COMPLIANCE AUDIT REPORT ON CUSTOMS PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - AUDIT REPORT ON PERFORMANCE OF BLAST FURNACES IN SAIL PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON SKILL DEVELOPMENT UNDER PRADHAN MANTRI KAUSHAL VIKAS YOJANA PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON DEFENCE SERVICES-ARMY PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+PRESS RELEASE - 18th December 2025 - CAG COMPLIANCE AUDIT REPORT ON RAILWAYS PRESENTED IN PARLIAMENT\n+17 Dec, 2025\n+\u092a\u094d\u0930\u0947\u0938 \u0935\u093f\u091c\u094d\u091e\u092a\u094d\u0924\u093f - 18 \u0926\u093f\u0938\u0902\u092c\u0930, 2025 - \u0930\u0947\u0932\u0935\u0947 \u092a\u0930 \u0928\u093f\u092f\u0902\u0924\u094d\u0930\u0915 \u090f\u0935\u0902 \u092e\u0939\u093e\u0932\u0947\u0916\u093e\u092a\u0930\u0940\u0915\u094d\u0937\u0915 \u0915\u093e \u0905\u0928\u0941\u092a\u093e\u0932\u0928 \u0932\u0947\u0916\u093e\u092a\u0930\u0940\u0915\u094d\u0937\u093e \u092a\u094d\u0930\u0924\u093f\u0935\u0947\u0926\u0928 \u0938\u0902\u0938\u0926 \u092e\u0947\u0902 \u092a\u094d\u0930\u0938\u094d\u0924\u0941\u0924\u0964\n+17 Dec, 2025\n \u092a\u094d\u0930\u0947\u0938 \u0935\u093f\u091c\u094d\u091e\u092a\u094d\u0924\u093f - 18 \u0926\u093f\u0938\u0902\u092c\u0930, 2025 - \u092d\u093e\u0930\u0924 \u0915\u0947 \u0928\u093f\u092f\u0902\u0924\u094d\u0930\u0915 \u090f\u0935\u0902 \u092e\u0939\u093e\u0932\u0947\u0916\u093e\u092a\u0930\u0940\u0915\u094d\u0937\u0915 \u0915\u0947 \u0905\u0928\u0941\u092a\u093e\u0932\u0928 \u0932\u0947\u0916\u093e\u092a\u0930\u0940\u0915\u094d\u0937\u093e-\u0938\u093f\u0935\u093f\u0932 \u090f\u0935\u0902 \u0935\u093e\u0923\u093f\u091c\u094d\u092f\u093f\u0915 \u0932\u0947\u0916\u093e\u092a\u0930\u0940\u0915\u094d\u0937\u093e \u092a\u094d\u0930\u0924\u093f\u0935\u0947\u0926\u0928 \u0938\u0902\u0938\u0926 \u092e\u0947\u0902 \u092a\u094d\u0930\u0938\u094d \u0924\u0941\u0924\u0964\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG COMPLIANCE AUDIT REPORT ON CIVIL AND COMMERCIAL TABLED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON DEFENCE PUBLIC SECTOR UNDERTAKINGS TABLED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON SCIENTIFIC AND ENVIRONMENTAL MINISTRIES/DEPARTMENTS PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON EX-SERVICEMEN CONTRIBUTORY HEALTH SCHEME PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON RAILWAYS PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON CPSEs - GOVERNMENT (COMMERCIAL) PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT on DUTY DRAWBACK SCHEME PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON GST PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON DEEN DAYAL UPADHYAYA GRAM JYOTI YOJANA / PRADHAN MANTRI SAHAJ BIJLI HAR GHAR YOJANA PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAGs COMPLIANCE AUDIT REPORT ON CUSTOMS PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - AUDIT REPORT ON PERFORMANCE OF BLAST FURNACES IN SAIL PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON SKILL DEVELOPMENT UNDER PRADHAN MANTRI KAUSHAL VIKAS YOJANA PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG AUDIT REPORT ON DEFENCE SERVICES-ARMY PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-PRESS RELEASE - 18th December 2025 - CAG COMPLIANCE AUDIT REPORT ON RAILWAYS PRESENTED IN PARLIAMENT\n-17 Dec, 2025\n-\u092a\u094d\u0930\u0947\u0938 \u0935\u093f\u091c\u094d\u091e\u092a\u094d\u0924\u093f - 18 \u0926\u093f\u0938\u0902\u092c\u0930, 2025 - \u0930\u0947\u0932\u0935\u0947 \u092a\u0930 \u0928\u093f\u092f\u0902\u0924\u094d\u0930\u0915 \u090f\u0935\u0902 \u092e\u0939\u093e\u0932\u0947\u0916\u093e\u092a\u0930\u0940\u0915\u094d\u0937\u0915 \u0915\u093e \u0905\u0928\u0941\u092a\u093e\u0932\u0928 \u0932\u0947\u0916\u093e\u092a\u0930\u0940\u0915\u094d\u0937\u093e \u092a\u094d\u0930\u0924\u093f\u0935\u0947\u0926\u0928 \u0938\u0902\u0938\u0926 \u092e\u0947\u0902 \u092a\u094d\u0930\u0938\u094d\u0924\u0941\u0924\u0964\n 16 Dec, 2025\n@@ -660,5 +662,5 @@\n 24 Nov, 2025\n+PRESS RELEASE - 25th November 2025 - CAG UNDERSCORES IMPORTANCE OF SOUTH : SOUTH COOPERATION IN DIGITAL AUDIT AND GOVERNANCE\n+24 Nov, 2025\n PRESS RELEASE - 25th November 2025 - SHRI MURTHY EMPHASISES ON THE COLLABORATION NEEDS FOR PREPERATION OF ROBUST NATURAL RESOURCE ACCOUNTS\n-24 Nov, 2025\n-PRESS RELEASE - 25th November 2025 - CAG UNDERSCORES IMPORTANCE OF SOUTH : SOUTH COOPERATION IN DIGITAL AUDIT AND GOVERNANCE\n 21 Nov, 2025"
+    "diff": "@@ -296,5 +296,5 @@\n 12-August, 2026\n+Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...\n+12-August, 2026\n Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...\n-12-August, 2026\n-Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...\n 02-April, 2026"
   },
   {
-    "ts": "2026-12-02T11:31:40+00:00",
+    "ts": "2026-12-03T03:28:32+00:00",
     "slug": "finmin",
     "name": "Finance Ministry",
     "url": "https://finmin.gov.in/",
     "type": "error",
-    "detail": "ConnectTimeout: HTTPSConnectionPool(host='finmin.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='finmin.gov.in', port=443) at 0x7e650e64e390>, 'Connection to finmin.gov.in timed out. (connect timeout=30)'))"
+    "detail": "ConnectTimeout: HTTPSConnectionPool(host='finmin.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='finmin.gov.in', port=443) at 0x7ceb95caaa20>, 'Connection to finmin.gov.in timed out. (connect timeout=30)'))"
   },
   {
-    "ts": "2026-12-02T11:31:41+00:00",
+    "ts": "2026-12-03T03:28:34+00:00",
     "slug": "commerce-dept",
     "name": "Department of Commerce",
     "url": "https://commerce.gov.in/",
@@ -243,230 +162,153 @@
     "detail": "only 0 chars extracted (floor 400)"
   },
   {
-    "ts": "2026-12-02T11:31:46+00:00",
+    "ts": "2026-12-03T03:28:36+00:00",
     "slug": "rbi-press",
     "name": "RBI \u2014 press releases",
     "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
     "notes": "Highest-yield page on the list for a business desk.",
     "type": "change",
-    "added": 9,
-    "removed": 13,
+    "added": 4,
+    "removed": 14,
     "sample_added": [
-      "Dec 02, 2026",
-      "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 \u2013 Nasik Jilha Mahila Vikas Sahakari Bank Ltd., Nasik \u2013 Extension of Period",
-      "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
-      "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
-      "Result of the Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
-      "Money Market Operations as on December 01, 2026",
-      "Processing of Applications Received Under the Citizen\u2019s Charter - Status as on November 30, 2026",
-      "(652 kb)",
-      "Website last updated date: Dec 02, 2026"
+      "RBI invites public comments on the Draft \u201cReserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026\u201d",
+      "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 03, 2026",
+      "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+      "RBI releases Annual Report of Ombudsman Scheme, 2025-26"
     ],
     "sample_removed": [
-      "Processing of Applications Received Under the Citizen\u2019s Charter Status as on November 30, 2026",
-      "Nov 20, 2026",
-      "Conversion/Switch of State Government Securities",
-      "RBI to conduct 4-day Variable Rate Repo (VRR) auction under LAF on November 23, 2026",
-      "RBI imposes monetary penalty on Fusion Finance Limited",
-      "Result of the Second 3-day Variable Rate Repo (VRR) auction held on November 20, 2026",
-      "Reserve Bank issues Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026",
-      "RBI to conduct Second 3-day Variable Rate Repo (VRR) auction under LAF on November 20, 2026",
-      "Result of the 3-day Variable Rate Repo (VRR) auction held on November 20, 2026",
-      "Result of Underwriting Auction conducted on November 20, 2026",
-      "Money Market Operations as on November 19, 2026",
-      "(652 KB)",
-      "Website last updated date: Dec 01, 2026"
+      "Nov 23, 2026",
+      "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on November 25, 2026",
+      "Governor, Reserve Bank of India meets Managing Directors & Chief Executive Officers of select NBFCs, HFCs and Industry Representatives in Mumbai on November 23, 2026",
+      "Governor, Reserve Bank of India meets Chairpersons and Managing Directors & Chief Executive Officers of select UCBs and Industry Representatives in Mumbai on November 23, 2026",
+      "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series I due on November 25, 2026",
+      "Reserve Bank (Securitisation Transactions) Amendment Directions, 2026",
+      "RBI issues Draft Amendment Directions for \u2018Preventive Safeguards for Electronic Banking Transactions (EBTs)\u2019",
+      "RBI releases 2026 list of Domestic Systemically Important Banks (D-SIBs)",
+      "Money Market Operations as on November 22, 2026",
+      "Money Market Operations as on November 21, 2026",
+      "Result of the 2-day Variable Rate Repo (VRR) auction held on November 23, 2026",
+      "Result of the 4-day Variable Rate Repo (VRR) auction held on November 23, 2026",
+      "RBI to conduct 2-day Variable Rate Repo (VRR) auction under LAF on November 23, 2026",
+      "Money Market Operations as on November 20, 2026"
     ],
-    "diff": "@@ -95,2 +95,10 @@\n Press Releases\n+Dec 02, 2026\n+Treasury Bills: Full Auction Result\n+91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off\n+Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 \u2013 Nasik Jilha Mahila Vikas Sahakari Bank Ltd., Nasik \u2013 Extension of Period\n+Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 02, 2026\n+RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026\n+Result of the Overnight Variable Rate Repo (VRR) auction held on December 02, 2026\n+Money Market Operations as on December 01, 2026\n Dec 01, 2026\n@@ -99,3 +107,3 @@\n Developments in India\u2019s Balance of Payments during the Second Quarter (July-September) of 2026-27\n-Processing of Applications Received Under the Citizen\u2019s Charter Status as on November 30, 2026\n+Processing of Applications Received Under the Citizen\u2019s Charter - Status as on November 30, 2026\n State Government Securities - Full Auction Result\n@@ -180,16 +188,2 @@\n Money Market Operations as on November 20, 2026\n-Nov 20, 2026\n-Conversion/Switch of State Government Securities\n-RBI to conduct 4-day Variable Rate Repo (VRR) auction under LAF on November 23, 2026\n-RBI imposes monetary penalty on Fusion Finance Limited\n-Auction of 91-Day, 182-Day and 364-Day Treasury Bills\n-Reserve Bank of India \u2013 Bulletin Weekly Statistical Supplement \u2013 Extract\n-Government Stock - Full Auction Results\n-Government Stock - Auction Results: Cut-off\n-Result of the Second 3-day Variable Rate Repo (VRR) auction held on November 20, 2026\n-Reserve Bank issues Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026\n-RBI to conduct Second 3-day Variable Rate Repo (VRR) auction under LAF on November 20, 2026\n-Result of the 3-day Variable Rate Repo (VRR) auction held on November 20, 2026\n-Result of Underwriting Auction conducted on November 20, 2026\n-Money Market Operations as on November 19, 2026\n All Months\n@@ -698,3 +692,3 @@\n RBI\u2019s Vision and Values\n-(652 KB)\n+(652 kb)\n Right to Information Act\n@@ -714,3 +708,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Dec 01, 2026\n+Website last updated date: Dec 02, 2026\n Web Information Manager"
+    "diff": "@@ -96,2 +96,6 @@\n Dec 02, 2026\n+RBI invites public comments on the Draft \u201cReserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026\u201d\n+RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 03, 2026\n+RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs\n+RBI releases Annual Report of Ombudsman Scheme, 2025-26\n Treasury Bills: Full Auction Result\n@@ -171,19 +175,2 @@\n Money Market Operations as on November 23, 2026\n-Nov 23, 2026\n-RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on November 25, 2026\n-Governor, Reserve Bank of India meets Managing Directors & Chief Executive Officers of select NBFCs, HFCs and Industry Representatives in Mumbai on November 23, 2026\n-Governor, Reserve Bank of India meets Chairpersons and Managing Directors & Chief Executive Officers of select UCBs and Industry Representatives in Mumbai on November 23, 2026\n-Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series I due on November 25, 2026\n-Auction of Government of India Dated Securities\n-Reserve Bank (Securitisation Transactions) Amendment Directions, 2026\n-State Government Securities - Full Auction Result\n-RBI issues Draft Amendment Directions for \u2018Preventive Safeguards for Electronic Banking Transactions (EBTs)\u2019\n-RBI releases 2026 list of Domestic Systemically Important Banks (D-SIBs)\n-Result of Yield/Price Based Auction of State Government Securities\n-Money Market Operations as on November 22, 2026\n-Money Market Operations as on November 21, 2026\n-Result of the 2-day Variable Rate Repo (VRR) auction held on November 23, 2026\n-Result of the 4-day Variable Rate Repo (VRR) auction held on November 23, 2026\n-RBI to conduct 2-day Variable Rate Repo (VRR) auction under LAF on November 23, 2026\n-Money Market Operations as on November 20, 2026\n All Months"
   },
   {
-    "ts": "2026-12-02T11:31:47+00:00",
-    "slug": "rbi-notifications",
-    "name": "RBI \u2014 notifications",
-    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
-    "notes": "",
-    "type": "change",
-    "added": 2,
-    "removed": 2,
-    "sample_added": [
-      "(652 kb)",
-      "Website last updated date: Dec 02, 2026"
-    ],
-    "sample_removed": [
-      "(652 KB)",
-      "Website last updated date: Dec 01, 2026"
-    ],
-    "diff": "@@ -623,3 +623,3 @@\n RBI\u2019s Vision and Values\n-(652 KB)\n+(652 kb)\n Right to Information Act\n@@ -639,3 +639,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Dec 01, 2026\n+Website last updated date: Dec 02, 2026\n Web Information Manager"
-  },
-  {
-    "ts": "2026-12-02T11:31:50+00:00",
+    "ts": "2026-12-03T03:28:40+00:00",
     "slug": "sebi",
     "name": "SEBI \u2014 all listings",
     "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListingAll=yes",
     "notes": "Every SEBI posting in one dated stream, newest first. Server-rendered.",
     "type": "change",
-    "added": 21,
-    "removed": 17,
+    "added": 5,
+    "removed": 6,
     "sample_added": [
-      "1 to 25 of 85510 records",
-      "Dec 02, 2026",
-      "Notice of attachment of Bank account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
-      "Dec 02, 2026",
-      "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
-      "Dec 02, 2026",
-      "Mahindra Manulife Money Market Fund",
-      "Dec 02, 2026",
-      "Appeal No. 7170 of 2026 filed by Ashok Kumar Jain",
-      "Dec 02, 2026",
-      "Kotak Nifty India Defence Equal Weight ETF",
-      "Dec 02, 2026",
-      "Meganet Technologies Global Limited \u2013 DRHP",
-      "Meganet Technologies Global Limited \u2013 Draft Abridged Prospectus",
-      "Dec 02, 2026",
-      "Gujarat Victory Forgings Limited \u2013 RHP",
-      "Gujarat Victory Forgings Limited \u2013 Abridged Prospectus",
-      "Foseco Crucible (India) Limited",
-      "Vesuvius India Limited",
-      "Notice of Attachment dated November 30, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited in the matter of Investowryght Research Analytics Private Limited",
-      "1 to 25 of 85510 records"
+      "1 to 25 of 85513 records",
+      "Advisory regarding Investment in Unregulated Products, including Foreign Securities",
+      "Informal Guidance",
+      "Request for Informal Guidance by way of an Interpretive Letter under the Securities and Exchange Board of India (Informal Guidance) Scheme, 2025 regarding provisions of Securities and Exchange Board of India (Mutual Funds) Regulations, 2026, Master Circular for Mutual Funds dated March 20, 2026, Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+      "1 to 25 of 85513 records"
     ],
     "sample_removed": [
-      "1 to 25 of 85500 records",
-      "Adjudication Order in the matter of Lyka Labs Limited",
-      "Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9328 of 2026.",
-      "Notice of Demand under Recovery Certificate number 9327 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9327 of 2026.",
-      "Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser - Insight Research",
-      "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited",
-      "TMC TRANSFORMERS (INDIA) LIMITED - RHP",
-      "TMC TRANSFORMERS (INDIA) LIMITED - Abridged Prospectus",
-      "HDFC BSE Capital Markets ETF",
-      "Travelstack Tech Limited - RHP",
-      "Travelstack Tech Limited - Abridged Prospectus",
-      "Publications",
-      "SEBI Bulletin - November 2026",
-      "[Annexure Tables]",
-      "[Capital Market Snapshot]",
-      "HGS (INDIA) LIMITED - Prospectus",
-      "1 to 25 of 85500 records"
+      "1 to 25 of 85510 records",
+      "Nov 30, 2026",
+      "Notice of Attachment dated November 30, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited in the matter of Investowryght Research Analytics Private Limited",
+      "Nov 30, 2026",
+      "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+      "1 to 25 of 85510 records"
     ],
-    "diff": "@@ -104,3 +104,3 @@\n Reset\n-1 to 25 of 85500 records\n+1 to 25 of 85510 records\n \uf105\n@@ -109,2 +109,25 @@\n Title\n+Dec 02, 2026\n+Recovery Proceedings\n+Notice of attachment of Bank account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)\n+Dec 02, 2026\n+Recovery Proceedings\n+Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)\n+Dec 02, 2026\n+Mutual Funds\n+Mahindra Manulife Money Market Fund\n+Dec 02, 2026\n+Orders\n+Appeal No. 7170 of 2026 filed by Ashok Kumar Jain\n+Dec 02, 2026\n+Mutual Funds\n+Kotak Nifty India Defence Equal Weight ETF\n+Dec 02, 2026\n+Public Issues\n+Meganet Technologies Global Limited \u2013 DRHP\n+Meganet Technologies Global Limited \u2013 Draft Abridged Prospectus\n+Dec 02, 2026\n+Public Issues\n+Gujarat Victory Forgings Limited \u2013 RHP\n+Gujarat Victory Forgings Limited \u2013 Abridged Prospectus\n Dec 01, 2026\n@@ -151,2 +174,11 @@\n Bandhan Fixed Maturity plan (FMP) series 222-227\n+Dec 01, 2026\n+Takeovers\n+Foseco Crucible (India) Limited\n+Dec 01, 2026\n+Takeovers\n+Vesuvius India Limited\n+Nov 30, 2026\n+Recovery Proceedings\n+Notice of Attachment dated November 30, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited in the matter of Investowryght Research Analytics Private Limited\n Nov 30, 2026\n@@ -154,37 +186,3 @@\n Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)\n-Nov 30, 2026\n-Orders\n-Adjudication Order in the matter of Lyka Labs Limited\n-Nov 30, 2026\n-Recovery Proceedings\n-Notice of Demand under Recovery Certificate number 9328 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9328 of 2026.\n-Nov 30, 2026\n-Recovery Proceedings\n-Notice of Demand under Recovery Certificate number 9327 of 2026 dated November 30, 2026, issued to Mr. Indrajeet Dey (Proprietor of Tradex Incorporation) (PAN: BATPD5150Q) [Defaulter] in the matter of Unregistered Investment Advisory by Mr. Indrajeet Dey (Proprietor of Tradex Incorporation): under Recovery Certificate No. 9327 of 2026.\n-Nov 30, 2026\n-Orders\n-Order in respect of Mr. Anil Gurjar in the matter of Unregistered Investment Adviser - Insight Research\n-Nov 30, 2026\n-Orders\n-Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited\n-Nov 30, 2026\n-Public Issues\n-TMC TRANSFORMERS (INDIA) LIMITED - RHP\n-TMC TRANSFORMERS (INDIA) LIMITED - Abridged Prospectus\n-Nov 30, 2026\n-Mutual Funds\n-HDFC BSE Capital Markets ETF\n-Nov 30, 2026\n-Public Issues\n-Travelstack Tech Limited - RHP\n-Travelstack Tech Limited - Abridged Prospectus\n-Nov 30, 2026\n-Publications\n-SEBI Bulletin - November 2026\n-[Annexure Tables]\n-[Capital Market Snapshot]\n-Nov 30, 2026\n-Public Issues\n-HGS (INDIA) LIMITED - Prospectus\n-1 to 25 of 85500 records\n+1 to 25 of 85510 records\n \uf105"
+    "diff": "@@ -104,3 +104,3 @@\n Reset\n-1 to 25 of 85510 records\n+1 to 25 of 85513 records\n \uf105\n@@ -109,2 +109,5 @@\n Title\n+Dec 02, 2026\n+Press Releases\n+Advisory regarding Investment in Unregulated Products, including Foreign Securities\n Dec 02, 2026\n@@ -118,2 +121,5 @@\n Mahindra Manulife Money Market Fund\n+Dec 02, 2026\n+Informal Guidance\n+Request for Informal Guidance by way of an Interpretive Letter under the Securities and Exchange Board of India (Informal Guidance) Scheme, 2025 regarding provisions of Securities and Exchange Board of India (Mutual Funds) Regulations, 2026, Master Circular for Mutual Funds dated March 20, 2026, Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015\n Dec 02, 2026\n@@ -180,9 +186,3 @@\n Vesuvius India Limited\n-Nov 30, 2026\n-Recovery Proceedings\n-Notice of Attachment dated November 30, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited in the matter of Investowryght Research Analytics Private Limited\n-Nov 30, 2026\n-Orders\n-Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)\n-1 to 25 of 85510 records\n+1 to 25 of 85513 records\n \uf105"
   },
   {
-    "ts": "2026-12-02T11:31:54+00:00",
+    "ts": "2026-12-03T03:28:43+00:00",
     "slug": "egazette",
     "name": "eGazette",
     "url": "https://egazette.gov.in/",
     "notes": "Rules and tariff notifications appear here before any press release.",
     "type": "change",
-    "added": 9,
-    "removed": 7,
+    "added": 12,
+    "removed": 12,
     "sample_added": [
+      "Ministry of Commerce and Industry",
+      "Extension of the timeline for conversion of i...",
+      "CG-DL-E-02122026-278387",
+      "Ministry of Commerce and Industry",
+      "Amendment in import policy of raw sugar class...",
+      "CG-DL-E-02122026-278386",
+      "Government of The National Capital Territory of Delhi",
+      "Prohibit the blowing of horns by any motor ve...",
+      "SG-DL-E-02122026-278385",
+      "Ministry of Culture",
+      "Notification regarding KBOPL Act...",
+      "CG-DL-E-02122026-278384"
+    ],
+    "sample_removed": [
       "Ministry of Defence",
       "PROMOTION...",
       "CG-DL-E-02122026-278373",
       "Ministry of Defence",
       "SRO 82...",
       "CG-DL-E-02122026-278372",
+      "Ministry of Finance",
+      "Fish Harvested by Indian Flagged Fishing Vess...",
       "CG-DL-E-02122026-278371",
+      "Ministry of Railways",
       "20A publication...",
       "CG-MP-E-02122026-278370"
     ],
-    "sample_removed": [
-      "Corrigendum for Notification bearing G.S.R. 1...",
-      "CG-DL-E-01122026-278355",
-      "7ALOCOPHULERA...",
-      "CG-RJ-E-01122026-278354",
-      "7APSIREHSR...",
-      "CG-RJ-E-01122026-278353",
-      "CG-DL-E-01122026-278352"
-    ],
-    "diff": "@@ -58,14 +58,14 @@\n Download\n-Ministry of Finance\n-Corrigendum for Notification bearing G.S.R. 1...\n-CG-DL-E-01122026-278355\n-Ministry of Railways\n-7ALOCOPHULERA...\n-CG-RJ-E-01122026-278354\n-Ministry of Railways\n-7APSIREHSR...\n-CG-RJ-E-01122026-278353\n+Ministry of Defence\n+PROMOTION...\n+CG-DL-E-02122026-278373\n+Ministry of Defence\n+SRO 82...\n+CG-DL-E-02122026-278372\n Ministry of Finance\n Fish Harvested by Indian Flagged Fishing Vess...\n-CG-DL-E-01122026-278352\n+CG-DL-E-02122026-278371\n+Ministry of Railways\n+20A publication...\n+CG-MP-E-02122026-278370\n View All....."
+    "diff": "@@ -58,14 +58,14 @@\n Download\n-Ministry of Defence\n-PROMOTION...\n-CG-DL-E-02122026-278373\n-Ministry of Defence\n-SRO 82...\n-CG-DL-E-02122026-278372\n-Ministry of Finance\n-Fish Harvested by Indian Flagged Fishing Vess...\n-CG-DL-E-02122026-278371\n-Ministry of Railways\n-20A publication...\n-CG-MP-E-02122026-278370\n+Ministry of Commerce and Industry\n+Extension of the timeline for conversion of i...\n+CG-DL-E-02122026-278387\n+Ministry of Commerce and Industry\n+Amendment in import policy of raw sugar class...\n+CG-DL-E-02122026-278386\n+Government of The National Capital Territory of Delhi\n+Prohibit the blowing of horns by any motor ve...\n+SG-DL-E-02122026-278385\n+Ministry of Culture\n+Notification regarding KBOPL Act...\n+CG-DL-E-02122026-278384\n View All....."
   },
   {
-    "ts": "2026-12-02T11:31:59+00:00",
-    "slug": "dipam",
-    "name": "DIPAM \u2014 disinvestment",
-    "url": "https://dipam.gov.in/",
-    "notes": "",
+    "ts": "2026-12-03T03:29:46+00:00",
+    "slug": "dor",
+    "name": "Revenue Department",
+    "url": "https://dor.gov.in/",
+    "type": "error",
+    "detail": "ConnectTimeout: HTTPSConnectionPool(host='dor.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='dor.gov.in', port=443) at 0x7ceb95f6c4a0>, 'Connection to dor.gov.in timed out. (connect timeout=30)'))"
+  },
+  {
+    "ts": "2026-12-03T03:30:30+00:00",
+    "slug": "cci",
+    "name": "Competition Commission of India",
+    "url": "https://www.cci.gov.in/",
+    "notes": "Merger clearances and penalty orders.",
     "type": "change",
-    "added": 1,
-    "removed": 1,
+    "added": 4,
+    "removed": 4,
     "sample_added": [
-      "Market Monitor - 01.12.2026"
+      "CCI approves the acquisition of 50% of the shares of Jorf Fertilizers Company I, S.A. by KAES Phosphate Holdings, LLC",
+      "Commission approves the acquisition of the share capital of Happiest Minds Technologies Limited (\u201cHMTL\u201d) by ITC Infotech India Limited (ITC Infotech) and the subsequent merger of HMTL with and into ITC Infotech.",
+      "Commission approves the subscription to certain shares of Big Tree Entertainment Private Limited (Target) by Broadway Asia Holdings II Pte. Ltd. (Acquirer)",
+      "Website last updated on : 02/12/2026 |"
     ],
     "sample_removed": [
-      "Market Monitor - 30.11.2026"
+      "Commission approves acquisition of 100% of the issued share capital of Solenergi Power Private Limited (Target) by Aditya Birla Renewables Limited (Acquirer)",
+      "Commission approves acquisition of the equity share capital of IntelliSmart Infrastructure Private Limited (Target) by Adani Energy Solutions Limited (Acquirer)",
+      "Commission approves acquisition by Integrace Private Limited of share capital of Universal Nutriscience Private Limited and certain related transaction.",
+      "Website last updated on : 01/12/2026 |"
     ],
-    "diff": "@@ -184,3 +184,3 @@\n MARKET MONITOR\n-Market Monitor - 30.11.2026\n+Market Monitor - 01.12.2026\n View All"
+    "diff": "@@ -92,2 +92,5 @@\n View All\n+CCI approves the acquisition of 50% of the shares of Jorf Fertilizers Company I, S.A. by KAES Phosphate Holdings, LLC\n+Commission approves the acquisition of the share capital of Happiest Minds Technologies Limited (\u201cHMTL\u201d) by ITC Infotech India Limited (ITC Infotech) and the subsequent merger of HMTL with and into ITC Infotech.\n+Commission approves the subscription to certain shares of Big Tree Entertainment Private Limited (Target) by Broadway Asia Holdings II Pte. Ltd. (Acquirer)\n Commission approves proposed combination involving Samara Alternate Investment Fund \u2013 Scheme I LVF, Samara Alternate Investment Fund III India, Calyx Container Terminals Private Limited, and Associated Road Carriers Limited\n@@ -99,5 +102,2 @@\n Commission approves acquisition of certain stake in Vodafone Group PLC by Vega SAS.\n-Commission approves acquisition of 100% of the issued share capital of Solenergi Power Private Limited (Target) by Aditya Birla Renewables Limited (Acquirer)\n-Commission approves acquisition of the equity share capital of IntelliSmart Infrastructure Private Limited (Target) by Adani Energy Solutions Limited (Acquirer)\n-Commission approves acquisition by Integrace Private Limited of share capital of Universal Nutriscience Private Limited and certain related transaction.\n View All\n@@ -130,2 +130,2 @@\n Copyright \u00a9 2026 Competition Commission of India, Government of India.\n-Website last updated on : 01/12/2026 |\n+Website last updated on : 02/12/2026 |"
   },
   {
-    "ts": "2026-12-02T11:32:36+00:00",
+    "ts": "2026-12-03T03:30:32+00:00",
     "slug": "trai",
     "name": "TRAI",
     "url": "https://www.trai.gov.in/",
     "notes": "",
     "type": "change",
-    "added": 3,
-    "removed": 6,
-    "sample_added": [
-      "2nd December 2026",
-      "TRAI releases Telecom Subscription Data as on October 2026",
-      "2 December, 2026"
-    ],
-    "sample_removed": [
-      "13th November 2026",
-      "TRAI releases Quarterly Highlights of Action Against Unsolicited Commercial Communications (UCC) For the period 01.07.2026 to 30.09.2026",
-      "ITU Workshop on TSQ & SG-12RG-AP Meeting",
-      "02/12/2026",
-      "Hyderabad, Telangana",
-      "1 December, 2026"
-    ],
-    "diff": "@@ -213,2 +213,8 @@\n View All\n+2nd December 2026\n+TRAI releases Telecom Subscription Data as on October 2026\n+Explore\n+1st December 2026\n+TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026\n+Explore\n 1st December 2026\n@@ -216,5 +222,2 @@\n Explore\n-1st December 2026\n-TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026\n-Explore\n 30th November 2026\n@@ -223,6 +226,9 @@\n 27th November 2026\n+TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026\n+Explore\n+27th November 2026\n TRAI extends use of the 1601-series for Service and Transactional Voice Calls to Additional Sectors under Phase-II\n Explore\n-27th November 2026\n-TRAI releases The Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026\n+26th November 2026\n+TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh.\n Explore\n@@ -231,5 +237,2 @@\n Explore\n-26th November 2026\n-TRAI Assesses Mobile Network Quality Across Una, Mandi, Joginder Nagar and nearby areas of Himachal Pradesh.\n-Explore\n 25th November 2026\n@@ -239,5 +242,2 @@\n Extension of last date for submission of comments from stakeholders on the Draft Telecommunication (Broadcasting & Cable) Services DRM Based Digital Addressable Systems Audit Manual, 2026\n-Explore\n-13th November 2026\n-TRAI releases Quarterly Highlights of Action Against Unsolicited Commercial Communications (UCC) For the period 01.07.2026 to 30.09.2026\n Explore\n@@ -253,9 +253,2 @@\n View All\n-ITU Workshop on TSQ & SG-12RG-AP Meeting\n-Date :\n-02/12/2026\n-Time :\n-10:00 AM\n-Location :\n-Hyderabad, Telangana\n Consumer Outreach Program at Hamirpur (Himachal Pradesh) by RO DELHI\n@@ -421,2 +414,2 @@\n Visitors:\n-1 December, 2026\n+2 December, 2026"
-  },
-  {
-    "ts": "2026-12-02T11:32:37+00:00",
-    "slug": "dgca",
-    "name": "DGCA",
-    "url": "https://www.dgca.gov.in/",
-    "notes": "",
-    "type": "change",
-    "added": 1,
-    "removed": 1,
-    "sample_added": [
-      "thereof.."
-    ],
-    "sample_removed": [
-      "thereof."
-    ],
-    "diff": "@@ -669,3 +669,3 @@\n reflect those of the DGCA, MCA, GOI, or any agency or entities\n-thereof.\n+thereof..\n Close"
-  },
-  {
-    "ts": "2026-12-02T11:32:44+00:00",
-    "slug": "ibbi",
-    "name": "IBBI \u2014 insolvency",
-    "url": "https://ibbi.gov.in/",
-    "notes": "",
-    "type": "change",
-    "added": 2,
+    "added": 7,
     "removed": 0,
     "sample_added": [
-      "02nd December, 2026",
-      "(2.44 MB)"
+      "Consumer Outreach Program at Pithoragarh (Uttarakhand) by RO BHOPAL",
+      "Pithoragarh, Uttarakhand",
+      "Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer & Civic Action Group",
+      "Tiruppur, Tamil Nadu",
+      "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation",
+      "22/12/2026",
+      "Vikarabad, Telangana"
     ],
     "sample_removed": [],
-    "diff": "@@ -81,2 +81,6 @@\n Pause\n+02nd December, 2026\n+Recruitment of Managing Director-IIIPI\n+PDF\n+(2.44 MB)\n 27th November, 2026"
-  },
-  {
-    "ts": "2026-12-02T11:32:49+00:00",
-    "slug": "prs-bills",
-    "name": "PRS Legislative Research \u2014 bill track",
-    "url": "https://prsindia.org/billtrack",
-    "notes": "Cleaner secondary source than sansad.in when the portal is down.",
-    "type": "change",
-    "added": 0,
-    "removed": 0,
-    "sample_added": [],
-    "sample_removed": [],
-    "diff": "@@ -140,6 +140,2 @@\n Pending\n-The Occupational Safety, Health and Working Conditions (Central) Rules, 2026\n-Rules\n-The Social Security (Central) Rules, 2026\n-Rules\n Foreign Contribution (Regulation) Amendment Rules, 2026\n@@ -178,2 +174,6 @@\n Ordinance: In force\n+The Occupational Safety, Health and Working Conditions (Central) Rules, 2026\n+Rules\n+The Social Security (Central) Rules, 2026\n+Rules\n The Delimitation Bill, 2026"
+    "diff": "@@ -281,2 +281,9 @@\n North West Delhi, Delhi\n+Consumer Outreach Program at Pithoragarh (Uttarakhand) by RO BHOPAL\n+Date :\n+08/12/2026\n+Time :\n+10:30 AM\n+Location :\n+Pithoragarh, Uttarakhand\n Consumer Outreach Program at Khordha (Odisha) by RO HYDERABAD\n@@ -302,2 +309,16 @@\n Manendragarh, Chhattisgarh\n+Consumer Awareness Program at Tiruppur (Tamil Nadu) by Citizen Consumer & Civic Action Group\n+Date :\n+16/12/2026\n+Time :\n+01:00 PM\n+Location :\n+Tiruppur, Tamil Nadu\n+Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation\n+Date :\n+22/12/2026\n+Time :\n+11:30 AM\n+Location :\n+Vikarabad, Telangana\n TRAI Dashboard"
   }
 ]

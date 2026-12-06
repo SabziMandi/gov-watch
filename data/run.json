@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "ts": "2026-12-06T03:49:11+00:00",
+    "slug": "pib-releases",
+    "name": "PIB \u2014 release stream (reg 48)",
+    "url": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1",
+    "notes": "Primary government announcement wire. Timestamps are stripped before diffing.",
+    "type": "change",
+    "added": 0,
+    "removed": 2,
+    "sample_added": [],
+    "sample_removed": [
+      "Observance of 71st Mahaparinirwan Diwas Of Bharat Ratna Babasaheb Dr...",
+      "(Event Date :06 Dec 2026 7:15AM)"
+    ],
+    "diff": "@@ -147,4 +147,2 @@\n Media Invitations\n-Observance of 71st Mahaparinirwan Diwas Of Bharat Ratna Babasaheb Dr...\n-(Event Date :06 Dec 2026 7:15AM)\n Release of the report \u201cQuantum Risk Assessment Framework\u201d by Dr Ashok ..."
+  }
+]

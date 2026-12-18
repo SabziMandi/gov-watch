@@ -1,260 +1,65 @@
 [
   {
-    "ts": "2026-12-18T10:18:22+00:00",
-    "slug": "coal",
-    "name": "Coal",
-    "url": "https://coal.nic.in/",
-    "type": "error",
-    "detail": "ConnectionError: HTTPSConnectionPool(host='coal.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='coal.nic.in', port=443): Failed to resolve 'coal.nic.in' ([Errno -2] Name or service not known)\"))"
-  },
-  {
-    "ts": "2026-12-18T10:18:41+00:00",
-    "slug": "heavy-industries",
-    "name": "Heavy Industries",
-    "url": "https://heavyindustries.gov.in/en",
-    "type": "error",
-    "detail": "HTTPError: 404 Client Error: Not Found for url: https://heavyindustries.gov.in/en"
-  },
-  {
-    "ts": "2026-12-18T10:19:20+00:00",
-    "slug": "mib",
-    "name": "Information and Broadcasting",
-    "url": "https://www.mib.gov.in/",
-    "notes": "",
+    "ts": "2026-12-18T11:07:32+00:00",
+    "slug": "pib-releases",
+    "name": "PIB \u2014 release stream (reg 48)",
+    "url": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1",
+    "notes": "Primary government announcement wire. Timestamps are stripped before diffing.",
     "type": "change",
-    "added": 1,
-    "removed": 1,
+    "added": 20,
+    "removed": 20,
     "sample_added": [
-      "18 \u0926\u093f\u0938\u092e\u094d\u092c\u0930 2026"
+      "Live Webcast",
+      "Press Conference by Union Minister Piyush Goyal",
+      "Department of Economic Affairs, Ministry of Finance, releases Framework of India\u2019s Climate Finance Taxonomy",
+      "PM Surya Ghar Muft Bijli Yojana: New applications paused, MNRE taking steps to remove...",
+      "Union Minister of Communications Shri Jyotiraditya M. Scindia reviews preparations of...",
+      "Healing Traditions, Stronger Communities: 2nd Capacity Building Programme for Tribal ...",
+      "Good Governance Is Not Just Disposal of Grievances, But Addressing Citizens' Citizens...",
+      "India\u2019s Largest Single-site, Government-owned Commercial Data Centre Inaugurated",
+      "\u2018India First\u2019 propels farmers onto the global stage: Union Agriculture Minister Shri ...",
+      "Additional Secretary, Ministry of Heavy Industries, inaugurates GARC Seminar on Autom...",
+      "Vice-President inaugurates India Women Trade Fair 2026; graces Rani Durgavati Adivasi...",
+      "MSDE, Government of Haryana and Jindal Naveen Avsar Limited Sign Shareholders\u2019 Agreem...",
+      "Ministry of Coal Constitutes High-Level Committee to Inquire into Chinakuri Mine Expl...",
+      "Cyber Security Innovation Challenge (CSIC) 2.0 Launched by Ministry of Electronics an...",
+      "India Optel Limited Upgraded from Schedule \u2018B\u2019 to Schedule \u2018A\u2019 Category of CPSE",
+      "INDIAN NAVY AND UNITED STATES NAVY SIGN MEMORANDUM OF ARRANGEMENT ON MUTUAL SUBMARINE...",
+      "PM-SETU Approves \u20b9200 Crore Investment Plan for Bharuch\u2013Ankleshwar ITI Cluster in Guj...",
+      "VISTAR Scheme",
+      "Meeting of the Minister of Parliamentary Affairs with Leaders of vario...",
+      "(Event Date :20 Dec 2026 10:00AM)"
     ],
     "sample_removed": [
-      "17 \u0926\u093f\u0938\u092e\u094d\u092c\u0930 2026"
+      "PM Videos",
+      "Raksha Mantri releases revised Delegation of Financial Powers of CFAs within Ministry of Defence",
+      "Prime Minister highlights economic growth and vast opportunities for youth from three...",
+      "Immediately upon return from four nation visit, PM chairs high-level meeting at airpo...",
+      "Union Minister Shri Manohar Lal attends Bhutan\u2019s 119th National Day celebrations at t...",
+      "Bharatiya Tatrakshak Inducts Second Indigenous Pollution Control Vessel \u2018Samudra Prac...",
+      "CHIEF OF THE AIR STAFF PRESIDES OVER COMMANDERS' CONFERENCE AT SOUTHERN AIR COMMAND",
+      "Ministry of Social Justice and Empowerment Organises Special Interaction Programme to...",
+      "ENGINEERING SERVICES EXAMINATION, 2026",
+      "Shri Shivraj Singh Chouhan Emphasises Greater Centre-State Coordination to Strengthen...",
+      "Department of Economic Affairs, Ministry of Finance, releases Framework of India\u2019s Cl...",
+      "Union Minister of Jal Shakti Shri C. R. Paatil chairs Virtual Conference with States ...",
+      "Union Minister of Textiles Shri Giriraj Singh inaugurates first meeting of Coordinati...",
+      "India's Youth Olympic Medallists felicitated by Dr. Mansukh Mandaviya After Historic ...",
+      "Regional Workshop under DISHA 2.0 Scheme held at National Law University, Jodhpur",
+      "PM Modi\u2019s Vision of \u2018Train to Kashmir\u2019 defines unification of hearts, says Dr. Jitend...",
+      "Electronic and Print Media representatives are cordially invited to co...",
+      "(Event Date :18 Dec 2026 10:30AM)",
+      "Good Governance Week, Nation-wide campaign 'Prashasan Gaon Ki Ore&...",
+      "(Event Date :18 Dec 2026 10:45AM)"
     ],
-    "diff": "@@ -221,2 +221,2 @@\n \u0905\u0902\u0924\u093f\u092e \u0905\u0926\u094d\u092f\u0924\u0928:\n-17 \u0926\u093f\u0938\u092e\u094d\u092c\u0930 2026\n+18 \u0926\u093f\u0938\u092e\u094d\u092c\u0930 2026"
+    "diff": "@@ -115,3 +115,4 @@\n +\n-PM Videos\n+Live Webcast\n+Press Conference by Union Minister Piyush Goyal\n NEXT-GEN GST: PROCESS REFORMS\n@@ -127,18 +128,19 @@\n MOST VIEWED\n-Raksha Mantri releases revised Delegation of Financial Powers of CFAs within Ministry of Defence\n-Prime Minister highlights economic growth and vast opportunities for youth from three...\n-Immediately upon return from four nation visit, PM chairs high-level meeting at airpo...\n-Union Minister Shri Manohar Lal attends Bhutan\u2019s 119th National Day celebrations at t...\n-Bharatiya Tatrakshak Inducts Second Indigenous Pollution Control Vessel \u2018Samudra Prac...\n-CHIEF OF THE AIR STAFF PRESIDES OVER COMMANDERS' CONFERENCE AT SOUTHERN AIR COMMAND\n-Ministry of Social Justice and Empowerment Organises Special Interaction Programme to...\n-ENGINEERING SERVICES EXAMINATION, 2026\n-Shri Shivraj Singh Chouhan Emphasises Greater Centre-State Coordination to Strengthen...\n-Department of Economic Affairs, Ministry of Finance, releases Framework of India\u2019s Cl...\n-Union Minister of Jal Shakti Shri C. R. Paatil chairs Virtual Conference with States ...\n-Union Minister of Textiles Shri Giriraj Singh inaugurates first meeting of Coordinati...\n-India's Youth Olympic Medallists felicitated by Dr. Mansukh Mandaviya After Historic ...\n-Regional Workshop under DISHA 2.0 Scheme held at National Law University, Jodhpur\n-PM Modi\u2019s Vision of \u2018Train to Kashmir\u2019 defines unification of hearts, says Dr. Jitend...\n+Department of Economic Affairs, Ministry of Finance, releases Framework of India\u2019s Climate Finance Taxonomy\n+PM Surya Ghar Muft Bijli Yojana: New applications paused, MNRE taking steps to remove...\n+Union Minister of Communications Shri Jyotiraditya M. Scindia reviews preparations of...\n+Healing Traditions, Stronger Communities: 2nd Capacity Building Programme for Tribal ...\n+Good Governance Is Not Just Disposal of Grievances, But Addressing Citizens' Citizens...\n+India\u2019s Largest Single-site, Government-owned Commercial Data Centre Inaugurated\n+\u2018India First\u2019 propels farmers onto the global stage: Union Agriculture Minister Shri ...\n+Additional Secretary, Ministry of Heavy Industries, inaugurates GARC Seminar on Autom...\n+Vice-President inaugurates India Women Trade Fair 2026; graces Rani Durgavati Adivasi...\n+MSDE, Government of Haryana and Jindal Naveen Avsar Limited Sign Shareholders\u2019 Agreem...\n+Ministry of Coal Constitutes High-Level Committee to Inquire into Chinakuri Mine Expl...\n+Cyber Security Innovation Challenge (CSIC) 2.0 Launched by Ministry of Electronics an...\n+India Optel Limited Upgraded from Schedule \u2018B\u2019 to Schedule \u2018A\u2019 Category of CPSE\n+INDIAN NAVY AND UNITED STATES NAVY SIGN MEMORANDUM OF ARRANGEMENT ON MUTUAL SUBMARINE...\n+PM-SETU Approves \u20b9200 Crore Investment Plan for Bharuch\u2013Ankleshwar ITI Cluster in Guj...\n Latest Explainers\n+VISTAR Scheme\n India and European Union Free Trade Agreement Signed\n@@ -147,3 +149,2 @@\n Delimitation and Women's Reservation\n-India-United States Interim Bilateral Trade Agreement\n Media Corner\n@@ -151,6 +152,4 @@\n Media Invitations\n-Electronic and Print Media representatives are cordially invited to co...\n-(Event Date :18 Dec 2026 10:30AM)\n-Good Governance Week, Nation-wide campaign 'Prashasan Gaon Ki Ore&...\n-(Event Date :18 Dec 2026 10:45AM)\n+Meeting of the Minister of Parliamentary Affairs with Leaders of vario...\n+(Event Date :20 Dec 2026 10:00AM)\n Media Engagements"
   },
   {
-    "ts": "2026-12-18T10:20:10+00:00",
-    "slug": "mospi",
-    "name": "Statistics and Programme Implementation",
-    "url": "https://www.mospi.gov.in/",
-    "notes": "GDP, CPI and IIP releases. Repoint at the press-release listing once confirmed.",
-    "type": "change",
-    "added": 2,
-    "removed": 2,
-    "sample_added": [
-      "\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3368322",
-      "\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 18/12/2026 03:26PM"
-    ],
-    "sample_removed": [
-      "\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3362025",
-      "\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 16/12/2026 08:30AM"
-    ],
-    "diff": "@@ -133,3 +133,2 @@\n PDF Size: 378.14 KB\n-New\n \u0928\u0935\u0902\u092c\u0930 2026 \u0915\u0947 \u092e\u0939\u0940\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f CPI \u0915\u0940 \u092a\u094d\u0930\u0947\u0938 \u0935\u093f\u091c\u094d\u091e\u092a\u094d\u0924\u093f\n@@ -143,6 +142,4 @@\n PDF Size: 254.44 KB\n-New\n \u0938\u093e\u0902\u0916\u094d\u092f\u093f\u0915\u0940\u092f \u0921\u0947\u091f\u093e \u092a\u094d\u0930\u0938\u093e\u0930 (GSDD) \u0915\u0947 \u0932\u093f\u090f \u0938\u0902\u0936\u094b\u0927\u093f\u0924 \u0926\u093f\u0936\u093e\u0928\u093f\u0930\u094d\u0926\u0947\u0936\u094b\u0902 \u0915\u0947 \u0905\u0902\u0924\u0930\u094d\u0917\u0924 \u0921\u0947\u091f\u093e\u0938\u0947\u091f \u0915\u0947 \u092a\u094d\u0930\u0938\u093e\u0930 \u0939\u0947\u0924\u0941 \u092e\u0942\u0932\u094d\u092f \u0928\u093f\u0930\u094d\u0927\u093e\u0930\u0923 \u0928\u0940\u0924\u093f \u0914\u0930 \u0915\u093e\u0930\u094d\u092f\u092a\u094d\u0930\u0923\u093e\u0932\u0940 \u0915\u094b \u092e\u0902\u091c\u0942\u0930\u0940 - \u0907\u0938 \u0938\u0902\u092c\u0902\u0927 \u092e\u0947\u0902\u0964\n PDF Size: 209.51 KB\n-New\n 18-22 \u091c\u0928\u0935\u0930\u0940, 2027 \u0915\u0947 \u0926\u094c\u0930\u093e\u0928 IIM \u0915\u094b\u091d\u093f\u0915\u094b\u0921 \u0921\u094b\u092e\u0947\u0928-\u0935\u093f\u0936\u093f\u0937\u094d\u091f \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e \u0915\u0947 \u0932\u093f\u090f, \u0938\u0947\u0935\u093e-\u0930\u0924 ISS \u0905\u0927\u093f\u0915\u093e\u0930\u093f\u092f\u094b\u0902 \u0915\u0947 \u0928\u093e\u092e\u093e\u0902\u0915\u0928 \u0939\u0947\u0924\u0941 \u0905\u0928\u0941\u0930\u094b\u0927\u0964\n@@ -224,5 +221,5 @@\n Links to install GoIStats app\n-\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3362025\n+\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3368322\n Sourced from Google Analytics\n-\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 16/12/2026 08:30AM\n+\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 18/12/2026 03:26PM\n \u0917\u094b\u092a\u0928\u0940\u092f\u0924\u093e \u0928\u0940\u0924\u093f"
-  },
-  {
-    "ts": "2026-12-18T10:20:25+00:00",
-    "slug": "petroleum",
-    "name": "Petroleum and Natural Gas",
-    "url": "https://mopng.gov.in/en",
+    "ts": "2026-12-18T11:07:51+00:00",
+    "slug": "pib-rss-releases",
+    "name": "PIB \u2014 releases RSS",
+    "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     "type": "error",
-    "detail": "HTTPError: 404 Client Error: Not Found for url: https://mopng.gov.in/en"
-  },
-  {
-    "ts": "2026-12-18T10:20:26+00:00",
-    "slug": "mnre",
-    "name": "New and Renewable Energy",
-    "url": "https://mnre.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-18T10:20:28+00:00",
-    "slug": "dst",
-    "name": "Science and Technology",
-    "url": "https://dst.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-18T10:20:34+00:00",
-    "slug": "cag",
-    "name": "Comptroller and Auditor General",
-    "url": "https://cag.gov.in/en",
-    "notes": "Audit reports land here before they are tabled in the press.",
-    "type": "change",
-    "added": 3,
-    "removed": 4,
-    "sample_added": [
-      "Government of Maharashtra Report No. 6 of 2026",
-      "Government of Maharashtra Report No. 5 of 2026",
-      "Report No. 1 of the year 2026 (Performance &ampampampampampamp Compliance Audit-Civil)"
-    ],
-    "sample_removed": [
-      "Organizational Contact List",
-      "Report of the Comptroller and Auditor General of India on Compliance Audit for the year ended 31 March 2024",
-      "Report of the Comptroller and Auditor General of India Performance Report on Jal Jeevan Mission for the ...",
-      "Performance Audit (Civil) Report No. 10 of 2025: AYUSH"
-    ],
-    "diff": "@@ -82,3 +82,2 @@\n Public Consultation\n-Organizational Contact List\n Media Centre\n@@ -433,7 +432,7 @@\n 12-August, 2026\n+Government of Maharashtra Report No. 6 of 2026\n+12-August, 2026\n+Government of Maharashtra Report No. 5 of 2026\n+02-April, 2026\n Report of the Comptroller and Auditor General of India on State Finance for the year 2024-25\n-12-August, 2026\n-Report of the Comptroller and Auditor General of India on Compliance Audit for the year ended 31 March 2024\n-02-April, 2026\n-Report of the Comptroller and Auditor General of India Performance Report on Jal Jeevan Mission for the ...\n Viaw All Report\n@@ -541,3 +540,3 @@\n 02-April, 2026\n-Performance Audit (Civil) Report No. 10 of 2025: AYUSH\n+Report No. 1 of the year 2026 (Performance &ampampampampampamp Compliance Audit-Civil)\n Viaw All Report"
-  },
-  {
-    "ts": "2026-12-18T10:21:43+00:00",
-    "slug": "finmin",
-    "name": "Finance Ministry",
-    "url": "https://finmin.gov.in/",
-    "type": "error",
-    "detail": "ConnectTimeout: HTTPSConnectionPool(host='finmin.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='finmin.gov.in', port=443) at 0x7f8b4594ac30>, 'Connection to finmin.gov.in timed out. (connect timeout=30)'))"
-  },
-  {
-    "ts": "2026-12-18T10:21:44+00:00",
-    "slug": "commerce-dept",
-    "name": "Department of Commerce",
-    "url": "https://commerce.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-18T10:21:59+00:00",
-    "slug": "rbi-press",
-    "name": "RBI \u2014 press releases",
-    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
-    "type": "error",
-    "detail": "HTTPError: 418 Client Error: Unknown Code for url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
-  },
-  {
-    "ts": "2026-12-18T10:22:13+00:00",
-    "slug": "rbi-notifications",
-    "name": "RBI \u2014 notifications",
-    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
-    "type": "error",
-    "detail": "HTTPError: 418 Client Error: Unknown Code for url: https://www.rbi.org.in/Scripts/NotificationUser.aspx"
-  },
-  {
-    "ts": "2026-12-18T10:22:16+00:00",
-    "slug": "sebi",
-    "name": "SEBI \u2014 all listings",
-    "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListingAll=yes",
-    "notes": "Every SEBI posting in one dated stream, newest first. Server-rendered.",
-    "type": "change",
-    "added": 8,
-    "removed": 10,
-    "sample_added": [
-      "1 to 25 of 85725 records",
-      "Dec 18, 2026",
-      "ECO FUEL SYSTEMS (INDIA) LIMITED - RHP",
-      "Order in respect of Vijay Chemical Industries India P Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd",
-      "Order in respect of Gharda Chemicals Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd",
-      "PRASADITYA ARC LIMITED - DRHP",
-      "PRASADITYA ARC LIMITED - Draft Abridged Prospectus",
-      "1 to 25 of 85725 records"
-    ],
-    "sample_removed": [
-      "1 to 25 of 85719 records",
-      "Krishna Buildspace Limited - RHP",
-      "Krishna Buildspace Limited - Abridged Prospectus",
-      "Supreet Chemicals Limited - RHP",
-      "Supreet Chemicals Limited - Abridged Prospectus",
-      "Dec 15, 2026",
-      "Notice of Attachment of Bank and Post Office Accounts 15933 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2026.",
-      "Dec 15, 2026",
-      "Notice of Attachment of Bank and Post Office Accounts 15935 of 2026 dated December 15, 2026 against Manish Mishra (PAN:AMPPM6823L), Dipak Dwiwedi (PAN:ATDPD4055C), Vivek Chauhan (PAN:AHPPC9620A), Ankur Sharma (PAN:BMIPS3640D) and Neetu Dwivedi (PAN:CTTPD8770N) [Defaulters], jointly and severally, in the matter of Investigation in the trading activities of certain entities in the scrip of Decillion Finance Limited: under Recovery Certificate No. 9316 of 2026.",
-      "1 to 25 of 85719 records"
-    ],
-    "diff": "@@ -104,3 +104,3 @@\n Reset\n-1 to 25 of 85719 records\n+1 to 25 of 85725 records\n \uf105\n@@ -109,2 +109,15 @@\n Title\n+Dec 18, 2026\n+Public Issues\n+ECO FUEL SYSTEMS (INDIA) LIMITED - RHP\n+Dec 17, 2026\n+Recovery Proceedings\n+Order in respect of Vijay Chemical Industries India P Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd\n+Dec 17, 2026\n+Recovery Proceedings\n+Order in respect of Gharda Chemicals Ltd issued under RC-3747 of 2021 drawn against Chromatic India Ltd\n+Dec 17, 2026\n+Public Issues\n+PRASADITYA ARC LIMITED - DRHP\n+PRASADITYA ARC LIMITED - Draft Abridged Prospectus\n Dec 17, 2026\n@@ -174,17 +187,3 @@\n Bandhan Financial services Sectoral Debt Fund\n-Dec 16, 2026\n-Public Issues\n-Krishna Buildspace Limited - RHP\n-Krishna Buildspace Limited - Abridged Prospectus\n-Dec 16, 2026\n-Public Issues\n-Supreet Chemicals Limited - RHP\n-Supreet Chemicals Limited - Abridged Prospectus\n-Dec 15, 2026\n-Recovery Proceedings\n-Notice of Attachment of Bank and Post Office Accounts 15933 of 2026 dated December 15, 2026 against Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit: under Recovery Certificate No. 9326 of 2026.\n-Dec 15, 2026\n-Recovery Proceedings\n-Notice of Attachment of Bank and Post Office Accounts 15935 of 2026 dated December 15, 2026 against Manish Mishra (PAN:AMPPM6823L), Dipak Dwiwedi (PAN:ATDPD4055C), Vivek Chauhan (PAN:AHPPC9620A), Ankur Sharma (PAN:BMIPS3640D) and Neetu Dwivedi (PAN:CTTPD8770N) [Defaulters], jointly and severally, in the matter of Investigation in the trading activities of certain entities in the scrip of Decillion Finance Limited: under Recovery Certificate No. 9316 of 2026.\n-1 to 25 of 85719 records\n+1 to 25 of 85725 records\n \uf105"
-  },
-  {
-    "ts": "2026-12-18T10:22:20+00:00",
-    "slug": "egazette",
-    "name": "eGazette",
-    "url": "https://egazette.gov.in/",
-    "notes": "Rules and tariff notifications appear here before any press release.",
-    "type": "change",
-    "added": 4,
-    "removed": 4,
-    "sample_added": [
-      "Publication of E gazette Notification for Dec...",
-      "CG-MH-E-18122026-278909",
-      "Publication of Notification in respect of ROB...",
-      "CG-KA-E-18122026-278908"
-    ],
-    "sample_removed": [
-      "Publication of Gazette Notification for Narka...",
-      "CG-BR-E-17122026-278905",
-      "Publication of notification of extraordinary ...",
-      "CG-TL-E-17122026-278904"
-    ],
-    "diff": "@@ -58,2 +58,8 @@\n Download\n+Ministry of Railways\n+Publication of E gazette Notification for Dec...\n+CG-MH-E-18122026-278909\n+Ministry of Railways\n+Publication of Notification in respect of ROB...\n+CG-KA-E-18122026-278908\n Ministry of Commerce and Industry\n@@ -64,8 +70,2 @@\n CG-MP-E-17122026-278906\n-Ministry of Railways\n-Publication of Gazette Notification for Narka...\n-CG-BR-E-17122026-278905\n-Ministry of Railways\n-Publication of notification of extraordinary ...\n-CG-TL-E-17122026-278904\n View All....."
-  },
-  {
-    "ts": "2026-12-18T10:22:25+00:00",
-    "slug": "dipam",
-    "name": "DIPAM \u2014 disinvestment",
-    "url": "https://dipam.gov.in/",
-    "notes": "",
-    "type": "change",
-    "added": 1,
-    "removed": 1,
-    "sample_added": [
-      "Market Monitor - 17.12.2026"
-    ],
-    "sample_removed": [
-      "Market Monitor - 16.12.2026"
-    ],
-    "diff": "@@ -184,3 +184,3 @@\n MARKET MONITOR\n-Market Monitor - 16.12.2026\n+Market Monitor - 17.12.2026\n View All"
-  },
-  {
-    "ts": "2026-12-18T10:23:03+00:00",
-    "slug": "cci",
-    "name": "Competition Commission of India",
-    "url": "https://www.cci.gov.in/",
-    "notes": "Merger clearances and penalty orders.",
-    "type": "change",
-    "added": 6,
-    "removed": 8,
-    "sample_added": [
-      "State Resource Person(s) of Assam",
-      "State Resource Person(s) of Karnataka",
-      "State Resource Person(s) of Assam",
-      "State Resource Person(s) of Karnataka",
-      "State Resource Person of Himachal Pradesh",
-      "Website last updated on : 17/12/2026 |"
-    ],
-    "sample_removed": [
-      "Shri Dheeraj Gupta, Adviser (Law), Competition Commission of India, delivered a lecture on \u201cCompetition Law\u201d for the students and faculty of School of Law, Mahindra University at its campus in Hyderabad on 30.10.2026.",
-      "Smt. Ravneet Kaur, Chairperson and Ms. Sweta Kakkad, Member, CCI interacted with the interns of October 2026 Batch on 30.10.2026.",
-      "CCI internship batch of October 2026 concluded on 30.10.2026 with presentations and award of certificates. There were Fifteen students in the batch from all over India.",
-      "Smt. Ravneet Kaur, Chairperson, Competition Commission of India, delivered the Keynote Address on \u201cCompetition Law in a Transforming Economy\u201d at the Seminar on Competition Law & Practice organized by CII in Thiruvananthapuram, Kerala on 26.10.2026.",
-      "Shri Rakesh Bhanot, Adviser (FA), Competition Commission of India (CCI), chaired Plenary Session I on \"Cartels and Leniency\" during the CII Seminar on Competition Law & Practice in Thiruvananthapuram, Kerala 26.10.2026.",
-      "Shri Vipul Puri, Joint Director (FA), Competition Commission of India, delivered a lecture on \u201cRole & Functions of CCI\u201d at the workshop on Competition Law organized by the School of Legal Studies, Cochin University of Science and Technology (CUSAT), Kochi, Kerala 23.10.2026.",
-      "Smt. Ravneet Kaur, Chairperson, Competition Commission of India, delivered the Keynote Address at the workshop on Competition Law organized by the School of Legal Studies, Cochin University of Science and Technology (CUSAT), Kochi, Kerala, on 23.10.2026.",
-      "Website last updated on : 16/12/2026 |"
-    ],
-    "diff": "@@ -81,12 +81,10 @@\n View All\n+State Resource Person(s) of Assam\n Shri Saurabh, Joint Director (Eco), Competition Commission of India (CCI), spoke as a panelist during Plenary Session II on \"Vertical Agreements and Abuse of Dominance\" at the CII Seminar on Competition Law & Practice in Thiruvananthapuram, Kerala on 26.10.2026.\n+State Resource Person(s) of Karnataka\n hri Ashutosh Kumar, Joint Director (Eco), Competition Commission of India (CCI), delivered a session on \u201cCompetition Issues in Public Procurement\u201d for the senior officials of General Insurance Corporation of India at its Head Office in Mumbai on 19.11.2026.\n-Shri Dheeraj Gupta, Adviser (Law), Competition Commission of India, delivered a lecture on \u201cCompetition Law\u201d for the students and faculty of School of Law, Mahindra University at its campus in Hyderabad on 30.10.2026.\n-Smt. Ravneet Kaur, Chairperson and Ms. Sweta Kakkad, Member, CCI interacted with the interns of October 2026 Batch on 30.10.2026.\n-CCI internship batch of October 2026 concluded on 30.10.2026 with presentations and award of certificates. There were Fifteen students in the batch from all over India.\n-Smt. Ravneet Kaur, Chairperson, Competition Commission of India, delivered the Keynote Address on \u201cCompetition Law in a Transforming Economy\u201d at the Seminar on Competition Law & Practice organized by CII in Thiruvananthapuram, Kerala on 26.10.2026.\n-Shri Rakesh Bhanot, Adviser (FA), Competition Commission of India (CCI), chaired Plenary Session I on \"Cartels and Leniency\" during the CII Seminar on Competition Law & Practice in Thiruvananthapuram, Kerala 26.10.2026.\n-Shri Vipul Puri, Joint Director (FA), Competition Commission of India, delivered a lecture on \u201cRole & Functions of CCI\u201d at the workshop on Competition Law organized by the School of Legal Studies, Cochin University of Science and Technology (CUSAT), Kochi, Kerala 23.10.2026.\n-Smt. Ravneet Kaur, Chairperson, Competition Commission of India, delivered the Keynote Address at the workshop on Competition Law organized by the School of Legal Studies, Cochin University of Science and Technology (CUSAT), Kochi, Kerala, on 23.10.2026.\n+State Resource Person(s) of Assam\n+State Resource Person(s) of Karnataka\n State Resource Person(s) of Kerala\n+State Resource Person of Himachal Pradesh\n View All\n@@ -130,2 +128,2 @@\n Copyright \u00a9 2026 Competition Commission of India, Government of India.\n-Website last updated on : 16/12/2026 |\n+Website last updated on : 17/12/2026 |"
-  },
-  {
-    "ts": "2026-12-18T10:23:07+00:00",
-    "slug": "trai",
-    "name": "TRAI",
-    "url": "https://www.trai.gov.in/",
-    "notes": "",
-    "type": "change",
-    "added": 4,
-    "removed": 7,
-    "sample_added": [
-      "Consumer Awareness Program at West Champaran (Bihar) by Mithila Sewa Samiti",
-      "West Champaran, Bihar",
-      "Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation",
-      "Vikarabad, Telangana"
-    ],
-    "sample_removed": [
-      "Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute",
-      "18/12/2026",
-      "10:00 AM",
-      "Kheri, Uttar Pradesh",
-      "Consumer Awareness Program at Kasganj (Uttar Pradesh) by Upbhokta Sanrakchhan & Kalyan Samiti",
-      "18/12/2026",
-      "Kasganj, Uttar Pradesh"
-    ],
-    "diff": "@@ -229,6 +229,6 @@\n 1st December 2026\n+TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026\n+Explore\n+1st December 2026\n Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026\n-Explore\n-1st December 2026\n-TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026\n Explore\n@@ -248,16 +248,2 @@\n View All\n-Consumer Awareness Program at Kheri (Uttar Pradesh) by Citizen Development Institute\n-Date :\n-18/12/2026\n-Time :\n-10:00 AM\n-Location :\n-Kheri, Uttar Pradesh\n-Consumer Awareness Program at Kasganj (Uttar Pradesh) by Upbhokta Sanrakchhan & Kalyan Samiti\n-Date :\n-18/12/2026\n-Time :\n-11:30 AM\n-Location :\n-Kasganj, Uttar Pradesh\n Consumer Awareness Program at Kamareddy (Telangana) by Society for Health and Agriculture in Rural Enviroment (SHARE)\n@@ -318,2 +304,16 @@\n Perambalur, Tamil Nadu\n+Consumer Awareness Program at West Champaran (Bihar) by Mithila Sewa Samiti\n+Date :\n+22/12/2026\n+Time :\n+11:00 AM\n+Location :\n+West Champaran, Bihar\n+Consumer Awareness Program at Vikarabad (Telangana) by Sri Dharani Voluntary Organisation\n+Date :\n+22/12/2026\n+Time :\n+11:30 AM\n+Location :\n+Vikarabad, Telangana\n TRAI Dashboard"
+    "detail": "only 0 chars extracted (floor 100)"
   }
 ]

@@ -1,126 +1,40 @@
 [
   {
-    "ts": "2026-12-20T17:34:22+00:00",
-    "slug": "coal",
-    "name": "Coal",
-    "url": "https://coal.nic.in/",
-    "type": "error",
-    "detail": "ConnectionError: HTTPSConnectionPool(host='coal.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='coal.nic.in', port=443): Failed to resolve 'coal.nic.in' ([Errno -2] Name or service not known)\"))"
-  },
-  {
-    "ts": "2026-12-20T17:34:41+00:00",
-    "slug": "heavy-industries",
-    "name": "Heavy Industries",
-    "url": "https://heavyindustries.gov.in/en",
-    "type": "error",
-    "detail": "HTTPError: 404 Client Error: Not Found for url: https://heavyindustries.gov.in/en"
-  },
-  {
-    "ts": "2026-12-20T17:36:30+00:00",
-    "slug": "shipping",
-    "name": "Ports, Shipping and Waterways",
-    "url": "https://shipmin.gov.in/",
-    "type": "error",
-    "detail": "ConnectTimeout: HTTPSConnectionPool(host='shipmin.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='shipmin.gov.in', port=443) at 0x7ff64a204fe0>, 'Connection to shipmin.gov.in timed out. (connect timeout=30)'))"
-  },
-  {
-    "ts": "2026-12-20T17:37:08+00:00",
-    "slug": "mospi",
-    "name": "Statistics and Programme Implementation",
-    "url": "https://www.mospi.gov.in/",
-    "notes": "GDP, CPI and IIP releases. Repoint at the press-release listing once confirmed.",
+    "ts": "2026-12-20T19:55:33+00:00",
+    "slug": "pib-releases",
+    "name": "PIB \u2014 release stream (reg 48)",
+    "url": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1",
+    "notes": "Primary government announcement wire. Timestamps are stripped before diffing.",
     "type": "change",
-    "added": 1,
-    "removed": 1,
+    "added": 2,
+    "removed": 2,
     "sample_added": [
-      "\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3387100"
+      "Prime Minister highlights global opportunities opened up by three recent trade agreem...",
+      "Prime Minister condoles the passing of senior journalist and author Shri Achyutanand ..."
     ],
     "sample_removed": [
-      "\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3384516"
+      "Prime Minister condoles the loss of lives due to a mishap in Nagaur, Rajasthan",
+      "Prime Minister extends greetings to citizens on Gita Jayanti"
     ],
-    "diff": "@@ -218,3 +218,3 @@\n Links to install GoIStats app\n-\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3384516\n+\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3387100\n Sourced from Google Analytics"
+    "diff": "@@ -128,2 +128,4 @@\n INDIAN AIR FORCE TO INDUCT INDIGENOUS HTT-40 (ANKUR) BASIC TRAINER AT AIR FORCE STATION TAMBARAM\n+Prime Minister highlights global opportunities opened up by three recent trade agreem...\n+Prime Minister condoles the passing of senior journalist and author Shri Achyutanand ...\n Chirag Paswan inaugurates FICCI FLO job fair Inspires Youth to Overcome Challenges wi...\n@@ -140,4 +142,2 @@\n National Symposium on NAKSHA Concludes with Focus on Expanding Coverage to 1,000 ULBs...\n-Prime Minister condoles the loss of lives due to a mishap in Nagaur, Rajasthan\n-Prime Minister extends greetings to citizens on Gita Jayanti\n Latest Explainers"
   },
   {
-    "ts": "2026-12-20T17:37:23+00:00",
-    "slug": "petroleum",
-    "name": "Petroleum and Natural Gas",
-    "url": "https://mopng.gov.in/en",
-    "type": "error",
-    "detail": "HTTPError: 404 Client Error: Not Found for url: https://mopng.gov.in/en"
-  },
-  {
-    "ts": "2026-12-20T17:37:25+00:00",
-    "slug": "mnre",
-    "name": "New and Renewable Energy",
-    "url": "https://mnre.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-20T17:37:27+00:00",
-    "slug": "dst",
-    "name": "Science and Technology",
-    "url": "https://dst.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-20T17:37:30+00:00",
-    "slug": "cag",
-    "name": "Comptroller and Auditor General",
-    "url": "https://cag.gov.in/en",
-    "notes": "Audit reports land here before they are tabled in the press.",
+    "ts": "2026-12-20T19:55:43+00:00",
+    "slug": "pib-rss-releases",
+    "name": "PIB \u2014 releases RSS",
+    "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "notes": "Hindi feed, but full untruncated headlines with a direct link per release. PIB ignores the Lang parameter and serves from the session; the English listing page is watched separately as pib-releases.",
     "type": "change",
-    "added": 0,
-    "removed": 0,
-    "sample_added": [],
-    "sample_removed": [],
-    "diff": "@@ -296,5 +296,5 @@\n 12-August, 2026\n+Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...\n+12-August, 2026\n Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...\n-12-August, 2026\n-Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...\n 02-April, 2026"
-  },
-  {
-    "ts": "2026-12-20T17:38:39+00:00",
-    "slug": "finmin",
-    "name": "Finance Ministry",
-    "url": "https://finmin.gov.in/",
-    "type": "error",
-    "detail": "ConnectTimeout: HTTPSConnectionPool(host='finmin.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='finmin.gov.in', port=443) at 0x7ff64a7b6db0>, 'Connection to finmin.gov.in timed out. (connect timeout=30)'))"
-  },
-  {
-    "ts": "2026-12-20T17:38:40+00:00",
-    "slug": "commerce-dept",
-    "name": "Department of Commerce",
-    "url": "https://commerce.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-20T17:38:41+00:00",
-    "slug": "rbi-press",
-    "name": "RBI \u2014 press releases",
-    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
-    "notes": "Highest-yield page on the list for a business desk.",
-    "type": "change",
-    "added": 1,
-    "removed": 1,
+    "added": 2,
+    "removed": 2,
     "sample_added": [
-      "(652 kb)"
+      "\u092a\u094d\u0930\u0927\u093e\u0928\u092e\u0902\u0924\u094d\u0930\u0940 \u0936\u094d\u0930\u0940 \u0928\u0930\u0947\u0928\u094d\u0926\u094d\u0930 \u092e\u094b\u0926\u0940 \u0928\u0947 \u0917\u0941\u091c\u0930\u093e\u0924 \u0915\u0947 \u0938\u0942\u0930\u0924 \u092e\u0947\u0902 \u0939\u0941\u0908 \u090f\u0915 \u0926\u0941\u0930\u094d\u0918\u091f\u0928\u093e \u092e\u0947\u0902 \u0932\u094b\u0917\u094b\u0902 \u0915\u0940 \u091c\u093e\u0928 \u091c\u093e\u0928\u0947 \u092a\u0930 \u0936\u094b\u0915 \u0935\u094d\u092f\u0915\u094d\u0924 \u0915\u093f\u092f\u093e",
+      "    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179"
     ],
     "sample_removed": [
-      "(652 KB)"
+      "\u0928\u0935\u0928\u093f\u092f\u0941\u0915\u094d\u0924 \u0935\u0948\u091c\u094d\u091e\u093e\u0928\u093f\u0915\u094b\u0902 \u0915\u0947 \u0932\u093f\u090f \u0905\u092d\u093f\u092e\u0941\u0916\u0940\u0915\u0930\u0923 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e, 14-19 \u0926\u093f\u0938\u0902\u092c\u0930, 2026 \u0938\u0940\u090f\u0938\u0906\u0908\u0906\u0930-\u090f\u091a\u0906\u0930\u0921\u0940\u0938\u0940 \u092a\u0930\u093f\u0938\u0930, \u0917\u093e\u091c\u093f\u092f\u093e\u092c\u093e\u0926",
+      "    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351975"
     ],
-    "diff": "@@ -659,3 +659,3 @@\n RBI\u2019s Vision and Values\n-(652 KB)\n+(652 kb)\n Right to Information Act"
-  },
-  {
-    "ts": "2026-12-20T17:39:30+00:00",
-    "slug": "trai",
-    "name": "TRAI",
-    "url": "https://www.trai.gov.in/",
-    "notes": "",
-    "type": "change",
-    "added": 0,
-    "removed": 0,
-    "sample_added": [],
-    "sample_removed": [],
-    "diff": "@@ -232,6 +232,6 @@\n 1st December 2026\n+Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026\n+Explore\n+1st December 2026\n TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026\n-Explore\n-1st December 2026\n-Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026\n Explore\n@@ -251,2 +251,9 @@\n View All\n+Consumer Awareness Program at Uttar Dinajpur (West Bengal) by Hemnagar Sundarban Dream\n+Date :\n+21/12/2026\n+Time :\n+11:00 AM\n+Location :\n+Uttar Dinajpur, West Bengal\n Consumer Awareness Program at Haridwar (Uttarakhand) by PMRY Club\n@@ -258,9 +265,2 @@\n Haridwar , Uttarakhand\n-Consumer Awareness Program at Uttar Dinajpur (West Bengal) by Hemnagar Sundarban Dream\n-Date :\n-21/12/2026\n-Time :\n-11:00 AM\n-Location :\n-Uttar Dinajpur, West Bengal\n Consumer Awareness Program at Bhadohi (Uttar Pradesh) by Consumer Guild"
+    "diff": "@@ -2,2 +2,4 @@\n     https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160\n+\u092a\u094d\u0930\u0927\u093e\u0928\u092e\u0902\u0924\u094d\u0930\u0940 \u0936\u094d\u0930\u0940 \u0928\u0930\u0947\u0928\u094d\u0926\u094d\u0930 \u092e\u094b\u0926\u0940 \u0928\u0947 \u0917\u0941\u091c\u0930\u093e\u0924 \u0915\u0947 \u0938\u0942\u0930\u0924 \u092e\u0947\u0902 \u0939\u0941\u0908 \u090f\u0915 \u0926\u0941\u0930\u094d\u0918\u091f\u0928\u093e \u092e\u0947\u0902 \u0932\u094b\u0917\u094b\u0902 \u0915\u0940 \u091c\u093e\u0928 \u091c\u093e\u0928\u0947 \u092a\u0930 \u0936\u094b\u0915 \u0935\u094d\u092f\u0915\u094d\u0924 \u0915\u093f\u092f\u093e\n+    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179\n \u0935\u0928\u094d\u092f\u091c\u0940\u0935 \u0938\u0902\u0930\u0915\u094d\u0937\u0923 \u091c\u093e\u0917\u0930\u0942\u0915\u0924\u093e \u0914\u0930 \u092a\u094d\u0930\u0915\u0943\u0924\u093f \u0936\u093f\u0915\u094d\u0937\u093e \u0915\u094b \u092c\u0922\u093c\u093e\u0935\u093e \u0926\u0947\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u092a\u094d\u0930\u093e\u0923\u0940 \u0909\u0926\u094d\u092f\u093e\u0928 \u0928\u0947 26\u0935\u0940\u0902 \u2018\u0938\u0902\u0921\u0947 \u092c\u0930\u094d\u0921 \u0935\u0949\u0915\u2019 \u0915\u093e \u0906\u092f\u094b\u091c\u0928 \u0915\u093f\u092f\u093e\n@@ -38,3 +40 @@\n     https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351978\n-\u0928\u0935\u0928\u093f\u092f\u0941\u0915\u094d\u0924 \u0935\u0948\u091c\u094d\u091e\u093e\u0928\u093f\u0915\u094b\u0902 \u0915\u0947 \u0932\u093f\u090f \u0905\u092d\u093f\u092e\u0941\u0916\u0940\u0915\u0930\u0923 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e, 14-19 \u0926\u093f\u0938\u0902\u092c\u0930, 2026 \u0938\u0940\u090f\u0938\u0906\u0908\u0906\u0930-\u090f\u091a\u0906\u0930\u0921\u0940\u0938\u0940 \u092a\u0930\u093f\u0938\u0930, \u0917\u093e\u091c\u093f\u092f\u093e\u092c\u093e\u0926\n-    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351975"
   }
 ]

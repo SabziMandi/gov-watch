@@ -1,21 +1,193 @@
 [
   {
-    "ts": "2026-12-20T04:43:58+00:00",
-    "slug": "pib-releases",
-    "name": "PIB \u2014 release stream (reg 48)",
-    "url": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1",
-    "notes": "Primary government announcement wire. Timestamps are stripped before diffing.",
+    "ts": "2026-12-20T09:54:04+00:00",
+    "slug": "mha",
+    "name": "Ministry of Home Affairs",
+    "url": "https://www.mha.gov.in/en",
+    "notes": "",
     "type": "change",
-    "added": 3,
-    "removed": 1,
+    "added": 4,
+    "removed": 2,
     "sample_added": [
-      "Prime Minister extends greetings to citizens on Gita Jayanti",
-      "INDIAN AIR FORCE TO INDUCT INDIGENOUS HTT-40 (ANKUR) BASIC TRAINER AT AIR FORCE STATI...",
-      "Raksha Mantri to hold bilateral talks with his Egyptian counterpart in New Delhi"
+      "Close Accessibility Controls",
+      "August 15, 2025",
+      "DNHDD (Amendment of Provisions) letter dated 17.12.2026",
+      "18.12.2026"
     ],
     "sample_removed": [
-      "Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Sem..."
+      "Notification for declaration of Rajkot Hirasar and Vadodara Airports of Gujarat State as a\u2026",
+      "11.12.2026"
     ],
-    "diff": "@@ -127,3 +127,6 @@\n MOST VIEWED\n-Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Sem...\n+The New CAFE Norms (2027\u20132032)\n+Prime Minister extends greetings to citizens on Gita Jayanti\n+INDIAN AIR FORCE TO INDUCT INDIGENOUS HTT-40 (ANKUR) BASIC TRAINER AT AIR FORCE STATI...\n+Raksha Mantri to hold bilateral talks with his Egyptian counterpart in New Delhi\n IHM Lucknow organises event to promote the culinary heritage of Varanasi"
+    "diff": "@@ -4,2 +4,3 @@\n accessibility\n+Close Accessibility Controls\n Accessibility Controls\n@@ -54,3 +55,5 @@\n Hon'ble PM's address on 79th Independence Day.\n+August 15, 2025\n View Event\n+Ministry of Home Affairs\n About Ministry\n@@ -116,2 +119,4 @@\n Union Territories Division\n+DNHDD (Amendment of Provisions) letter dated 17.12.2026\n+Union Territories Division\n Notification regarding promulgation of the Andaman and Nicobar Islands Prisons and Correct\u2026\n@@ -121,4 +126,2 @@\n Notification for de-notifying Visakhapatnam Airport, Andhra Pradesh and Gauriphanta Landpo\u2026\n-Foreigners-I Division\n-Notification for declaration of Rajkot Hirasar and Vadodara Airports of Gujarat State as a\u2026\n View More\n@@ -165,3 +168,3 @@\n External site that opens in a new tab.\n-11.12.2026\n+18.12.2026\n Visitors:"
+  },
+  {
+    "ts": "2026-12-20T09:54:53+00:00",
+    "slug": "coal",
+    "name": "Coal",
+    "url": "https://coal.nic.in/",
+    "type": "error",
+    "detail": "ConnectionError: HTTPSConnectionPool(host='coal.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='coal.nic.in', port=443): Failed to resolve 'coal.nic.in' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "ts": "2026-12-20T09:55:11+00:00",
+    "slug": "heavy-industries",
+    "name": "Heavy Industries",
+    "url": "https://heavyindustries.gov.in/en",
+    "type": "error",
+    "detail": "HTTPError: 404 Client Error: Not Found for url: https://heavyindustries.gov.in/en"
+  },
+  {
+    "ts": "2026-12-20T09:56:59+00:00",
+    "slug": "shipping",
+    "name": "Ports, Shipping and Waterways",
+    "url": "https://shipmin.gov.in/",
+    "type": "error",
+    "detail": "ConnectTimeout: HTTPSConnectionPool(host='shipmin.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='shipmin.gov.in', port=443) at 0x7fb6227e7140>, 'Connection to shipmin.gov.in timed out. (connect timeout=30)'))"
+  },
+  {
+    "ts": "2026-12-20T09:57:37+00:00",
+    "slug": "mospi",
+    "name": "Statistics and Programme Implementation",
+    "url": "https://www.mospi.gov.in/",
+    "notes": "GDP, CPI and IIP releases. Repoint at the press-release listing once confirmed.",
+    "type": "change",
+    "added": 2,
+    "removed": 3,
+    "sample_added": [
+      "\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3384516",
+      "\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 20/12/2026 08:30AM"
+    ],
+    "sample_removed": [
+      "New",
+      "\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3379816",
+      "\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 19/12/2026 08:30AM"
+    ],
+    "diff": "@@ -127,3 +127,2 @@\n \u092a\u094d\u0930\u0947\u0938 \u0935\u093f\u091c\u094d\u091e\u092a\u094d\u0924\u093f\n-New\n \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u0918\u0930\u0947\u0932\u0942 \u092f\u093e\u0924\u094d\u0930\u093e \u0938\u0930\u094d\u0935\u0947\u0915\u094d\u0937\u0923 \u0914\u0930 \u0918\u0930\u0947\u0932\u0942 \u092a\u0930\u094d\u092f\u091f\u0928 \u0935\u094d\u092f\u092f \u0938\u0930\u094d\u0935\u0947\u0915\u094d\u0937\u0923 \u092a\u0930 \u0921\u0947\u091f\u093e \u0909\u092a\u092f\u094b\u0917\u0915\u0930\u094d\u0924\u093e\u0913\u0902 \u0915\u093e \u0938\u092e\u094d\u092e\u0947\u0932\u0928\n@@ -219,5 +218,5 @@\n Links to install GoIStats app\n-\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3379816\n+\u0915\u0941\u0932 \u0906\u0917\u0902\u0924\u0941\u0915: 3384516\n Sourced from Google Analytics\n-\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 19/12/2026 08:30AM\n+\u0905\u0902\u0924\u093f\u092e \u092c\u093e\u0930 \u0905\u092a\u0921\u0947\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0926\u093f\u0928\u093e\u0902\u0915: 20/12/2026 08:30AM\n \u0917\u094b\u092a\u0928\u0940\u092f\u0924\u093e \u0928\u0940\u0924\u093f"
+  },
+  {
+    "ts": "2026-12-20T09:57:53+00:00",
+    "slug": "petroleum",
+    "name": "Petroleum and Natural Gas",
+    "url": "https://mopng.gov.in/en",
+    "type": "error",
+    "detail": "HTTPError: 404 Client Error: Not Found for url: https://mopng.gov.in/en"
+  },
+  {
+    "ts": "2026-12-20T09:57:55+00:00",
+    "slug": "mnre",
+    "name": "New and Renewable Energy",
+    "url": "https://mnre.gov.in/",
+    "type": "error",
+    "detail": "only 0 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2026-12-20T09:57:57+00:00",
+    "slug": "dst",
+    "name": "Science and Technology",
+    "url": "https://dst.gov.in/",
+    "type": "error",
+    "detail": "only 0 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2026-12-20T09:58:02+00:00",
+    "slug": "cag",
+    "name": "Comptroller and Auditor General",
+    "url": "https://cag.gov.in/en",
+    "notes": "Audit reports land here before they are tabled in the press.",
+    "type": "change",
+    "added": 0,
+    "removed": 0,
+    "sample_added": [],
+    "sample_removed": [],
+    "diff": "@@ -296,5 +296,5 @@\n 12-August, 2026\n+Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...\n+12-August, 2026\n Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...\n-12-August, 2026\n-Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...\n 02-April, 2026"
+  },
+  {
+    "ts": "2026-12-20T09:59:10+00:00",
+    "slug": "finmin",
+    "name": "Finance Ministry",
+    "url": "https://finmin.gov.in/",
+    "type": "error",
+    "detail": "ConnectTimeout: HTTPSConnectionPool(host='finmin.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='finmin.gov.in', port=443) at 0x7fb621ccd2e0>, 'Connection to finmin.gov.in timed out. (connect timeout=30)'))"
+  },
+  {
+    "ts": "2026-12-20T09:59:12+00:00",
+    "slug": "commerce-dept",
+    "name": "Department of Commerce",
+    "url": "https://commerce.gov.in/",
+    "type": "error",
+    "detail": "only 0 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2026-12-20T09:59:13+00:00",
+    "slug": "rbi-press",
+    "name": "RBI \u2014 press releases",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
+    "notes": "Highest-yield page on the list for a business desk.",
+    "type": "change",
+    "added": 1,
+    "removed": 1,
+    "sample_added": [
+      "(652 KB)"
+    ],
+    "sample_removed": [
+      "(652 kb)"
+    ],
+    "diff": "@@ -659,3 +659,3 @@\n RBI\u2019s Vision and Values\n-(652 kb)\n+(652 KB)\n Right to Information Act"
+  },
+  {
+    "ts": "2026-12-20T10:00:00+00:00",
+    "slug": "cbic",
+    "name": "CBIC \u2014 indirect taxes and customs",
+    "url": "https://www.cbic.gov.in/",
+    "type": "error",
+    "detail": "content shrank 5238 -> 577 chars"
+  },
+  {
+    "ts": "2026-12-20T10:00:02+00:00",
+    "slug": "cci",
+    "name": "Competition Commission of India",
+    "url": "https://www.cci.gov.in/",
+    "notes": "Merger clearances and penalty orders.",
+    "type": "change",
+    "added": 1,
+    "removed": 1,
+    "sample_added": [
+      "Website last updated on : 19/12/2026 |"
+    ],
+    "sample_removed": [
+      "Website last updated on : 18/12/2026 |"
+    ],
+    "diff": "@@ -128,2 +128,2 @@\n Copyright \u00a9 2026 Competition Commission of India, Government of India.\n-Website last updated on : 18/12/2026 |\n+Website last updated on : 19/12/2026 |"
+  },
+  {
+    "ts": "2026-12-20T10:00:05+00:00",
+    "slug": "trai",
+    "name": "TRAI",
+    "url": "https://www.trai.gov.in/",
+    "notes": "",
+    "type": "change",
+    "added": 0,
+    "removed": 0,
+    "sample_added": [],
+    "sample_removed": [],
+    "diff": "@@ -232,6 +232,6 @@\n 1st December 2026\n+TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026\n+Explore\n+1st December 2026\n Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026\n-Explore\n-1st December 2026\n-TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026\n Explore"
+  },
+  {
+    "ts": "2026-12-20T10:00:23+00:00",
+    "slug": "prs-bills",
+    "name": "PRS Legislative Research \u2014 bill track",
+    "url": "https://prsindia.org/billtrack",
+    "notes": "Cleaner secondary source than sansad.in when the portal is down.",
+    "type": "change",
+    "added": 1,
+    "removed": 2,
+    "sample_added": [
+      "LAMP Fellowship 2027\u201328 Applications Closed. Thanks to all the candidates who applied!"
+    ],
+    "sample_removed": [
+      "Applications for the LAMP Fellowship 2027\u201328 are now open.",
+      "Apply here"
+    ],
+    "diff": "@@ -99,4 +99,3 @@\n Careers\n-Applications for the LAMP Fellowship 2027\u201328 are now open.\n-Apply here\n+LAMP Fellowship 2027\u201328 Applications Closed. Thanks to all the candidates who applied!\n Bills & Acts"
   }
 ]

@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "ts": "2026-12-20T04:43:58+00:00",
+    "slug": "pib-releases",
+    "name": "PIB \u2014 release stream (reg 48)",
+    "url": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1",
+    "notes": "Primary government announcement wire. Timestamps are stripped before diffing.",
+    "type": "change",
+    "added": 3,
+    "removed": 1,
+    "sample_added": [
+      "Prime Minister extends greetings to citizens on Gita Jayanti",
+      "INDIAN AIR FORCE TO INDUCT INDIGENOUS HTT-40 (ANKUR) BASIC TRAINER AT AIR FORCE STATI...",
+      "Raksha Mantri to hold bilateral talks with his Egyptian counterpart in New Delhi"
+    ],
+    "sample_removed": [
+      "Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Sem..."
+    ],
+    "diff": "@@ -127,3 +127,6 @@\n MOST VIEWED\n-Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Sem...\n+The New CAFE Norms (2027\u20132032)\n+Prime Minister extends greetings to citizens on Gita Jayanti\n+INDIAN AIR FORCE TO INDUCT INDIGENOUS HTT-40 (ANKUR) BASIC TRAINER AT AIR FORCE STATI...\n+Raksha Mantri to hold bilateral talks with his Egyptian counterpart in New Delhi\n IHM Lucknow organises event to promote the culinary heritage of Varanasi"
+  }
+]

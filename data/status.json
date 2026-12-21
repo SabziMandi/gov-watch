@@ -232,17 +232,29 @@
     "url": "https://www.moes.gov.in/"
   },
   "egazette": {
-    "chars": 2501,
-    "checked_url": false,
+    "chars": 9491,
+    "checked_url": true,
     "error": "",
     "fails": 0,
     "last_change": "2026-09-09T17:00:23+00:00",
-    "last_check": "2026-09-09T17:00:20+00:00",
-    "name": "eGazette",
-    "notes": "Rules and tariff notifications appear here before any press release.",
-    "state": "changed",
+    "last_check": "2026-12-21T15:32:52+00:00",
+    "name": "eGazette \u2014 extraordinary",
+    "notes": "Rules and tariff notifications appear here before any press release. Routine railway crossings, land acquisition and recruitment rules are filtered out.",
+    "state": "baseline",
     "tier": "daily",
-    "url": "https://egazette.gov.in/"
+    "url": "https://egazette.gov.in/RecentUploads.aspx?Category=6"
+  },
+  "egazette-weekly": {
+    "chars": 14499,
+    "checked_url": true,
+    "error": "",
+    "fails": 0,
+    "last_check": "2026-12-21T15:24:29+00:00",
+    "name": "eGazette \u2014 weekly",
+    "notes": "The weekly gazette series, a separate stream from the extraordinary one.",
+    "state": "baseline",
+    "tier": "daily",
+    "url": "https://egazette.gov.in/RecentUploads.aspx?Category=7"
   },
   "finmin": {
     "checked_url": false,

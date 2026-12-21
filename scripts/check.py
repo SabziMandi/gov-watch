@@ -119,6 +119,58 @@ def fetch_http(site, d):
     raise first_error
 
 
+def _hidden_fields(html):
+    """Every hidden input on the page -- __VIEWSTATE and friends. An ASP.NET
+    postback is rejected unless they are all echoed back."""
+    soup = BeautifulSoup(html, "html.parser")
+    out = {}
+    for inp in soup.select('input[type="hidden"]'):
+        name = inp.get("name")
+        if name:
+            out[name] = inp.get("value", "")
+    return out
+
+
+def fetch_http_paged(site, d):
+    """ASP.NET GridView listings whose pager is a postback, not a link.
+
+    Page 1 by GET, then one POST per further page, and every page's HTML is
+    returned joined together so extract() sees all the rows at once. The
+    session matters: these hosts hand out a cookie on the first request and
+    serve an empty page without it."""
+    cfg = site["paginate"]
+    control = cfg["control"]
+    max_pages = int(cfg.get("pages", 5))
+    url = site["url"]
+    timeout = site.get("timeout", d["timeout"])
+    verify = site.get("verify_tls", True)
+
+    with requests.Session() as sess:
+        sess.headers.update(browser_headers(site, d))
+        for pre in site.get("preload", []):
+            sess.get(pre, timeout=timeout, verify=verify)
+
+        pages = []
+        ref = site.get("referer", site.get("preload", [url])[0])
+        for n in range(1, max_pages + 1):
+            if n == 1:
+                r = sess.get(url, headers={"Referer": ref},
+                             timeout=timeout, verify=verify)
+            else:
+                if f"Page${n}" not in pages[-1]:
+                    break
+                fields = _hidden_fields(pages[-1])
+                fields["__EVENTTARGET"] = control
+                fields["__EVENTARGUMENT"] = f"Page${n}"
+                r = sess.post(url, data=fields, headers={"Referer": url},
+                              timeout=timeout, verify=verify)
+            r.raise_for_status()
+            if not r.encoding or r.encoding.lower() in ("iso-8859-1", "latin-1"):
+                r.encoding = r.apparent_encoding or "utf-8"
+            pages.append(r.text)
+        return "\n".join(pages)
+
+
 # Removes the obvious tells an automated browser leaves behind. Akamai's bot
 # manager checks these before serving the page.
 STEALTH = """
@@ -237,9 +289,47 @@ def extract_feed(xml, site, d):
     return "\n".join(lines)
 
 
+def extract_items(html, site, d):
+    """One listing row becomes one line, instead of get_text() breaking every
+    cell onto its own line. item_fields picks the columns worth keeping, by
+    position, so a row number that shifts as items age cannot look like news."""
+    soup = BeautifulSoup(html, "html.parser")
+    cell_sel = site.get("item_cells", "td")
+    fields = site.get("item_fields")
+    join = site.get("item_join", " \u00b7 ")
+    min_cells = int(site.get("item_min_cells", 2))
+    drop = [re.compile(p) for p in site.get("exclude", [])]
+    empties = {"", "-", "not applicable", "n/a", "nil"}
+
+    lines, seen = [], set()
+    for row in soup.select(site["item_selector"]):
+        cells = row.select(cell_sel)
+        if len(cells) < min_cells:
+            continue                      # header row, pager row, spacer
+        wanted = fields if fields is not None else range(len(cells))
+        parts = []
+        for i in wanted:
+            if i >= len(cells):
+                continue
+            t = re.sub(r"\s+", " ", cells[i].get_text(" ")).strip()
+            if t.lower() not in empties:
+                parts.append(t)
+        if not parts:
+            continue
+        line = join.join(parts)
+        if any(p.search(line) for p in drop):
+            continue
+        if line not in seen:
+            seen.add(line)
+            lines.append(line)
+    return "\n".join(lines)
+
+
 def extract(html, site, d):
     if site.get("format") == "feed":
         return extract_feed(html, site, d)
+    if site.get("item_selector"):
+        return extract_items(html, site, d)
     soup = BeautifulSoup(html, "html.parser")
     for tag in soup(["script", "style", "noscript", "iframe", "svg", "head"]):
         tag.decompose()
@@ -335,7 +425,13 @@ def main():
         st["last_check"] = now()
 
         try:
-            html = (fetch_browser if site.get("render") == "browser" else fetch_http)(site, d)
+            if site.get("paginate"):
+                fetcher = fetch_http_paged
+            elif site.get("render") == "browser":
+                fetcher = fetch_browser
+            else:
+                fetcher = fetch_http
+            html = fetcher(site, d)
             text = extract(html, site, d)
         except Exception as exc:  # noqa: BLE001
             st["state"] = "error"

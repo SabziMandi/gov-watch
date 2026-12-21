@@ -23,15 +23,23 @@ defaults:
   # Lines matching these patterns are removed before comparison. This is what
   # stops visitor counters and "last updated" stamps firing false alarms.
   strip:
-    - '(?i)^\s*last\s+(updated|modified|reviewed)\b.*$'
+    # Update stamps. Allows a 'Website' prefix and the 'Upated' misspelling
+    # that heavyindustries.gov.in uses, and tolerates anything after the date.
+    - '(?i)^\s*(this\s+)?(website|page|site)?\s*last\s+(updated?|upated|modified|reviewed)\b.*$'
     - '(?i)^\s*(page\s+)?visitor(s)?\s*(count|counter)?\s*[:\-]?\s*[\d,]+\s*$'
     - '(?i)^\s*total\s+visitors?\b.*$'
+    # Hindi equivalents: 'last updated' stamp and 'total visitors' counter.
+    - '^\s*अंतिम\s+बार\s+अपडेट\b.*$'
+    - '^\s*कुल\s+आगंतुक\s*[:：]?\s*[\d,]+\s*$'
+    # Bare Hindi date-and-time stamp, e.g. 'सितम्बर 15, 2026 04:55 अपराह्न'.
+    - '^\s*(जनवरी|फ़रवरी|फरवरी|मार्च|अप्रैल|मई|जून|जुलाई|अगस्त|सितम्बर|सितंबर|अक्तूबर|अक्टूबर|नवम्बर|नवंबर|दिसम्बर|दिसंबर)\s+\d{1,2},?\s*\d{4}\b.*$'
     - '(?i)^\s*\d{1,2}[-/ ](jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[-/ ]\d{2,4}\s*(\d{1,2}:\d{2}(:\d{2})?\s*(am|pm)?)?\s*$'
     - '(?i)^\s*(posted\s+on|published\s+on|dated)\s*:.*\d{4}.*$'
     - '(?i)^\s*(captcha|please\s+enable\s+javascript).*$'
     - '^\s*[\d,]+(\.\d+)?\s*$'
     - '^\s*[:\-]?\s*\d{4,}\s*$'
-    - '(?i)^\s*\d+(\.\d+)?\s*(kb|mb|gb|bytes)\s*$'
+    # File sizes, with or without brackets. RBI flips '(652 KB)' to '(652 kb)'.
+    - '(?i)^\s*\(?\s*[\d.,]+\s*(kb|mb|gb|bytes)\s*\)?\s*$'
     - '(?i)^\s*(view this post on instagram|a post shared by .*)$'
     - '(?i)^\s*no data available\.?\s*$'
     - '(?i)^\s*(links|home|skip to main content)\s*:?\s*$'
@@ -312,12 +320,35 @@ sites:
     tier: daily
     checked: true
     notes: "Slow: 45 records, latest November 2025. Silence here is normal; a change is not."
+  # The homepage shows four extraordinary gazettes at a time with the subject
+  # truncated. RecentUploads holds 100 with the subject in full, 20 to a page,
+  # so the pager is walked. Category 6 is extraordinary, 7 is weekly.
   - slug: egazette
-    name: "eGazette"
-    url: "https://egazette.gov.in/"
+    name: "eGazette \u2014 extraordinary"
+    url: "https://egazette.gov.in/RecentUploads.aspx?Category=6"
+    preload:
+      - "https://egazette.gov.in/"
+    paginate:
+      control: gvGazetteList
+      pages: 5
+    item_selector: "#gvGazetteList tr"
+    item_fields: [1, 4, 7, 8]      # ministry, subject, publish date, gazette ID
+    item_min_cells: 8
+    exclude: &gazette_routine
+      - '(?i)level\s*crossing'
+      - '(?i)road\s*over\s*-?\s*bridge'
+      - '(?i)\b(ROB|RUB)[A-Z0-9]*\b'
+      - '\b20\s*\(?\s*[A-F]\)?'
+      - '(?i)section\s*7\s*\(?\s*A'
+      - '(?i)section\s*3\s*\(?\s*[AD]\)?\b'
+      - '(?i)recruitment\s+(amendment\s+)?rules'
+      - '(?i)(land\s+acquisition|acquisition\s+of\s+land|acquire\s+(of\s+)?land)'
+      - '(?i)competent\s+authority\s+for\s+land'
+      - '(?i)under\s+the\s+railways?\s+(amendment\s+)?act'
+      - '(?i)_doubl|\bdoubling\b'
     tier: daily
-    checked: false
-    notes: "Rules and tariff notifications appear here before any press release."
+    checked: true
+    notes: "Rules and tariff notifications appear here before any press release. Routine railway crossings, land acquisition and recruitment rules are filtered out."
   - slug: dea
     name: "Economic Affairs (DEA)"
     url: "https://dea.gov.in/"

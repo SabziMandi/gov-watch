@@ -239,16 +239,16 @@
   },
   "dgca": {
     "chars": 17193,
-    "checked_url": false,
+    "checked_url": true,
     "error": "",
     "fails": 0,
     "last_change": "2026-12-16T21:32:43+00:00",
-    "last_check": "2026-12-21T11:35:06+00:00",
+    "last_check": "2026-12-21T16:30:01+00:00",
     "name": "DGCA",
-    "notes": "",
-    "state": "unchanged",
+    "notes": "baseLocale=en_US pins English: without it the portal alternates between English and Hindi and every run looks like a change. Deep listings (circulars, public notices, enforcement) are not addressable by URL and are not watched yet.",
+    "state": "baseline",
     "tier": "daily",
-    "url": "https://www.dgca.gov.in/"
+    "url": "https://www.dgca.gov.in/digigov-portal/?baseLocale=en_US"
   },
   "dgft": {
     "chars": 13066,
@@ -275,6 +275,42 @@
     "state": "changed",
     "tier": "daily",
     "url": "https://dipam.gov.in/"
+  },
+  "dipam-circulars": {
+    "chars": 312,
+    "checked_url": true,
+    "error": "",
+    "fails": 0,
+    "last_check": "2026-12-21T16:24:50+00:00",
+    "name": "DIPAM \u2014 circulars and office memoranda",
+    "notes": "Policy instructions to CPSEs on dividends, buybacks and capital restructuring.",
+    "state": "baseline",
+    "tier": "daily",
+    "url": "https://dipam.gov.in/circular"
+  },
+  "dipam-judgements": {
+    "chars": 255,
+    "checked_url": true,
+    "error": "",
+    "fails": 0,
+    "last_check": "2026-12-21T16:24:50+00:00",
+    "name": "DIPAM \u2014 judgements",
+    "notes": "Court rulings on disinvestment, listed as court and CPSE. Rare; any addition is worth a look.",
+    "state": "baseline",
+    "tier": "daily",
+    "url": "https://dipam.gov.in/judgement-list"
+  },
+  "dipam-whats-new": {
+    "chars": 2055,
+    "checked_url": true,
+    "error": "",
+    "fails": 0,
+    "last_check": "2026-12-21T16:24:49+00:00",
+    "name": "DIPAM \u2014 what's new",
+    "notes": "Tenders for merchant bankers and legal advisers signal which CPSE sales are moving.",
+    "state": "baseline",
+    "tier": "daily",
+    "url": "https://dipam.gov.in/whatsnewlist"
   },
   "dor": {
     "chars": 6591,

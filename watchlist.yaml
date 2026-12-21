@@ -441,13 +441,37 @@ sites:
     url: "https://dor.gov.in/"
     tier: daily
     checked: false
-  - slug: dipam
-    name: "DIPAM — disinvestment"
-    url: "https://dipam.gov.in/"
-    strip_extra:
-      - '^\s*[\d,]+\.\d{2}\s*$'
+  # The homepage carried the daily Market Monitor and a press-clippings strip,
+  # which is what produced the churn. These are the three pages that actually
+  # publish. DIPAM has no press-release section: it announces through PIB.
+  # Only the title cell is taken -- the action cell holds a whole PDF modal,
+  # and the row number shifts as items age.
+  - slug: dipam-whats-new
+    name: "DIPAM \u2014 what's new"
+    url: "https://dipam.gov.in/whatsnewlist"
+    item_selector: "#latest-whats-new-datatable tbody tr"
+    item_fields: [1]
     tier: daily
-    checked: false
+    checked: true
+    notes: "Tenders for merchant bankers and legal advisers signal which CPSE sales are moving."
+  - slug: dipam-circulars
+    name: "DIPAM \u2014 circulars and office memoranda"
+    url: "https://dipam.gov.in/circular"
+    item_selector: "table tbody tr"
+    item_fields: [1]
+    min_chars: 100
+    tier: daily
+    checked: true
+    notes: "Policy instructions to CPSEs on dividends, buybacks and capital restructuring."
+  - slug: dipam-judgements
+    name: "DIPAM \u2014 judgements"
+    url: "https://dipam.gov.in/judgement-list"
+    item_selector: "#judgement tbody tr"
+    item_fields: [1, 2]
+    min_chars: 100
+    tier: daily
+    checked: true
+    notes: "Court rulings on disinvestment, listed as court and CPSE. Rare; any addition is worth a look."
   - slug: cbdt
     render: browser
     name: "Income Tax Department (CBDT)"
@@ -547,9 +571,11 @@ sites:
     checked: false
   - slug: dgca
     name: "DGCA"
-    url: "https://www.dgca.gov.in/"
+    url: "https://www.dgca.gov.in/digigov-portal/?baseLocale=en_US"
+    ignore_devanagari: true
     tier: daily
-    checked: false
+    checked: true
+    notes: "baseLocale=en_US pins English: without it the portal alternates between English and Hindi and every run looks like a change. Deep listings (circulars, public notices, enforcement) are not addressable by URL and are not watched yet."
   - slug: ibbi
     name: "IBBI — insolvency"
     url: "https://ibbi.gov.in/"

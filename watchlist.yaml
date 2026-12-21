@@ -378,12 +378,86 @@ sites:
     url: "https://www.cbic.gov.in/"
     tier: daily
     checked: false
-  - slug: cci
-    name: "Competition Commission of India"
-    url: "https://www.cci.gov.in/"
+  # CCI renders every listing as an empty table and fetches the rows as JSON.
+  # That is why the homepage was the only page with any text in it, and why it
+  # showed nothing but the update stamp. These call the JSON endpoints direct.
+  - slug: cci-press
+    name: "CCI \u2014 press releases"
+    url: "https://www.cci.gov.in/media-gallery/press-release"
+    datatable:
+      columns: [DT_RowIndex, title, order_date, files]
+      fields: [title, order_date]
+      length: 25
+      extra: {searchString: "", fromdate: "", todate: ""}
     tier: daily
-    checked: false
-    notes: "Merger clearances and penalty orders."
+    checked: true
+    notes: "Every CCI press release, antitrust and combination alike. Merger clearances land here first."
+  - slug: cci-antitrust-orders
+    name: "CCI \u2014 antitrust orders"
+    url: "https://www.cci.gov.in/antitrust/orders"
+    datatable:
+      endpoint: "https://www.cci.gov.in/antitrust/orders/list"
+      method: POST
+      columns: [DT_RowIndex, case_no, description, type, main_order_date, order_date, files]
+      fields: [case_no, type, description, order_date]
+      length: 25
+      extra: {tab_type: freetext, searchString: ""}
+    tier: daily
+    checked: true
+    notes: "Cartel and abuse-of-dominance orders, newest first. Infrequent by nature: the gap since September 2026 is real, not a failure."
+  - slug: cci-combination-orders
+    name: "CCI \u2014 merger orders (Section 31)"
+    url: "https://www.cci.gov.in/combination/orders-section31"
+    datatable:
+      columns: [DT_RowIndex, combination_no, party_name, form_type, notification_date, order_status, decision_date, summary_files, order_files]
+      fields: [combination_no, party_name, order_status, decision_date]
+      length: 25
+    tier: daily
+    checked: true
+    notes: "Merger approvals under Section 31, with the parties named."
+  - slug: cci-penalty-orders
+    name: "CCI \u2014 penalty orders (Sections 43A and 44)"
+    url: "https://www.cci.gov.in/combination/orders-section43a_44"
+    datatable:
+      columns: [DT_RowIndex, combination_no, description, section, decision_date, order_files]
+      fields: [combination_no, description, section, decision_date]
+      length: 25
+    tier: daily
+    checked: true
+    notes: "Penalties for gun-jumping or false statements. Only 69 exist in total, so any addition is worth a look."
+  - slug: cci-under-review
+    name: "CCI \u2014 mergers under review"
+    url: "https://www.cci.gov.in/combination/notice-under-review"
+    datatable:
+      columns: [DT_RowIndex, combination_no, party_name, form_type, notification_date, order_status, summary_files, order_files]
+      fields: [combination_no, party_name, notification_date, order_status]
+      length: 25
+    tier: daily
+    checked: true
+    notes: "Deals filed and awaiting clearance: the forward look at what CCI is about to decide."
+  - slug: cci-public-notices
+    name: "CCI \u2014 public notices"
+    url: "https://www.cci.gov.in/public-notices"
+    datatable:
+      columns: [DT_RowIndex, title, file_name]
+      fields: [title]
+      length: 25
+    tier: daily
+    checked: true
+    notes: "Consultations and calls for public comment, including commitment applications."
+  - slug: cci-whats-new
+    name: "CCI \u2014 what's new"
+    url: "https://www.cci.gov.in/whats-new"
+    datatable:
+      columns: [DT_RowIndex, title, file_name]
+      fields: [title]
+      length: 25
+    exclude:
+      - '(?i)filling\s+up\s+of\s+the\s+posts?'
+      - '(?i)\b(tender|vacancy|vacancies|deputation|empanelment|recruitment)\b'
+    tier: daily
+    checked: true
+    notes: "Catch-all listing. Recruitment and tender notices are filtered out."
   - slug: trai
     name: "TRAI"
     url: "https://www.trai.gov.in/"

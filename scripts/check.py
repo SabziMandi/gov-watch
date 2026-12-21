@@ -119,6 +119,88 @@ def fetch_http(site, d):
     raise first_error
 
 
+DT_FIXED = {"draw": "1", "start": "0", "search[value]": "",
+            "search[regex]": "false", "order[0][column]": "0",
+            "order[0][dir]": "desc"}
+
+
+def fetch_datatable(site, d):
+    """Server-side DataTables endpoints: the page ships an empty table and the
+    rows arrive as JSON. The page is fetched first, for the session cookie and
+    the CSRF token, then the endpoint is called with the full parameter set
+    DataTables sends -- Laravel answers 500 to a short form."""
+    cfg = site["datatable"]
+    page_url = cfg.get("page", site["url"])
+    endpoint = cfg.get("endpoint", page_url)
+    columns = cfg["columns"]
+    timeout = site.get("timeout", d["timeout"])
+    verify = site.get("verify_tls", True)
+
+    with requests.Session() as sess:
+        sess.headers.update(browser_headers(site, d))
+        page = sess.get(page_url, timeout=timeout, verify=verify)
+        page.raise_for_status()
+        found = re.search(r'name="_token"[^>]*value="([^"]+)"', page.text)
+        token = found.group(1) if found else ""
+
+        params = dict(DT_FIXED)
+        params["length"] = str(cfg.get("length", 25))
+        for i, name in enumerate(columns):
+            params["columns[%d][data]" % i] = name
+            params["columns[%d][name]" % i] = name
+            params["columns[%d][searchable]" % i] = "true"
+            params["columns[%d][orderable]" % i] = "true"
+            params["columns[%d][search][value]" % i] = ""
+            params["columns[%d][search][regex]" % i] = "false"
+        params.update(cfg.get("extra", {}))
+        params["_token"] = token
+
+        headers = {"X-Requested-With": "XMLHttpRequest",
+                   "Accept": "application/json, */*",
+                   "Referer": page_url, "X-CSRF-TOKEN": token}
+        if cfg.get("method", "GET").upper() == "POST":
+            r = sess.post(endpoint, data=params, headers=headers,
+                          timeout=timeout, verify=verify)
+        else:
+            r = sess.get(endpoint, params=params, headers=headers,
+                         timeout=timeout, verify=verify)
+        r.raise_for_status()
+        return r.text
+
+
+def extract_datatable(payload, site, d):
+    """One JSON row becomes one line, built from the named fields in order."""
+    import html as _html
+    rows = json.loads(payload).get("data") or []
+    fields = site["datatable"]["fields"]
+    join = site.get("item_join", " \u00b7 ")
+    drop = [re.compile(p) for p in site.get("exclude", [])]
+    empties = {"", "none", "null", "not applicable", "-"}
+
+    lines, seen = [], set()
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        parts = []
+        for f in fields:
+            raw = row.get(f)
+            if raw is None:
+                continue
+            text = _html.unescape(re.sub(r"<[^>]+>", " ", str(raw)))
+            text = re.sub(r"\s+", " ", text).strip()
+            if text.lower() not in empties:
+                parts.append(text)
+        if not parts:
+            continue
+        line = join.join(parts)
+        if any(p.search(line) for p in drop):
+            continue
+        if line not in seen:
+            seen.add(line)
+            lines.append(line)
+    return "\n".join(lines)
+
+
 def _hidden_fields(html):
     """Every hidden input on the page -- __VIEWSTATE and friends. An ASP.NET
     postback is rejected unless they are all echoed back."""
@@ -328,6 +410,8 @@ def extract_items(html, site, d):
 def extract(html, site, d):
     if site.get("format") == "feed":
         return extract_feed(html, site, d)
+    if site.get("datatable"):
+        return extract_datatable(html, site, d)
     if site.get("item_selector"):
         return extract_items(html, site, d)
     soup = BeautifulSoup(html, "html.parser")
@@ -425,7 +509,9 @@ def main():
         st["last_check"] = now()
 
         try:
-            if site.get("paginate"):
+            if site.get("datatable"):
+                fetcher = fetch_datatable
+            elif site.get("paginate"):
                 fetcher = fetch_http_paged
             elif site.get("render") == "browser":
                 fetcher = fetch_browser

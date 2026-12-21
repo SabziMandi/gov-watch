@@ -308,15 +308,97 @@ sites:
     url: "https://www.rbi.org.in/Scripts/NotificationUser.aspx"
     tier: daily
     checked: false
-  - slug: sebi
-    name: "SEBI — all listings"
-    url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListingAll=yes"
+  # SEBI's all-listings page mixed everything together, counter line included,
+  # and buried circulars under hundreds of recovery-certificate orders. Each
+  # document type has its own listing, all sharing one table markup. Orders of
+  # SAT and of the courts are deliberately absent: those are tribunals ruling
+  # against SEBI, not SEBI acting.
+  - slug: sebi-circulars
+    name: "SEBI \u2014 circulars"
+    url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0"
+    item_selector: "#sample_1 tbody tr"
+    item_min_cells: 2
     tier: daily
     checked: true
-    notes: "Every SEBI posting in one dated stream, newest first. Server-rendered."
+    notes: "The main regulatory instrument. Every rule change starts here."
+  - slug: sebi-master-circulars
+    name: "SEBI \u2014 master circulars"
+    url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=6&smid=0"
+    item_selector: "#sample_1 tbody tr"
+    item_min_cells: 2
+    tier: daily
+    checked: true
+    notes: "Annual consolidations by subject. Low volume, high signal."
+  - slug: sebi-press
+    name: "SEBI \u2014 press releases"
+    url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=6&ssid=23&smid=0"
+    item_selector: "#sample_1 tbody tr"
+    item_min_cells: 2
+    tier: daily
+    checked: true
+    notes: "Board decisions and announcements, numbered by PR number."
+  - slug: sebi-public-notices
+    name: "SEBI \u2014 public notices"
+    url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=6&ssid=25&smid=0"
+    item_selector: "#sample_1 tbody tr"
+    item_min_cells: 2
+    tier: daily
+    checked: true
+    notes: "Cautionary notices and public warnings."
+  - slug: sebi-orders-chairperson
+    name: "SEBI \u2014 orders of Chairperson and Members"
+    url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=2&ssid=9&smid=2"
+    item_selector: "#sample_1 tbody tr"
+    item_min_cells: 2
+    tier: daily
+    checked: true
+    notes: "The major enforcement orders."
+  - slug: sebi-orders-ao
+    name: "SEBI \u2014 adjudication orders"
+    url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=2&ssid=9&smid=6"
+    item_selector: "#sample_1 tbody tr"
+    item_min_cells: 2
+    tier: daily
+    checked: true
+    notes: "Adjudicating officer penalties: front-running, insider trading, disclosure failures."
+  - slug: sebi-settlement-orders
+    name: "SEBI \u2014 settlement orders"
+    url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=2&ssid=9&smid=3"
+    item_selector: "#sample_1 tbody tr"
+    item_min_cells: 2
+    tier: daily
+    checked: true
+    notes: "Consent settlements passed by the Board."
+  - slug: sebi-orders-ed-cgm
+    name: "SEBI \u2014 orders of ED and CGM"
+    url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=2&ssid=9&smid=133"
+    item_selector: "#sample_1 tbody tr"
+    item_min_cells: 2
+    tier: daily
+    checked: true
+    notes: "Quasi-judicial authority orders."
+  - slug: sebi-advisory
+    name: "SEBI \u2014 advisory and guidance"
+    url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=96&smid=0"
+    item_selector: "#sample_1 tbody tr"
+    item_min_cells: 2
+    min_chars: 100
+    tier: daily
+    checked: true
+    notes: "Advisories and guidance notes to regulated entities."
+  - slug: sebi-consultation
+    name: "SEBI \u2014 consultation papers"
+    url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=4&ssid=38&smid=35"
+    item_selector: "#sample_1 tbody tr"
+    item_min_cells: 2
+    tier: daily
+    checked: true
+    notes: "Reports put out for public comment. Where policy change begins, months before a circular."
   - slug: sebi-committee-reports
     name: "SEBI — committee reports"
     url: "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=4&ssid=38&smid=36"
+    item_selector: "#sample_1 tbody tr"
+    item_min_cells: 2
     tier: daily
     checked: true
     notes: "Slow: 45 records, latest November 2025. Silence here is normal; a change is not."

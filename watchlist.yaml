@@ -88,11 +88,37 @@ sites:
     url: "https://www.moci.gov.in/"
     tier: daily
     checked: true
-  - slug: civil-aviation
-    name: "Civil Aviation"
-    url: "https://www.civilaviation.gov.in/"
+  # The homepage served daily flight statistics, on-time percentages and
+  # airline tweets. The ministry's own documents live in these three archive
+  # listings, 20 rows each. Press releases are not on this site at all: Civil
+  # Aviation issues them through PIB, which is watched hourly.
+  - slug: moca-circulars
+    name: "Civil Aviation \u2014 circulars"
+    url: "https://www.civilaviation.gov.in/ministry-documents/circulars/archive-document"
+    item_selector: "table.cols-4 tbody tr"
+    item_fields: [1, 3]
+    item_min_cells: 3
     tier: daily
     checked: true
+    notes: "Vigilance, administrative and operational circulars."
+  - slug: moca-notifications
+    name: "Civil Aviation \u2014 notifications"
+    url: "https://www.civilaviation.gov.in/ministry-documents/notifications/archive-document"
+    item_selector: "table.cols-4 tbody tr"
+    item_fields: [1, 3]
+    item_min_cells: 3
+    tier: daily
+    checked: true
+    notes: "Statutory notifications, including draft rules put out for public consultation."
+  - slug: moca-orders
+    name: "Civil Aviation \u2014 orders"
+    url: "https://www.civilaviation.gov.in/ministry-documents/orders-documents/archive-document"
+    item_selector: "table.cols-4 tbody tr"
+    item_fields: [1, 3]
+    item_min_cells: 3
+    tier: daily
+    checked: true
+    notes: "Ministry orders, including delegations of power and airport declarations."
   - slug: chemicals
     name: "Chemicals and Fertilisers"
     url: "https://chemicals.gov.in/"
@@ -569,6 +595,25 @@ sites:
     url: "https://www.trai.gov.in/"
     tier: daily
     checked: false
+  # Aircraft accident and serious-incident probe reports are published by AAIB,
+  # an attached office of the civil aviation ministry, not by DGCA. The site is
+  # static HTML: the homepage lists each report PDF by year and type, so a new
+  # report appears as a new line. The AI-171 final report will land here.
+  - slug: aaib-reports
+    name: "AAIB \u2014 investigation reports"
+    url: "https://aaib.gov.in/index.html"
+    ignore_devanagari: true
+    tier: daily
+    checked: true
+    notes: "Preliminary, interim and final reports on accidents and serious incidents."
+  - slug: aaib-whatsnew
+    name: "AAIB \u2014 what's new"
+    url: "https://aaib.gov.in/whatsnew.html"
+    ignore_devanagari: true
+    min_chars: 150
+    tier: daily
+    checked: true
+    notes: "AAIB's own announcements page, separate from the report listing."
   - slug: dgca
     name: "DGCA"
     url: "https://www.dgca.gov.in/digigov-portal/?baseLocale=en_US"

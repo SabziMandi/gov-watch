@@ -6,7 +6,7 @@
    "andhra",
    "pradesh"
   ],
-  "size": 741,
+  "size": 742,
   "domains": [
    "thenewsminute.com",
    "thehindu.com",
@@ -43,7 +43,7 @@
    "amp.scroll.in"
   ],
   "first_seen": "2026-08-06T05:00:50+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-08-06T05:00:50+00:00",
    "english": "2026-08-10T13:57:01+00:00",
@@ -122,7 +122,7 @@
    "read",
    "updates"
   ],
-  "size": 2502,
+  "size": 2503,
   "domains": [
    "livelaw.in",
    "hindi.livelaw.in",
@@ -133,7 +133,7 @@
    "hindi.boomlive.in"
   ],
   "first_seen": "2026-08-06T05:00:50+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-08-06T05:00:50+00:00"
   }
@@ -2088,16 +2088,17 @@
    "trade",
    "vietnam"
   ],
-  "size": 6,
+  "size": 7,
   "domains": [
    "dailymirror.lk",
    "ndtv.com",
    "indiatoday.in",
    "asia.nikkei.com",
-   "orfonline.org"
+   "orfonline.org",
+   "aninews.in"
   ],
   "first_seen": "2026-12-15T23:46:40+00:00",
-  "last_seen": "2026-12-22T10:45:09+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-15T23:46:40+00:00"
   }
@@ -2616,7 +2617,7 @@
    "land",
    "rights"
   ],
-  "size": 9,
+  "size": 10,
   "domains": [
    "downtoearth.org.in",
    "indiatoday.in",
@@ -2627,7 +2628,7 @@
    "telegraphindia.com"
   ],
   "first_seen": "2026-12-16T12:20:20+00:00",
-  "last_seen": "2026-12-21T11:10:21+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-16T12:20:20+00:00"
   }
@@ -3492,29 +3493,6 @@
   }
  },
  {
-  "id": "a96ade0bd0c2",
-  "headline": "Nagpur protest: Pawar slams Rs 56,000 cr package",
-  "tokens": [
-   "56000",
-   "nagpur",
-   "package",
-   "pawar",
-   "protest",
-   "slams"
-  ],
-  "size": 3,
-  "domains": [
-   "economictimes.indiatimes.com",
-   "telegraphindia.com",
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-17T10:30:17+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-17T10:30:17+00:00"
-  }
- },
- {
   "id": "34b04dc61f1b",
   "headline": "KEA Recruitment Exam 2027: RPC, Kalyana Karnataka Written Exam Dates Announced; Check Schedule - Telegraph India",
   "tokens": [
@@ -3896,29 +3874,6 @@
   }
  },
  {
-  "id": "c7b705d8c94d",
-  "headline": "ASR district to hold Natya Sangamam youth festival from December 18",
-  "tokens": [
-   "asr",
-   "december",
-   "district",
-   "festival",
-   "hold",
-   "natya",
-   "sangamam",
-   "youth"
-  ],
-  "size": 2,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-17T13:39:54+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-17T13:39:54+00:00"
-  }
- },
- {
   "id": "c66bc726f3b9",
   "headline": "Fresh snowfall blocks 124 roads, disrupts power and water supply in Himachal Pradesh",
   "tokens": [
@@ -3940,37 +3895,6 @@
   ],
   "first_seen": "2026-12-17T13:39:54+00:00",
   "last_seen": "2026-12-20T06:56:54+00:00",
-  "first_by_lang": {
-   "en": "2026-12-17T13:39:54+00:00"
-  }
- },
- {
-  "id": "45a1c64f5bfd",
-  "headline": "Cancer patient delisted during SIR getting treatment at state-run hospital, Bengal govt tells Calcutta high court",
-  "tokens": [
-   "bengal",
-   "calcutta",
-   "cancer",
-   "court",
-   "delisted",
-   "during",
-   "getting",
-   "govt",
-   "high",
-   "hospital",
-   "patient",
-   "sir",
-   "staterun",
-   "tells",
-   "treatment"
-  ],
-  "size": 2,
-  "domains": [
-   "hindustantimes.com",
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-17T13:39:54+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-17T13:39:54+00:00"
   }
@@ -4807,34 +4731,6 @@
   }
  },
  {
-  "id": "e1ecea7803b0",
-  "headline": "Supreme Court Seeks Reply From Tamil Nadu Speaker Over 6 AIADMK MLAs Joining TVK",
-  "tokens": [
-   "aiadmk",
-   "court",
-   "joining",
-   "mlas",
-   "nadu",
-   "reply",
-   "seeks",
-   "speaker",
-   "supreme",
-   "tamil",
-   "tvk"
-  ],
-  "size": 3,
-  "domains": [
-   "ndtv.com",
-   "deccanherald.com",
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-17T22:59:58+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-17T22:59:58+00:00"
-  }
- },
- {
   "id": "33292e30cae6",
   "headline": "Fans turn out in force for 'Avengers: Doomsday', film eyes Rs 100 cr plus India opening - Press Trust of India",
   "tokens": [
@@ -4938,33 +4834,6 @@
   }
  },
  {
-  "id": "49a32cb75cbb",
-  "headline": "Mumbai court sentences man to seven years in jail for sexually assaulting minor girl",
-  "tokens": [
-   "assaulting",
-   "court",
-   "girl",
-   "jail",
-   "man",
-   "minor",
-   "mumbai",
-   "sentences",
-   "seven",
-   "sexually",
-   "years"
-  ],
-  "size": 2,
-  "domains": [
-   "thehindu.com",
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-18T02:37:57+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-18T02:37:57+00:00"
-  }
- },
- {
   "id": "c2c800824801",
   "headline": "Balaji Telefilms firing case: Mumbai Police arrests one from Jaipur",
   "tokens": [
@@ -4986,32 +4855,6 @@
   ],
   "first_seen": "2026-12-18T02:37:57+00:00",
   "last_seen": "2026-12-22T10:45:09+00:00",
-  "first_by_lang": {
-   "en": "2026-12-18T02:37:57+00:00"
-  }
- },
- {
-  "id": "5bcbdfacb8ca",
-  "headline": "3 trade deals this week to take economy to new heights, create opportunities for youth: PM Modi",
-  "tokens": [
-   "create",
-   "deals",
-   "economy",
-   "heights",
-   "modi",
-   "opportunities",
-   "take",
-   "trade",
-   "week",
-   "youth"
-  ],
-  "size": 2,
-  "domains": [
-   "hindustantimes.com",
-   "aninews.in"
-  ],
-  "first_seen": "2026-12-18T02:37:57+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-18T02:37:57+00:00"
   }
@@ -6759,30 +6602,6 @@
   }
  },
  {
-  "id": "570fd8b735b9",
-  "headline": "Road crash victims to get Rs 1 lakh, kin of deceased Rs 2 lakh as interim relief",
-  "tokens": [
-   "crash",
-   "deceased",
-   "get",
-   "interim",
-   "kin",
-   "lakh",
-   "relief",
-   "road",
-   "victims"
-  ],
-  "size": 2,
-  "domains": [
-   "timesofindia.indiatimes.com"
-  ],
-  "first_seen": "2026-12-18T20:45:08+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-18T20:45:08+00:00"
-  }
- },
- {
   "id": "9402ce779ef9",
   "headline": "India Child Rights Panel Proposes Age-Based Social Media Settings, Parental Nod For Pre-Teens",
   "tokens": [
@@ -6981,31 +6800,6 @@
   ],
   "first_seen": "2026-12-19T00:50:12+00:00",
   "last_seen": "2026-12-20T18:44:47+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T00:50:12+00:00"
-  }
- },
- {
-  "id": "191a68441e3d",
-  "headline": "DIPAM aims Rs 1.5 lakh cr from divestment, dividend, InvITs FY27; Rs 1.03 lakh cr already mobilised - Press Trust of India",
-  "tokens": [
-   "103",
-   "aims",
-   "already",
-   "dipam",
-   "divestment",
-   "dividend",
-   "fy27",
-   "invits",
-   "lakh",
-   "mobilised"
-  ],
-  "size": 2,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T00:50:12+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T00:50:12+00:00"
   }
@@ -7603,32 +7397,6 @@
   ],
   "first_seen": "2026-12-19T00:53:05+00:00",
   "last_seen": "2026-12-20T19:34:25+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T00:53:05+00:00"
-  }
- },
- {
-  "id": "670b6749eeb8",
-  "headline": "Wife, lover plot newlywed husband's murder 10 days after wedding in Bihar",
-  "tokens": [
-   "bihar",
-   "days",
-   "husbands",
-   "lover",
-   "murder",
-   "newlywed",
-   "plot",
-   "wedding",
-   "wife"
-  ],
-  "size": 3,
-  "domains": [
-   "indiatoday.in",
-   "thehindu.com",
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T00:53:05+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T00:53:05+00:00"
   }
@@ -8418,37 +8186,6 @@
   }
  },
  {
-  "id": "4733b70c29c1",
-  "headline": "Union Minister Shri Ashwini Vaishnaw launches Pillar 1 (Design) under the Second Phase of the Semicon India Programme (Semicon 2.0) - Press Information Bureau",
-  "tokens": [
-   "ashwini",
-   "design",
-   "india",
-   "launches",
-   "minister",
-   "phase",
-   "pillar",
-   "programme",
-   "second",
-   "semicon",
-   "shri",
-   "under",
-   "union",
-   "vaishnaw"
-  ],
-  "size": 3,
-  "domains": [
-   "pib.gov.in",
-   "economictimes.indiatimes.com",
-   "aninews.in"
-  ],
-  "first_seen": "2026-12-19T06:09:02+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T06:09:02+00:00"
-  }
- },
- {
   "id": "61a8f2c31f9c",
   "headline": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch photo of the day for Dec. 18, 2026 - Space",
   "tokens": [
@@ -8740,34 +8477,6 @@
   ],
   "first_seen": "2026-12-19T06:49:17+00:00",
   "last_seen": "2026-12-20T06:14:24+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T06:49:17+00:00"
-  }
- },
- {
-  "id": "4b8a6cdd3567",
-  "headline": "One of two shooters involved in Punjab Congress leader’s murder held in Ghaziabad: Mohali police",
-  "tokens": [
-   "congress",
-   "ghaziabad",
-   "held",
-   "involved",
-   "leaders",
-   "mohali",
-   "murder",
-   "one",
-   "police",
-   "punjab",
-   "shooters",
-   "two"
-  ],
-  "size": 2,
-  "domains": [
-   "thehindu.com",
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T06:49:17+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T06:49:17+00:00"
   }
@@ -10149,59 +9858,6 @@
   }
  },
  {
-  "id": "89b1b8bf609e",
-  "headline": "Adityanath pays tribute to Kakori revolutionaries, says their sacrifice inspires 'nation-first' spirit - Press Trust of India",
-  "tokens": [
-   "adityanath",
-   "inspires",
-   "kakori",
-   "nationfirst",
-   "pays",
-   "revolutionaries",
-   "sacrifice",
-   "spirit",
-   "tribute"
-  ],
-  "size": 2,
-  "domains": [
-   "ptinews.com",
-   "aninews.in"
-  ],
-  "first_seen": "2026-12-19T13:30:02+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T13:30:02+00:00"
-  }
- },
- {
-  "id": "ebc2907644cd",
-  "headline": "Court resumes hearing in National Herald case, lists cross-examination of complainant Subramanian Swamy - ANI News",
-  "tokens": [
-   "case",
-   "complainant",
-   "court",
-   "crossexamination",
-   "hearing",
-   "herald",
-   "lists",
-   "national",
-   "resumes",
-   "subramanian",
-   "swamy"
-  ],
-  "size": 3,
-  "domains": [
-   "aninews.in",
-   "ptinews.com",
-   "timesofindia.indiatimes.com"
-  ],
-  "first_seen": "2026-12-19T13:30:02+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T13:30:02+00:00"
-  }
- },
- {
   "id": "a3fd9134ce8a",
   "headline": "Israel, India face same challenges from cross-border terrorism: Israeli Consul General backs Amit Shah's remarks - ANI News",
   "tokens": [
@@ -10281,31 +9937,6 @@
   }
  },
  {
-  "id": "043d367ae2e7",
-  "headline": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls - Reuters",
-  "tokens": [
-   "become",
-   "brands",
-   "chinese",
-   "luxury",
-   "malls",
-   "once",
-   "prized",
-   "shanghais",
-   "shunned",
-   "tenants"
-  ],
-  "size": 2,
-  "domains": [
-   "reuters.com"
-  ],
-  "first_seen": "2026-12-19T13:30:02+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T13:30:02+00:00"
-  }
- },
- {
   "id": "4e7d2954fad7",
   "headline": "Trump says he wants Fed's Cook out, as Hassett prepares report - Reuters",
   "tokens": [
@@ -10348,30 +9979,6 @@
   ],
   "first_seen": "2026-12-19T13:30:02+00:00",
   "last_seen": "2026-12-20T00:00:06+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T13:30:02+00:00"
-  }
- },
- {
-  "id": "4ee8a5190bb7",
-  "headline": "Trump administration moves to send Israel $7 billion in arms, NY Times reports - Reuters",
-  "tokens": [
-   "administration",
-   "arms",
-   "billion",
-   "israel",
-   "moves",
-   "reports",
-   "send",
-   "times",
-   "trump"
-  ],
-  "size": 2,
-  "domains": [
-   "reuters.com"
-  ],
-  "first_seen": "2026-12-19T13:30:02+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T13:30:02+00:00"
   }
@@ -10842,31 +10449,6 @@
   }
  },
  {
-  "id": "be95494fbae9",
-  "headline": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
-  "tokens": [
-   "coach",
-   "exit",
-   "ipl",
-   "jansens",
-   "kings",
-   "left",
-   "lurch",
-   "ponting",
-   "punjab"
-  ],
-  "size": 2,
-  "domains": [
-   "aljazeera.com",
-   "reuters.com"
-  ],
-  "first_seen": "2026-12-19T13:30:02+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T13:30:02+00:00"
-  }
- },
- {
   "id": "6b03d8f2fd31",
   "headline": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
   "tokens": [
@@ -11297,27 +10879,6 @@
   }
  },
  {
-  "id": "62f3a766a15e",
-  "headline": "BRICS Sherpas and Sous-Sherpas meeting in Jaipur - ThePrint",
-  "tokens": [
-   "brics",
-   "jaipur",
-   "meeting",
-   "sherpas",
-   "soussherpas"
-  ],
-  "size": 2,
-  "domains": [
-   "theprint.in",
-   "aninews.in"
-  ],
-  "first_seen": "2026-12-19T15:10:55+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T15:10:55+00:00"
-  }
- },
- {
   "id": "286ee5dba361",
   "headline": "MHA team assures stakeholders of hearing Siang dam concerns - ThePrint",
   "tokens": [
@@ -11337,31 +10898,6 @@
   ],
   "first_seen": "2026-12-19T15:10:55+00:00",
   "last_seen": "2026-12-20T05:37:53+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T15:10:55+00:00"
-  }
- },
- {
-  "id": "c1c32b24f7f4",
-  "headline": "Boy dies after being hit by speeding motorcycle in Bengaluru - ThePrint",
-  "tokens": [
-   "being",
-   "bengaluru",
-   "boy",
-   "dies",
-   "hit",
-   "motorcycle",
-   "speeding"
-  ],
-  "size": 4,
-  "domains": [
-   "theprint.in",
-   "ndtv.com",
-   "ptinews.com",
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T15:10:55+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T15:10:55+00:00"
   }
@@ -11389,78 +10925,6 @@
   ],
   "first_seen": "2026-12-19T15:10:55+00:00",
   "last_seen": "2026-12-21T11:10:21+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T15:10:55+00:00"
-  }
- },
- {
-  "id": "8a597f88e23a",
-  "headline": "Jaiswal, Sarfaraz power Mumbai to third straight win - ThePrint",
-  "tokens": [
-   "jaiswal",
-   "mumbai",
-   "power",
-   "sarfaraz",
-   "straight",
-   "third",
-   "win"
-  ],
-  "size": 2,
-  "domains": [
-   "theprint.in",
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T15:10:55+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T15:10:55+00:00"
-  }
- },
- {
-  "id": "5c7625cda969",
-  "headline": "Indian-origin care homes provider receives honour from King Charles III - ThePrint",
-  "tokens": [
-   "care",
-   "charles",
-   "homes",
-   "honour",
-   "iii",
-   "indianorigin",
-   "king",
-   "provider",
-   "receives"
-  ],
-  "size": 3,
-  "domains": [
-   "theprint.in",
-   "deccanherald.com",
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T15:10:55+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T15:10:55+00:00"
-  }
- },
- {
-  "id": "73201f63bd33",
-  "headline": "VHP seeks Centre’s intervention in Sabarimala pilgrimage management - ThePrint",
-  "tokens": [
-   "centres",
-   "intervention",
-   "management",
-   "pilgrimage",
-   "sabarimala",
-   "seeks",
-   "vhp"
-  ],
-  "size": 2,
-  "domains": [
-   "theprint.in",
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T15:10:55+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T15:10:55+00:00"
   }
@@ -12304,63 +11768,6 @@
   }
  },
  {
-  "id": "fbd46cd4dac2",
-  "headline": "Waterlogging hampers Chinakuri mine rescue, Army divers deployed to aid operation - Press Trust of India",
-  "tokens": [
-   "aid",
-   "army",
-   "chinakuri",
-   "deployed",
-   "divers",
-   "hampers",
-   "mine",
-   "operation",
-   "rescue",
-   "waterlogging"
-  ],
-  "size": 5,
-  "domains": [
-   "ptinews.com",
-   "thehindu.com",
-   "hindustantimes.com",
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T17:48:18+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T17:48:18+00:00"
-  }
- },
- {
-  "id": "ec6ec792804e",
-  "headline": "“Merely registering an FIR does not declare something a crime”: UP Minister Sanjay Nishad on Sonia Gandhi row - ANI News",
-  "tokens": [
-   "crime",
-   "declare",
-   "does",
-   "fir",
-   "gandhi",
-   "merely",
-   "minister",
-   "nishad",
-   "registering",
-   "row",
-   "sanjay",
-   "something",
-   "sonia"
-  ],
-  "size": 2,
-  "domains": [
-   "aninews.in",
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T17:48:18+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T17:48:18+00:00"
-  }
- },
- {
   "id": "9cc715e5c8f7",
   "headline": "Delhi Police registers FIR over theft of aircraft parts worth Rs 2.5 crore at IGI airport - ANI News",
   "tokens": [
@@ -12623,30 +12030,6 @@
   }
  },
  {
-  "id": "9fe39cbdbf92",
-  "headline": "A’ja Wilson and Bam Adebayo announce they are expecting their first child - AP News",
-  "tokens": [
-   "adebayo",
-   "aja",
-   "announce",
-   "bam",
-   "child",
-   "expecting",
-   "first",
-   "they",
-   "wilson"
-  ],
-  "size": 2,
-  "domains": [
-   "apnews.com"
-  ],
-  "first_seen": "2026-12-19T17:48:18+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T17:48:18+00:00"
-  }
- },
- {
   "id": "6207c2e4a85f",
   "headline": "Incarnate Word Cardinals face the Nicholls State Colonels on 6-game losing streak - AP News",
   "tokens": [
@@ -12716,29 +12099,6 @@
   ],
   "first_seen": "2026-12-19T17:48:18+00:00",
   "last_seen": "2026-12-20T12:50:52+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T17:48:18+00:00"
-  }
- },
- {
-  "id": "f8c1494816fe",
-  "headline": "Attempted harassment of boy: Congress leader held in Keralam’s Thiruvananthapuram",
-  "tokens": [
-   "attempted",
-   "boy",
-   "congress",
-   "harassment",
-   "held",
-   "keralams",
-   "leader",
-   "thiruvananthapuram"
-  ],
-  "size": 2,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T17:48:18+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T17:48:18+00:00"
   }
@@ -13248,30 +12608,6 @@
   ],
   "first_seen": "2026-12-19T17:48:18+00:00",
   "last_seen": "2026-12-20T22:41:18+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T17:48:18+00:00"
-  }
- },
- {
-  "id": "a33bd14f8a24",
-  "headline": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-  "tokens": [
-   "hit",
-   "houthis",
-   "power",
-   "sanaa",
-   "saudi",
-   "saudiled",
-   "stations",
-   "strikes",
-   "target"
-  ],
-  "size": 2,
-  "domains": [
-   "aljazeera.com"
-  ],
-  "first_seen": "2026-12-19T17:48:18+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T17:48:18+00:00"
   }
@@ -13981,129 +13317,6 @@
   }
  },
  {
-  "id": "773cd33a992d",
-  "headline": "Nabin calls for identifying leadership among youth, women, stresses need to engage with youngsters - Press Trust of India",
-  "tokens": [
-   "among",
-   "calls",
-   "engage",
-   "identifying",
-   "leadership",
-   "nabin",
-   "need",
-   "stresses",
-   "women",
-   "youngsters",
-   "youth"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "0e57618490ed",
-  "headline": "India elect to bat against South Africa in 2nd One-dayer - Press Trust of India",
-  "tokens": [
-   "2nd",
-   "africa",
-   "against",
-   "bat",
-   "elect",
-   "india",
-   "onedayer",
-   "south"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "f72030f83544",
-  "headline": "PSL 2027: PCB extends deadline for direct player signings to December 13 - Press Trust of India",
-  "tokens": [
-   "2027",
-   "deadline",
-   "december",
-   "direct",
-   "extends",
-   "pcb",
-   "player",
-   "psl",
-   "signings"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "44f64b5f7e27",
-  "headline": "J&K: Magarkoot-Panthiyal tunnel opens to traffic, boosting safety on Jammu-Srinagar NH - Press Trust of India",
-  "tokens": [
-   "boosting",
-   "jammusrinagar",
-   "magarkootpanthiyal",
-   "opens",
-   "safety",
-   "traffic",
-   "tunnel"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "c59be9e615e6",
-  "headline": "'Some people value others only as long as they're useful': Bengal minister's apparent dig at Mamata - Press Trust of India",
-  "tokens": [
-   "apparent",
-   "bengal",
-   "dig",
-   "long",
-   "mamata",
-   "ministers",
-   "only",
-   "others",
-   "people",
-   "some",
-   "theyre",
-   "useful",
-   "value"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
   "id": "627d36701bd9",
   "headline": "Delhi breathes easiest this month with AQI at 204; very poor air likely to return - Press Trust of India",
   "tokens": [
@@ -14127,29 +13340,6 @@
   ],
   "first_seen": "2026-12-19T21:37:10+00:00",
   "last_seen": "2026-12-21T11:10:21+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "bb50566e5a80",
-  "headline": "Nayara Energy commits Rs 27.5 cr to IIM Mumbai to support innovation - Press Trust of India",
-  "tokens": [
-   "275",
-   "commits",
-   "energy",
-   "iim",
-   "innovation",
-   "mumbai",
-   "nayara",
-   "support"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T21:37:10+00:00"
   }
@@ -14182,53 +13372,6 @@
   }
  },
  {
-  "id": "dbca09277b46",
-  "headline": "Eradicated encephalitis: CM Adityanath pitches UP model to fight disease - Press Trust of India",
-  "tokens": [
-   "adityanath",
-   "disease",
-   "encephalitis",
-   "eradicated",
-   "fight",
-   "model",
-   "pitches"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "292e7eec8d28",
-  "headline": "Man booked for duping people of Rs 49.22 lakh on promise of easy loans in Pune - Press Trust of India",
-  "tokens": [
-   "4922",
-   "booked",
-   "duping",
-   "easy",
-   "lakh",
-   "loans",
-   "man",
-   "people",
-   "promise",
-   "pune"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
   "id": "13e4f15d5719",
   "headline": "Gill admits India have areas to improve despite series-winning show - Press Trust of India",
   "tokens": [
@@ -14248,105 +13391,6 @@
   ],
   "first_seen": "2026-12-19T21:37:10+00:00",
   "last_seen": "2026-12-20T00:00:06+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "239de2b9eb7b",
-  "headline": "Ashoka slams Karnataka govt for ‘celebrating debt’ as GBA raises Rs 200 crore via bonds - Press Trust of India",
-  "tokens": [
-   "200",
-   "ashoka",
-   "bonds",
-   "celebrating",
-   "crore",
-   "debt",
-   "gba",
-   "govt",
-   "karnataka",
-   "raises",
-   "slams",
-   "via"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "3b8bad350435",
-  "headline": "Why does Nvidia matter? It's a pillar of AI industry, Wall Street and US economy - Press Trust of India",
-  "tokens": [
-   "does",
-   "economy",
-   "industry",
-   "matter",
-   "nvidia",
-   "pillar",
-   "street",
-   "wall",
-   "why"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "71de2f61d7fe",
-  "headline": "Beyond Stardom and Borders: Jayesh Jaidka on Content Creators and the Future of Global Cinema - Press Trust of India",
-  "tokens": [
-   "beyond",
-   "borders",
-   "cinema",
-   "content",
-   "creators",
-   "future",
-   "global",
-   "jaidka",
-   "jayesh",
-   "stardom"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "6ef022db9e54",
-  "headline": "Family donates five organs of brain-dead man at Guwahati hospital - Press Trust of India",
-  "tokens": [
-   "braindead",
-   "donates",
-   "family",
-   "five",
-   "guwahati",
-   "hospital",
-   "man",
-   "organs"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T21:37:10+00:00"
   }
@@ -14378,28 +13422,6 @@
   }
  },
  {
-  "id": "735d57a94661",
-  "headline": "AI is changing cybersecurity threats facing Canada. Is country ready? - Press Trust of India",
-  "tokens": [
-   "canada",
-   "changing",
-   "country",
-   "cybersecurity",
-   "facing",
-   "ready",
-   "threats"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
   "id": "ddef18310de7",
   "headline": "2020 Delhi riots: Court grants Umar Khalid 4-day interim bail in view of mother's health condition - Press Trust of India",
   "tokens": [
@@ -14425,213 +13447,6 @@
   ],
   "first_seen": "2026-12-19T21:37:10+00:00",
   "last_seen": "2026-12-20T00:00:06+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "d40d12a9c36c",
-  "headline": "Cong MP Tewari slams delimitation, says North-Western states will be 'worst sufferers' - Press Trust of India",
-  "tokens": [
-   "cong",
-   "delimitation",
-   "northwestern",
-   "slams",
-   "states",
-   "sufferers",
-   "tewari",
-   "worst"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "deb2bf58882c",
-  "headline": "Zimbabwe ODIs: Ishan and Tilak captaincy contenders, will Vaibhav get look-in? - Press Trust of India",
-  "tokens": [
-   "captaincy",
-   "contenders",
-   "get",
-   "ishan",
-   "lookin",
-   "odis",
-   "tilak",
-   "vaibhav",
-   "zimbabwe"
-  ],
-  "size": 1,
-  "domains": [
-   "ptinews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "838866a93066",
-  "headline": "\"Complete commitment\": BJP adopts 10-point socio-economic resolution; Vaishnaw contrasts 'solid work' with Congress's 'hollow slogans' - ANI News",
-  "tokens": [
-   "10point",
-   "adopts",
-   "bjp",
-   "commitment",
-   "complete",
-   "congresss",
-   "contrasts",
-   "hollow",
-   "resolution",
-   "slogans",
-   "socioeconomic",
-   "solid",
-   "vaishnaw",
-   "work"
-  ],
-  "size": 1,
-  "domains": [
-   "aninews.in"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "aa25954ed57e",
-  "headline": "\"First, go to Modi and tell him to conduct one caste census\": Karnataka Minister Priyank Kharge to BJP - ANI News",
-  "tokens": [
-   "bjp",
-   "caste",
-   "census",
-   "conduct",
-   "first",
-   "him",
-   "karnataka",
-   "kharge",
-   "minister",
-   "modi",
-   "one",
-   "priyank",
-   "tell"
-  ],
-  "size": 1,
-  "domains": [
-   "aninews.in"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "92e39d99e50b",
-  "headline": "Tamil Nadu: Power disconnection drive underway at 60 factories polluting Palar River after SC closure order; workers seek govt aid - ANI News",
-  "tokens": [
-   "aid",
-   "closure",
-   "disconnection",
-   "drive",
-   "factories",
-   "govt",
-   "nadu",
-   "order",
-   "palar",
-   "polluting",
-   "power",
-   "river",
-   "seek",
-   "tamil",
-   "underway",
-   "workers"
-  ],
-  "size": 1,
-  "domains": [
-   "aninews.in"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "35a4fb53deb5",
-  "headline": "\"2027 UP polls not just about state, would have impact on entire nation\": SP chief Akhilesh Yadav - ANI News",
-  "tokens": [
-   "2027",
-   "about",
-   "akhilesh",
-   "chief",
-   "entire",
-   "impact",
-   "just",
-   "nation",
-   "polls",
-   "state",
-   "would",
-   "yadav"
-  ],
-  "size": 1,
-  "domains": [
-   "aninews.in"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "2c7808d87819",
-  "headline": "UP CM Yogi Adityanath holds Janata Darbar at Gorakhnath temple - ANI News",
-  "tokens": [
-   "adityanath",
-   "darbar",
-   "gorakhnath",
-   "holds",
-   "janata",
-   "temple",
-   "yogi"
-  ],
-  "size": 1,
-  "domains": [
-   "aninews.in"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "8a42ac9d0255",
-  "headline": "US FDA clears first tests to detect xylazine in human urine - Reuters",
-  "tokens": [
-   "clears",
-   "detect",
-   "fda",
-   "first",
-   "human",
-   "tests",
-   "urine",
-   "xylazine"
-  ],
-  "size": 1,
-  "domains": [
-   "reuters.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T21:37:10+00:00"
   }
@@ -14685,50 +13500,6 @@
   }
  },
  {
-  "id": "4de01288ba74",
-  "headline": "Australian retailers Kmart, Aldi disclose cyberattacks - Reuters",
-  "tokens": [
-   "aldi",
-   "australian",
-   "cyberattacks",
-   "disclose",
-   "kmart",
-   "retailers"
-  ],
-  "size": 1,
-  "domains": [
-   "reuters.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "73a870196b61",
-  "headline": "Santas on high: South Korean 'grandfather' mountaineers mark Christmas - Reuters",
-  "tokens": [
-   "christmas",
-   "grandfather",
-   "high",
-   "korean",
-   "mark",
-   "mountaineers",
-   "santas",
-   "south"
-  ],
-  "size": 1,
-  "domains": [
-   "reuters.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
   "id": "118eb166e7ef",
   "headline": "Vance faces difficult reception at Turning Point as he tries to rally crowd after midterm defeats - AP News",
   "tokens": [
@@ -14750,77 +13521,6 @@
   ],
   "first_seen": "2026-12-19T21:37:10+00:00",
   "last_seen": "2026-12-20T06:56:54+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "770546516e85",
-  "headline": "Driver who killed woman in road rage encounter called 911 after firing gun, San Francisco police say - AP News",
-  "tokens": [
-   "911",
-   "called",
-   "driver",
-   "encounter",
-   "firing",
-   "francisco",
-   "gun",
-   "killed",
-   "police",
-   "rage",
-   "road",
-   "san",
-   "say",
-   "who",
-   "woman"
-  ],
-  "size": 1,
-  "domains": [
-   "apnews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "3d57bb5b5425",
-  "headline": "Most hundreds in men’s one-day international cricket - AP News",
-  "tokens": [
-   "cricket",
-   "hundreds",
-   "international",
-   "mens",
-   "most",
-   "oneday"
-  ],
-  "size": 2,
-  "domains": [
-   "apnews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "4e29b805f67d",
-  "headline": "Daily life around the world, in photos - AP News",
-  "tokens": [
-   "around",
-   "daily",
-   "life",
-   "photos",
-   "world"
-  ],
-  "size": 1,
-  "domains": [
-   "apnews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T21:37:10+00:00"
   }
@@ -14854,29 +13554,6 @@
   }
  },
  {
-  "id": "4aeadb27703f",
-  "headline": "Thunder say Ajay Mitchell tore ACL and MCL, and his season is over - AP News",
-  "tokens": [
-   "acl",
-   "ajay",
-   "mcl",
-   "mitchell",
-   "say",
-   "season",
-   "thunder",
-   "tore"
-  ],
-  "size": 1,
-  "domains": [
-   "apnews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
   "id": "cd172e129cb7",
   "headline": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office - AP News",
   "tokens": [
@@ -14900,105 +13577,6 @@
   ],
   "first_seen": "2026-12-19T21:37:10+00:00",
   "last_seen": "2026-12-21T09:28:16+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "580a668912a7",
-  "headline": "Jacob Markström stays red-hot, Matthew Tkachuk scores against former club, Panthers beat Flames 4-1 - AP News",
-  "tokens": [
-   "against",
-   "beat",
-   "club",
-   "flames",
-   "former",
-   "jacob",
-   "markström",
-   "matthew",
-   "panthers",
-   "redhot",
-   "scores",
-   "stays",
-   "tkachuk"
-  ],
-  "size": 1,
-  "domains": [
-   "apnews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "46ec4e50a9a7",
-  "headline": "American Ashley Farquharson takes over as women’s luge World Cup standings leader - AP News",
-  "tokens": [
-   "american",
-   "ashley",
-   "cup",
-   "farquharson",
-   "leader",
-   "luge",
-   "standings",
-   "takes",
-   "womens",
-   "world"
-  ],
-  "size": 1,
-  "domains": [
-   "apnews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "ef527a1ee001",
-  "headline": "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
-  "tokens": [
-   "acres",
-   "alleged",
-   "irregularities",
-   "karnataka",
-   "khata",
-   "lokayukta",
-   "probes",
-   "transfer"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "4bd2d851905f",
-  "headline": "Unidentified women booked for causing public nuisance in Bengaluru’s Koramangala",
-  "tokens": [
-   "bengalurus",
-   "booked",
-   "causing",
-   "koramangala",
-   "nuisance",
-   "public",
-   "unidentified",
-   "women"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T21:37:10+00:00"
   }
@@ -15030,60 +13608,6 @@
   }
  },
  {
-  "id": "ad323a9bc2b7",
-  "headline": "Former Union Minister Srikant Jena calls for convening a special session to frame PESA rules for Odisha",
-  "tokens": [
-   "calls",
-   "convening",
-   "former",
-   "frame",
-   "jena",
-   "minister",
-   "odisha",
-   "pesa",
-   "rules",
-   "session",
-   "special",
-   "srikant",
-   "union"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "ddcd8c7a9a37",
-  "headline": "Over 400 articles submitted as part of IEEE India Conference at Sai Ram Institute of Management",
-  "tokens": [
-   "400",
-   "articles",
-   "conference",
-   "ieee",
-   "india",
-   "institute",
-   "management",
-   "part",
-   "ram",
-   "sai",
-   "submitted"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
   "id": "6f5799209907",
   "headline": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
   "tokens": [
@@ -15108,28 +13632,6 @@
   ],
   "first_seen": "2026-12-19T21:37:10+00:00",
   "last_seen": "2026-12-21T00:42:44+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "bf9120ca2d24",
-  "headline": "TANKER founder receives Indian Society of Nephrology medal",
-  "tokens": [
-   "founder",
-   "indian",
-   "medal",
-   "nephrology",
-   "receives",
-   "society",
-   "tanker"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T21:37:10+00:00"
   }
@@ -15182,611 +13684,6 @@
   }
  },
  {
-  "id": "32386df0c8d7",
-  "headline": "EC observer inspects Bheemunipatnam electoral roll",
-  "tokens": [
-   "bheemunipatnam",
-   "electoral",
-   "inspects",
-   "observer",
-   "roll"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "a91be907ff9c",
-  "headline": "Y.W.T.C. Charitable Trust holds inclusive Carnatic music concert in Chennai",
-  "tokens": [
-   "carnatic",
-   "charitable",
-   "chennai",
-   "concert",
-   "holds",
-   "inclusive",
-   "music",
-   "trust",
-   "ywtc"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "af95bb7ac3df",
-  "headline": "‘Tarang 2026’ showcases students’ artistic talents at Oakridge International School",
-  "tokens": [
-   "2026",
-   "artistic",
-   "international",
-   "oakridge",
-   "school",
-   "showcases",
-   "students",
-   "talents",
-   "tarang"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "71c8cdf4cd51",
-  "headline": "Visakhapatnam Collector urges students to aim for ‘Wow moment’",
-  "tokens": [
-   "aim",
-   "collector",
-   "moment",
-   "students",
-   "urges",
-   "visakhapatnam",
-   "wow"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "b9ff46e3416f",
-  "headline": "Avakai-2 festival concludes, evokes good response from public",
-  "tokens": [
-   "avakai2",
-   "concludes",
-   "evokes",
-   "festival",
-   "good",
-   "public",
-   "response"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "7a07151b9ba2",
-  "headline": "Water supply to be disrupted in Vizag’s West Zone on December 21, 22",
-  "tokens": [
-   "december",
-   "disrupted",
-   "supply",
-   "vizags",
-   "water",
-   "west",
-   "zone"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "5af02fdf937d",
-  "headline": "Poor public toilets, inadequate charging infrastructure pose challenges for Bengaluru’s women auto drivers",
-  "tokens": [
-   "auto",
-   "bengalurus",
-   "challenges",
-   "charging",
-   "drivers",
-   "inadequate",
-   "infrastructure",
-   "poor",
-   "pose",
-   "public",
-   "toilets",
-   "women"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "b03707776e9c",
-  "headline": "December 30 is deadline for voter registration, correction; walkathon held for awareness",
-  "tokens": [
-   "awareness",
-   "correction",
-   "deadline",
-   "december",
-   "held",
-   "registration",
-   "voter",
-   "walkathon"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "7da369f958d0",
-  "headline": "Amarinder Singh | Captain returns",
-  "tokens": [
-   "amarinder",
-   "singh"
-  ],
-  "size": 1,
-  "domains": [
-   "thehindu.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "d764d06e73d0",
-  "headline": "‘Your land, culture, traditions are for sale’: Rahul Gandhi’s broadside against BJP in Goa",
-  "tokens": [
-   "against",
-   "bjp",
-   "broadside",
-   "culture",
-   "gandhis",
-   "goa",
-   "land",
-   "rahul",
-   "sale",
-   "traditions",
-   "your"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "cae485a8c210",
-  "headline": "Congress looks to Haridwar to challenge BJP in Uttarakhand, but Kharge’s absence takes centre stage",
-  "tokens": [
-   "absence",
-   "bjp",
-   "but",
-   "centre",
-   "challenge",
-   "congress",
-   "haridwar",
-   "kharges",
-   "looks",
-   "stage",
-   "takes",
-   "uttarakhand"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "e75e6d6d55c9",
-  "headline": "Wildlife board panel asks tiger authority to frame telecom infra rules for tiger cores",
-  "tokens": [
-   "asks",
-   "authority",
-   "board",
-   "cores",
-   "frame",
-   "infra",
-   "panel",
-   "rules",
-   "telecom",
-   "tiger",
-   "wildlife"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "f6baa4901001",
-  "headline": "‘They will run a tractor over J&K’: Mehbooba backs NC on nominations, questions Omar’s silence",
-  "tokens": [
-   "backs",
-   "mehbooba",
-   "nominations",
-   "omars",
-   "questions",
-   "run",
-   "silence",
-   "they",
-   "tractor"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "3cd7a5086c69",
-  "headline": "Visually impaired students booked amid laptop, scholarship standoff in Dehradun",
-  "tokens": [
-   "booked",
-   "dehradun",
-   "impaired",
-   "laptop",
-   "scholarship",
-   "standoff",
-   "students",
-   "visually"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "9e42a9664508",
-  "headline": "Tamil Nadu had the laws, inspectors and warnings. A new government report reveals how 18 migrant workers died anyway",
-  "tokens": [
-   "anyway",
-   "died",
-   "government",
-   "had",
-   "how",
-   "inspectors",
-   "laws",
-   "migrant",
-   "nadu",
-   "report",
-   "reveals",
-   "tamil",
-   "warnings",
-   "workers"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "6e13fbe1a2ff",
-  "headline": "BJP fumes over Rahul Gandhi’s ‘Rs 1.65 lakh shoes’ jibe at PM Modi: ‘Wants to be in news’",
-  "tokens": [
-   "165",
-   "bjp",
-   "fumes",
-   "gandhis",
-   "jibe",
-   "lakh",
-   "modi",
-   "news",
-   "rahul",
-   "shoes",
-   "wants"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "5824427b184c",
-  "headline": "‘Foreigners can’t decide who governs India’: Amit Shah on voter roll revision",
-  "tokens": [
-   "amit",
-   "cant",
-   "decide",
-   "foreigners",
-   "governs",
-   "india",
-   "revision",
-   "roll",
-   "shah",
-   "voter",
-   "who"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "650f10a571d7",
-  "headline": "Birthday trip to Punjab ends in tragedy for 3 Jammu medical college students",
-  "tokens": [
-   "birthday",
-   "college",
-   "ends",
-   "jammu",
-   "medical",
-   "punjab",
-   "students",
-   "tragedy",
-   "trip"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "810ea2784b26",
-  "headline": "Posed in MLA seats, flaunted stolen cushion: 21 Chhattisgarh Assembly intruders are now caught",
-  "tokens": [
-   "assembly",
-   "caught",
-   "chhattisgarh",
-   "cushion",
-   "flaunted",
-   "intruders",
-   "mla",
-   "now",
-   "posed",
-   "seats",
-   "stolen"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "3b46cbab0afc",
-  "headline": "‘More people are developing dementia because of air pollution’: Dr Randeep Guleria, former director of AIIMS",
-  "tokens": [
-   "aiims",
-   "air",
-   "because",
-   "dementia",
-   "developing",
-   "director",
-   "former",
-   "guleria",
-   "more",
-   "people",
-   "pollution",
-   "randeep"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "51518a9587b0",
-  "headline": "Deported from Baku, Jhanvi sent to NIA custody with Lawrence gang member",
-  "tokens": [
-   "baku",
-   "custody",
-   "deported",
-   "gang",
-   "jhanvi",
-   "lawrence",
-   "member",
-   "nia",
-   "sent"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "178b7f04fa87",
-  "headline": "Horizon Europe Framework: €93.5 bn EU fund opens doors to Indian research and innovation",
-  "tokens": [
-   "935",
-   "doors",
-   "europe",
-   "framework",
-   "fund",
-   "horizon",
-   "indian",
-   "innovation",
-   "opens",
-   "research"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "5bd99461f59d",
-  "headline": "Only a quarter of over 650 ‘antiquities’ returned by US are antiquities: ASI report",
-  "tokens": [
-   "650",
-   "antiquities",
-   "asi",
-   "only",
-   "quarter",
-   "report",
-   "returned"
-  ],
-  "size": 1,
-  "domains": [
-   "indianexpress.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "226819380edc",
-  "headline": "BJP chief lays out blueprint to expand party reach, win polls",
-  "tokens": [
-   "bjp",
-   "blueprint",
-   "chief",
-   "expand",
-   "lays",
-   "party",
-   "polls",
-   "reach",
-   "win"
-  ],
-  "size": 1,
-  "domains": [
-   "hindustantimes.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "5a86cafba14a",
-  "headline": "Newly-married Chinakuri mine official ‘forced to join’ duty on day of blast, says father-in-law",
-  "tokens": [
-   "blast",
-   "chinakuri",
-   "day",
-   "duty",
-   "fatherin",
-   "forced",
-   "join",
-   "mine",
-   "newlymarried",
-   "official"
-  ],
-  "size": 1,
-  "domains": [
-   "hindustantimes.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
   "id": "98607aeebb6a",
   "headline": "PM Modi taps Avengers Doomsday buzz to pitch govt report card",
   "tokens": [
@@ -15812,55 +13709,6 @@
   }
  },
  {
-  "id": "5c9887d1c4fb",
-  "headline": "At key meet ahead of polls, BJP slams Congress for blaming EC for its defeats",
-  "tokens": [
-   "ahead",
-   "bjp",
-   "blaming",
-   "congress",
-   "defeats",
-   "key",
-   "meet",
-   "polls",
-   "slams"
-  ],
-  "size": 1,
-  "domains": [
-   "timesofindia.indiatimes.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "34f45bf779aa",
-  "headline": "Sonia Gandhi's book won people’s hearts, govt out to defame her: Jairam Ramesh",
-  "tokens": [
-   "book",
-   "defame",
-   "gandhis",
-   "govt",
-   "hearts",
-   "jairam",
-   "peoples",
-   "ramesh",
-   "sonia",
-   "won"
-  ],
-  "size": 1,
-  "domains": [
-   "timesofindia.indiatimes.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
   "id": "d29d23ddbaf4",
   "headline": "ED director Rahul Navin empanelled for secy-level posts",
   "tokens": [
@@ -15877,276 +13725,6 @@
   ],
   "first_seen": "2026-12-19T21:37:10+00:00",
   "last_seen": "2026-12-20T05:37:53+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "3bd73d57a819",
-  "headline": "25 years on, equal relief to 2 women claiming to be dead man’s wife",
-  "tokens": [
-   "claiming",
-   "dead",
-   "equal",
-   "mans",
-   "relief",
-   "wife",
-   "women",
-   "years"
-  ],
-  "size": 1,
-  "domains": [
-   "timesofindia.indiatimes.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "70fb3ea7105b",
-  "headline": "Deficient monsoon, inadequate soil moisture, depleted water reserves hit Rabi sowing; wheat acreage down 11%",
-  "tokens": [
-   "acreage",
-   "deficient",
-   "depleted",
-   "down",
-   "hit",
-   "inadequate",
-   "moisture",
-   "monsoon",
-   "rabi",
-   "reserves",
-   "soil",
-   "sowing",
-   "water",
-   "wheat"
-  ],
-  "size": 1,
-  "domains": [
-   "timesofindia.indiatimes.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "f858cddaa862",
-  "headline": "Cops Recover Missing Woman's Body Buried Behind Her House In Assam",
-  "tokens": [
-   "assam",
-   "behind",
-   "body",
-   "buried",
-   "cops",
-   "house",
-   "missing",
-   "recover",
-   "womans"
-  ],
-  "size": 1,
-  "domains": [
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "53bba9b826fd",
-  "headline": "Fresh Bomb Threat Issued Hours Before Diljit Dosanjh Concert In Kolkata",
-  "tokens": [
-   "before",
-   "bomb",
-   "concert",
-   "diljit",
-   "dosanjh",
-   "fresh",
-   "hours",
-   "issued",
-   "kolkata",
-   "threat"
-  ],
-  "size": 1,
-  "domains": [
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "1959e9bb8a67",
-  "headline": "Man Kills Live-In Partner In Delhi Over Suspicion Of Affair, Money Dispute",
-  "tokens": [
-   "affair",
-   "delhi",
-   "dispute",
-   "kills",
-   "livein",
-   "man",
-   "money",
-   "partner",
-   "suspicion"
-  ],
-  "size": 1,
-  "domains": [
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "c0b69e383400",
-  "headline": "Tamil Nadu Shocker: 4, Including Minor, Sexually Assault Woman In Tirunelveli",
-  "tokens": [
-   "assault",
-   "including",
-   "minor",
-   "nadu",
-   "sexually",
-   "shocker",
-   "tamil",
-   "tirunelveli",
-   "woman"
-  ],
-  "size": 1,
-  "domains": [
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "7c3eb136a7cc",
-  "headline": "Don't Give Me Poll Ticket, But Implement Quota For My Community: Sanjay Nishad To BJP",
-  "tokens": [
-   "bjp",
-   "but",
-   "community",
-   "dont",
-   "give",
-   "implement",
-   "nishad",
-   "poll",
-   "quota",
-   "sanjay",
-   "ticket"
-  ],
-  "size": 1,
-  "domains": [
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "6757705f4792",
-  "headline": "Pangolin Rescued, Suspected Wildlife Trafficker Intercepted In Assam's Kamrup",
-  "tokens": [
-   "assams",
-   "intercepted",
-   "kamrup",
-   "pangolin",
-   "rescued",
-   "suspected",
-   "trafficker",
-   "wildlife"
-  ],
-  "size": 1,
-  "domains": [
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "26e6b0758cb5",
-  "headline": "Man Kills Wife In Bengaluru, Chokes Her With Scarf Before Slitting Her Throat",
-  "tokens": [
-   "before",
-   "bengaluru",
-   "chokes",
-   "kills",
-   "man",
-   "scarf",
-   "slitting",
-   "throat",
-   "wife"
-  ],
-  "size": 1,
-  "domains": [
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "dab14b1278f8",
-  "headline": "Rajasthan MP Hanuman Beniwal Faces FIR As He Abuses His Security Officer",
-  "tokens": [
-   "abuses",
-   "beniwal",
-   "faces",
-   "fir",
-   "hanuman",
-   "officer",
-   "rajasthan",
-   "security"
-  ],
-  "size": 1,
-  "domains": [
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "c9bbf2141453",
-  "headline": "DMK Slams TVK Over Clash Between Tamil Nadu Minister's Supporters And Journalists",
-  "tokens": [
-   "between",
-   "clash",
-   "dmk",
-   "journalists",
-   "ministers",
-   "nadu",
-   "slams",
-   "supporters",
-   "tamil",
-   "tvk"
-  ],
-  "size": 1,
-  "domains": [
-   "ndtv.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T21:37:10+00:00"
   }
@@ -16176,75 +13754,6 @@
   }
  },
  {
-  "id": "fe09530dbfc5",
-  "headline": "Yousuf Rasheed, FEFA Head and Activist, Killed by Gunmen - TOLOnews",
-  "tokens": [
-   "activist",
-   "fefa",
-   "gunmen",
-   "head",
-   "killed",
-   "rasheed",
-   "yousuf"
-  ],
-  "size": 1,
-  "domains": [
-   "tolonews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "8b886d779f22",
-  "headline": "Rashid Khan May Miss 1st Zimbabwe Test Match Due to Injury - TOLOnews",
-  "tokens": [
-   "1st",
-   "due",
-   "injury",
-   "khan",
-   "match",
-   "may",
-   "miss",
-   "rashid",
-   "test",
-   "zimbabwe"
-  ],
-  "size": 1,
-  "domains": [
-   "tolonews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "da571af17493",
-  "headline": "Ex-Mujahideen Slams Govt Policy, Calls for Military Supremacy - TOLOnews",
-  "tokens": [
-   "calls",
-   "exmujahideen",
-   "govt",
-   "military",
-   "policy",
-   "slams",
-   "supremacy"
-  ],
-  "size": 1,
-  "domains": [
-   "tolonews.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
   "id": "48f547391f98",
   "headline": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
   "tokens": [
@@ -16263,52 +13772,6 @@
   ],
   "first_seen": "2026-12-19T21:37:10+00:00",
   "last_seen": "2026-12-20T01:19:24+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "2dc5336fa5f1",
-  "headline": "Spain’s rail operator hit by cyberattack, compromising personal data",
-  "tokens": [
-   "compromising",
-   "cyberattack",
-   "data",
-   "hit",
-   "operator",
-   "personal",
-   "rail",
-   "spains"
-  ],
-  "size": 1,
-  "domains": [
-   "aljazeera.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "f8850f5096b9",
-  "headline": "Spotify Wrapped: How much does it know about you?",
-  "tokens": [
-   "about",
-   "does",
-   "how",
-   "know",
-   "much",
-   "spotify",
-   "wrapped",
-   "you"
-  ],
-  "size": 1,
-  "domains": [
-   "aljazeera.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T21:37:10+00:00"
   }
@@ -16334,49 +13797,6 @@
   }
  },
  {
-  "id": "5087abc9db89",
-  "headline": "Why does London say Wallahi?",
-  "tokens": [
-   "does",
-   "london",
-   "say",
-   "wallahi",
-   "why"
-  ],
-  "size": 1,
-  "domains": [
-   "aljazeera.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "3bd4b47d36c1",
-  "headline": "Why Nigeria’s battleground state is split ahead of January elections",
-  "tokens": [
-   "ahead",
-   "battleground",
-   "elections",
-   "january",
-   "nigerias",
-   "split",
-   "state",
-   "why"
-  ],
-  "size": 1,
-  "domains": [
-   "aljazeera.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
   "id": "558d01f62387",
   "headline": "Jerusalem’s Latin Patriarch visits Gaza City",
   "tokens": [
@@ -16393,71 +13813,6 @@
   ],
   "first_seen": "2026-12-19T21:37:10+00:00",
   "last_seen": "2026-12-20T22:41:18+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "e0de450ebb23",
-  "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
-  "tokens": [
-   "aid",
-   "capital",
-   "charities",
-   "food",
-   "keep",
-   "slashes",
-   "struggle"
-  ],
-  "size": 1,
-  "domains": [
-   "aljazeera.com"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "39040ffaa18b",
-  "headline": "When The Bench Speaks - Live Law",
-  "tokens": [
-   "bench",
-   "speaks",
-   "when"
-  ],
-  "size": 1,
-  "domains": [
-   "livelaw.in"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
-  "first_by_lang": {
-   "en": "2026-12-19T21:37:10+00:00"
-  }
- },
- {
-  "id": "5090b836dfa7",
-  "headline": "Length Of Service And Continued Discharge Of Duties Can't Cure Fundamental Illegality In Selection:... - Live Law",
-  "tokens": [
-   "cant",
-   "continued",
-   "cure",
-   "discharge",
-   "duties",
-   "fundamental",
-   "illegality",
-   "length",
-   "selection",
-   "service"
-  ],
-  "size": 1,
-  "domains": [
-   "livelaw.in"
-  ],
-  "first_seen": "2026-12-19T21:37:10+00:00",
-  "last_seen": "2026-12-19T21:37:10+00:00",
   "first_by_lang": {
    "en": "2026-12-19T21:37:10+00:00"
   }
@@ -28701,12 +26056,12 @@
    "takes",
    "tarleton"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
    "apnews.com"
   ],
   "first_seen": "2026-12-20T06:56:54+00:00",
-  "last_seen": "2026-12-20T06:56:54+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-20T06:56:54+00:00"
   }
@@ -29166,13 +26521,14 @@
    "three",
    "top"
   ],
-  "size": 2,
+  "size": 3,
   "domains": [
    "thehindu.com",
-   "timesofindia.indiatimes.com"
+   "timesofindia.indiatimes.com",
+   "aninews.in"
   ],
   "first_seen": "2026-12-20T06:56:54+00:00",
-  "last_seen": "2026-12-20T18:44:47+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-20T06:56:54+00:00"
   }
@@ -30691,12 +28047,13 @@
    "faith",
    "good"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "dawn.com"
+   "dawn.com",
+   "thehindu.com"
   ],
   "first_seen": "2026-12-20T06:56:54+00:00",
-  "last_seen": "2026-12-20T06:56:54+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-20T06:56:54+00:00"
   }
@@ -52524,12 +49881,12 @@
    "netanyahus",
    "policies"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
    "aljazeera.com"
   ],
   "first_seen": "2026-12-20T18:44:47+00:00",
-  "last_seen": "2026-12-20T18:44:47+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-20T18:44:47+00:00"
   }
@@ -65550,12 +62907,13 @@
    "remarks",
    "trump"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "newagebd.net"
+   "newagebd.net",
+   "timesofindia.indiatimes.com"
   ],
   "first_seen": "2026-12-21T00:42:44+00:00",
-  "last_seen": "2026-12-21T00:42:44+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T00:42:44+00:00"
   }
@@ -66894,13 +64252,14 @@
    "ukmto",
    "vessels"
   ],
-  "size": 3,
+  "size": 4,
   "domains": [
    "reuters.com",
-   "theprint.in"
+   "theprint.in",
+   "thehindu.com"
   ],
   "first_seen": "2026-12-21T02:30:04+00:00",
-  "last_seen": "2026-12-22T02:51:55+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T02:30:04+00:00"
   }
@@ -66996,12 +64355,12 @@
    "rises",
    "softer"
   ],
-  "size": 3,
+  "size": 4,
   "domains": [
    "reuters.com"
   ],
   "first_seen": "2026-12-21T02:30:04+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T02:30:04+00:00"
   }
@@ -70055,12 +67414,12 @@
    "schedule",
    "sports"
   ],
-  "size": 2,
+  "size": 3,
   "domains": [
    "ptinews.com"
   ],
   "first_seen": "2026-12-21T09:28:16+00:00",
-  "last_seen": "2026-12-22T09:25:03+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T09:28:16+00:00"
   }
@@ -71078,12 +68437,13 @@
    "why",
    "your"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "aninews.in"
+   "aninews.in",
+   "livelaw.in"
   ],
   "first_seen": "2026-12-21T09:28:16+00:00",
-  "last_seen": "2026-12-21T09:28:16+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T09:28:16+00:00"
   }
@@ -78324,12 +75684,13 @@
    "report",
    "security"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "telegraphindia.com"
+   "telegraphindia.com",
+   "thehindu.com"
   ],
   "first_seen": "2026-12-21T11:10:21+00:00",
-  "last_seen": "2026-12-21T11:10:21+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T11:10:21+00:00"
   }
@@ -90836,12 +88197,12 @@
    "threeweek",
    "yields"
   ],
-  "size": 3,
+  "size": 4,
   "domains": [
    "reuters.com"
   ],
   "first_seen": "2026-12-21T19:20:39+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T19:20:39+00:00"
   }
@@ -91031,12 +88392,12 @@
    "prices",
    "supply"
   ],
-  "size": 3,
+  "size": 4,
   "domains": [
    "reuters.com"
   ],
   "first_seen": "2026-12-21T19:20:39+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T19:20:39+00:00"
   }
@@ -91349,13 +88710,13 @@
    "sentenced",
    "years"
   ],
-  "size": 2,
+  "size": 3,
   "domains": [
    "reuters.com",
    "tribune.com.pk"
   ],
   "first_seen": "2026-12-21T19:20:39+00:00",
-  "last_seen": "2026-12-21T21:17:29+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T19:20:39+00:00"
   }
@@ -92756,16 +90117,17 @@
    "president",
    "supreme"
   ],
-  "size": 7,
+  "size": 8,
   "domains": [
    "thehindu.com",
    "hindustantimes.com",
    "barandbench.com",
    "livelaw.in",
-   "theprint.in"
+   "theprint.in",
+   "timesofindia.indiatimes.com"
   ],
   "first_seen": "2026-12-21T19:20:39+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T19:20:39+00:00"
   }
@@ -93468,12 +90830,14 @@
    "promise",
    "refuse"
   ],
-  "size": 2,
+  "size": 4,
   "domains": [
-   "hindustantimes.com"
+   "hindustantimes.com",
+   "thehindu.com",
+   "ndtv.com"
   ],
   "first_seen": "2026-12-21T19:20:39+00:00",
-  "last_seen": "2026-12-22T01:45:34+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T19:20:39+00:00"
   }
@@ -94285,14 +91649,15 @@
    "traitor",
    "yusuf"
   ],
-  "size": 3,
+  "size": 4,
   "domains": [
    "timesofindia.indiatimes.com",
    "indiatoday.in",
-   "hindustantimes.com"
+   "hindustantimes.com",
+   "aninews.in"
   ],
   "first_seen": "2026-12-21T19:20:39+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T19:20:39+00:00"
   }
@@ -96058,12 +93423,13 @@
    "strike",
    "without"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "aljazeera.com"
+   "aljazeera.com",
+   "reuters.com"
   ],
   "first_seen": "2026-12-21T19:20:39+00:00",
-  "last_seen": "2026-12-21T19:20:39+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T19:20:39+00:00"
   }
@@ -96311,12 +93677,12 @@
    "rally",
    "thousands"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
    "aljazeera.com"
   ],
   "first_seen": "2026-12-21T19:20:39+00:00",
-  "last_seen": "2026-12-21T19:20:39+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T19:20:39+00:00"
   }
@@ -97867,12 +95233,13 @@
    "rampd",
    "ready"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "economictimes.indiatimes.com"
+   "economictimes.indiatimes.com",
+   "aninews.in"
   ],
   "first_seen": "2026-12-21T21:17:29+00:00",
-  "last_seen": "2026-12-21T21:17:29+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-21T21:17:29+00:00"
   }
@@ -107894,12 +105261,13 @@
    "other",
    "stocks"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "ptinews.com"
+   "ptinews.com",
+   "apnews.com"
   ],
   "first_seen": "2026-12-22T01:45:34+00:00",
-  "last_seen": "2026-12-22T01:45:34+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T01:45:34+00:00"
   }
@@ -108167,13 +105535,13 @@
    "raises",
    "supreet"
   ],
-  "size": 2,
+  "size": 3,
   "domains": [
    "ptinews.com",
    "business-standard.com"
   ],
   "first_seen": "2026-12-22T01:45:34+00:00",
-  "last_seen": "2026-12-22T10:45:09+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T01:45:34+00:00"
   }
@@ -110416,12 +107784,13 @@
    "killed",
    "people"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "aljazeera.com"
+   "aljazeera.com",
+   "reuters.com"
   ],
   "first_seen": "2026-12-22T01:45:34+00:00",
-  "last_seen": "2026-12-22T01:45:34+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T01:45:34+00:00"
   }
@@ -111145,13 +108514,16 @@
    "sold",
    "trump"
   ],
-  "size": 2,
+  "size": 6,
   "domains": [
    "economictimes.indiatimes.com",
-   "reuters.com"
+   "reuters.com",
+   "apnews.com",
+   "dawn.com",
+   "aljazeera.com"
   ],
   "first_seen": "2026-12-22T02:51:55+00:00",
-  "last_seen": "2026-12-22T09:25:03+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T02:51:55+00:00"
   }
@@ -118749,12 +116121,12 @@
    "students",
    "underlines"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
    "ptinews.com"
   ],
   "first_seen": "2026-12-22T09:25:03+00:00",
-  "last_seen": "2026-12-22T09:25:03+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T09:25:03+00:00"
   }
@@ -118800,14 +116172,15 @@
    "victims",
    "visit"
   ],
-  "size": 4,
+  "size": 5,
   "domains": [
    "ptinews.com",
    "hindustantimes.com",
-   "business-standard.com"
+   "business-standard.com",
+   "aninews.in"
   ],
   "first_seen": "2026-12-22T09:25:03+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T09:25:03+00:00"
   }
@@ -120629,12 +118002,13 @@
    "kupwara",
    "post"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "thehindu.com"
+   "thehindu.com",
+   "timesofindia.indiatimes.com"
   ],
   "first_seen": "2026-12-22T09:25:03+00:00",
-  "last_seen": "2026-12-22T09:25:03+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T09:25:03+00:00"
   }
@@ -121127,17 +118501,18 @@
    "rahul",
    "two"
   ],
-  "size": 7,
+  "size": 8,
   "domains": [
    "thehindu.com",
    "hindustantimes.com",
    "news.webindia123.com",
    "economictimes.indiatimes.com",
    "telegraphindia.com",
-   "m.thewire.in"
+   "m.thewire.in",
+   "ptinews.com"
   ],
   "first_seen": "2026-12-22T09:25:03+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T09:25:03+00:00",
    "english": "2026-12-22T09:25:03+00:00"
@@ -121281,14 +118656,15 @@
    "tamil",
    "tnla"
   ],
-  "size": 3,
+  "size": 4,
   "domains": [
    "hindustantimes.com",
    "theprint.in",
-   "thenewsminute.com"
+   "thenewsminute.com",
+   "thehindu.com"
   ],
   "first_seen": "2026-12-22T09:25:03+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T09:25:03+00:00"
   }
@@ -122878,7 +120254,7 @@
    "india",
    "joining"
   ],
-  "size": 4,
+  "size": 5,
   "domains": [
    "bbc.co.uk",
    "bbc.com",
@@ -122886,7 +120262,7 @@
    "aljazeera.com"
   ],
   "first_seen": "2026-12-22T09:25:03+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T09:25:03+00:00"
   }
@@ -124414,12 +121790,12 @@
    "highlights",
    "livelaw"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
    "livelaw.in"
   ],
   "first_seen": "2026-12-22T09:25:03+00:00",
-  "last_seen": "2026-12-22T09:25:03+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T09:25:03+00:00"
   }
@@ -127222,12 +124598,13 @@
    "storage",
    "today"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "deccanherald.com"
+   "deccanherald.com",
+   "thehindu.com"
   ],
   "first_seen": "2026-12-22T10:45:09+00:00",
-  "last_seen": "2026-12-22T10:45:09+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T10:45:09+00:00"
   }
@@ -127413,15 +124790,16 @@
    "seeks",
    "summons"
   ],
-  "size": 4,
+  "size": 5,
   "domains": [
    "indiatoday.in",
    "hindustantimes.com",
    "livemint.com",
-   "thewire.in"
+   "thewire.in",
+   "timesofindia.indiatimes.com"
   ],
   "first_seen": "2026-12-22T10:45:09+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T10:45:09+00:00"
   }
@@ -132478,13 +129856,14 @@
    "revenge",
    "security"
   ],
-  "size": 2,
+  "size": 3,
   "domains": [
    "tribune.com.pk",
-   "brecorder.com"
+   "brecorder.com",
+   "reuters.com"
   ],
   "first_seen": "2026-12-22T10:45:09+00:00",
-  "last_seen": "2026-12-22T10:45:09+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T10:45:09+00:00"
   }
@@ -132863,12 +130242,13 @@
    "returns",
    "santner"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "tribune.com.pk"
+   "tribune.com.pk",
+   "aninews.in"
   ],
   "first_seen": "2026-12-22T10:45:09+00:00",
-  "last_seen": "2026-12-22T10:45:09+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T10:45:09+00:00"
   }
@@ -133226,12 +130606,13 @@
    "wheat",
    "years"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "brecorder.com"
+   "brecorder.com",
+   "reuters.com"
   ],
   "first_seen": "2026-12-22T10:45:09+00:00",
-  "last_seen": "2026-12-22T10:45:09+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T10:45:09+00:00"
   }
@@ -133271,14 +130652,15 @@
    "trial",
    "verdict"
   ],
-  "size": 3,
+  "size": 4,
   "domains": [
    "brecorder.com",
    "kathmandupost.com",
-   "deccanherald.com"
+   "deccanherald.com",
+   "reuters.com"
   ],
   "first_seen": "2026-12-22T10:45:09+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T10:45:09+00:00"
   }
@@ -136659,12 +134041,13 @@
    "playing",
    "without"
   ],
-  "size": 2,
+  "size": 3,
   "domains": [
-   "barandbench.com"
+   "barandbench.com",
+   "aninews.in"
   ],
   "first_seen": "2026-12-22T10:45:09+00:00",
-  "last_seen": "2026-12-22T10:45:09+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T10:45:09+00:00"
   }
@@ -136985,12 +134368,13 @@
    "police",
    "remands"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "ptinews.com"
+   "ptinews.com",
+   "thehindu.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -137898,12 +135282,13 @@
    "vif",
    "world"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "aninews.in"
+   "aninews.in",
+   "thehindu.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -138059,12 +135444,12 @@
    "presidents",
    "singh"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
    "aninews.in"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -138229,12 +135614,12 @@
    "telangana",
    "youth"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
    "aninews.in"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -138491,16 +135876,17 @@
    "traitor",
    "yusuf"
   ],
-  "size": 5,
+  "size": 6,
   "domains": [
    "aninews.in",
    "thehindu.com",
    "timesofindia.indiatimes.com",
    "theprint.in",
-   "barandbench.com"
+   "barandbench.com",
+   "ndtv.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -139469,13 +136855,13 @@
    "session",
    "winter"
   ],
-  "size": 2,
+  "size": 3,
   "domains": [
    "thehindu.com",
    "ndtv.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -139681,12 +137067,12 @@
    "pta",
    "stresses"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
    "thehindu.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -139701,12 +137087,13 @@
    "ridicules",
    "siddaramaiahs"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "thehindu.com"
+   "thehindu.com",
+   "livelaw.in"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -140481,12 +137868,13 @@
    "tribal",
    "violence"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "hindustantimes.com"
+   "hindustantimes.com",
+   "ptinews.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -140532,12 +137920,13 @@
    "shows",
    "won"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "hindustantimes.com"
+   "hindustantimes.com",
+   "ptinews.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -140660,12 +138049,13 @@
    "provide",
    "tribals"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "hindustantimes.com"
+   "hindustantimes.com",
+   "m.dailyhunt.in"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -140740,12 +138130,13 @@
    "unscrupulous",
    "warns"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "hindustantimes.com"
+   "hindustantimes.com",
+   "timesofindia.indiatimes.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -140813,12 +138204,12 @@
    "singur",
    "suvendu"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
    "hindustantimes.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -141349,12 +138740,13 @@
    "website",
    "week"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "hindustantimes.com"
+   "hindustantimes.com",
+   "thehindu.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -141426,13 +138818,15 @@
    "officer",
    "sri"
   ],
-  "size": 2,
+  "size": 4,
   "domains": [
    "timesofindia.indiatimes.com",
-   "theprint.in"
+   "theprint.in",
+   "thehindu.com",
+   "ndtv.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -141745,12 +139139,13 @@
    "target",
    "trainer"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "timesofindia.indiatimes.com"
+   "timesofindia.indiatimes.com",
+   "ptinews.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -142493,14 +139888,15 @@
    "top",
    "vows"
   ],
-  "size": 3,
+  "size": 4,
   "domains": [
    "dawn.com",
    "tribune.com.pk",
-   "brecorder.com"
+   "brecorder.com",
+   "ptinews.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -142763,13 +140159,14 @@
    "wary",
    "win"
   ],
-  "size": 2,
+  "size": 3,
   "domains": [
    "dawn.com",
-   "tribune.com.pk"
+   "tribune.com.pk",
+   "reuters.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -142808,12 +140205,13 @@
    "nigeria",
    "northern"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "kathmandupost.com"
+   "kathmandupost.com",
+   "apnews.com"
   ],
   "first_seen": "2026-12-22T17:06:32+00:00",
-  "last_seen": "2026-12-22T17:06:32+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T17:06:32+00:00"
   }
@@ -146196,12 +143594,13 @@
    "ukraines",
    "zelenskyy"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "theprint.in"
+   "theprint.in",
+   "reuters.com"
   ],
   "first_seen": "2026-12-22T19:37:35+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T19:37:35+00:00"
   }
@@ -146218,12 +143617,13 @@
    "security",
    "tightened"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "theprint.in"
+   "theprint.in",
+   "ptinews.com"
   ],
   "first_seen": "2026-12-22T19:37:35+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T19:37:35+00:00"
   }
@@ -146314,12 +143714,13 @@
    "tribals",
    "trying"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "theprint.in"
+   "theprint.in",
+   "ptinews.com"
   ],
   "first_seen": "2026-12-22T19:37:35+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T19:37:35+00:00"
   }
@@ -146932,12 +144333,13 @@
    "stalemate",
    "tribal"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "m.thewire.in"
+   "m.thewire.in",
+   "thehindu.com"
   ],
   "first_seen": "2026-12-22T19:37:35+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T19:37:35+00:00"
   }
@@ -152093,12 +149495,13 @@
    "states",
    "top"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "tribune.com.pk"
+   "tribune.com.pk",
+   "aljazeera.com"
   ],
   "first_seen": "2026-12-22T19:37:35+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T19:37:35+00:00"
   }
@@ -152303,12 +149706,13 @@
    "pakistan",
    "rejects"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "brecorder.com"
+   "brecorder.com",
+   "dawn.com"
   ],
   "first_seen": "2026-12-22T19:37:35+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T19:37:35+00:00"
   }
@@ -155645,12 +153049,13 @@
    "strikes",
    "tamil"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "barandbench.com"
+   "barandbench.com",
+   "thehindu.com"
   ],
   "first_seen": "2026-12-22T19:37:35+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T19:37:35+00:00"
   }
@@ -155673,12 +153078,13 @@
    "protest",
    "traffic"
   ],
-  "size": 1,
+  "size": 2,
   "domains": [
-   "barandbench.com"
+   "barandbench.com",
+   "ndtv.com"
   ],
   "first_seen": "2026-12-22T19:37:35+00:00",
-  "last_seen": "2026-12-22T19:37:35+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
   "first_by_lang": {
    "en": "2026-12-22T19:37:35+00:00"
   }
@@ -155781,6 +153187,2743 @@
   "last_seen": "2026-12-22T19:37:35+00:00",
   "first_by_lang": {
    "en": "2026-12-22T19:37:35+00:00"
+  }
+ },
+ {
+  "id": "a2289b42adcf",
+  "headline": "Rs 7,258-cr hospitality push proposed in Goa; shows faith in its tourism potential, says minister - Press Trust of India",
+  "tokens": [
+   "7258cr",
+   "faith",
+   "goa",
+   "hospitality",
+   "minister",
+   "potential",
+   "proposed",
+   "push",
+   "shows",
+   "tourism"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "3fb21ed3e2d2",
+  "headline": "FC Goa beat Mohun Bagan 2-1 to tighten ISL title race - Press Trust of India",
+  "tokens": [
+   "bagan",
+   "beat",
+   "goa",
+   "isl",
+   "mohun",
+   "race",
+   "tighten",
+   "title"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "fc746f4facaa",
+  "headline": "Woman found dead in east Delhi's Gharoli, probe on - Press Trust of India",
+  "tokens": [
+   "dead",
+   "delhis",
+   "east",
+   "found",
+   "gharoli",
+   "probe",
+   "woman"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "0d2001e926c2",
+  "headline": "Wedding joy turns to shock: Teen suffers short-term memory loss in Delhi bus crash, mother injured - Press Trust of India",
+  "tokens": [
+   "bus",
+   "crash",
+   "delhi",
+   "injured",
+   "joy",
+   "loss",
+   "memory",
+   "mother",
+   "shock",
+   "shortterm",
+   "suffers",
+   "teen",
+   "turns",
+   "wedding"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "f8fc470495f6",
+  "headline": "Finnable's H1 Profit Tops Its Full-Year FY26 As Income Doubles - Press Trust of India",
+  "tokens": [
+   "doubles",
+   "finnables",
+   "fullyear",
+   "fy26",
+   "income",
+   "profit",
+   "tops"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "11c7b9836b3f",
+  "headline": "Gurugram: Flats below fire-hit floors in ILD Grand tower declared fit for habitation - Press Trust of India",
+  "tokens": [
+   "below",
+   "declared",
+   "firehit",
+   "fit",
+   "flats",
+   "floors",
+   "grand",
+   "gurugram",
+   "habitation",
+   "ild",
+   "tower"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "ce28d6362643",
+  "headline": "Akal Takht summons Punjab minister, Assembly Speaker again on Jan 2 after they skip hearing - Press Trust of India",
+  "tokens": [
+   "again",
+   "akal",
+   "assembly",
+   "hearing",
+   "jan",
+   "minister",
+   "punjab",
+   "skip",
+   "speaker",
+   "summons",
+   "takht",
+   "they"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "be774fd63b65",
+  "headline": "AGEasy Brings Adult Diapers into the Conversation with #WearIndependence - Press Trust of India",
+  "tokens": [
+   "adult",
+   "ageasy",
+   "brings",
+   "conversation",
+   "diapers",
+   "into",
+   "wearindependence"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "00fa0530363c",
+  "headline": "Uttarakhand HC directs constitution of another bench to hear Malik's pleas in Banbhoolpura violence case - Press Trust of India",
+  "tokens": [
+   "another",
+   "banbhoolpura",
+   "bench",
+   "case",
+   "constitution",
+   "directs",
+   "hear",
+   "maliks",
+   "pleas",
+   "uttarakhand",
+   "violence"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "1f79aa1c07e9",
+  "headline": "Bengal minister likens NCPI to 'dustbin', says BJP won't admit tainted leaders from breakaway group - Press Trust of India",
+  "tokens": [
+   "admit",
+   "bengal",
+   "bjp",
+   "breakaway",
+   "dustbin",
+   "group",
+   "leaders",
+   "likens",
+   "minister",
+   "ncpi",
+   "tainted",
+   "wont"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "2c7c7f5bac80",
+  "headline": "'CARATLANE' Declared a Well-Known Trademark Under the Trade Marks Act, 1999 - Press Trust of India",
+  "tokens": [
+   "1999",
+   "act",
+   "caratlane",
+   "declared",
+   "marks",
+   "trade",
+   "trademark",
+   "under",
+   "wellknown"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "10a811344dd0",
+  "headline": "Mandhana, Shafali's hit centuries as India complete 3-0 clean sweep of South Africa - Press Trust of India",
+  "tokens": [
+   "africa",
+   "centuries",
+   "clean",
+   "complete",
+   "hit",
+   "india",
+   "mandhana",
+   "shafalis",
+   "south",
+   "sweep"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "53d7aa03aa51",
+  "headline": "Electronics production up 7 times to Rs 13.11 lakh cr in FY€™26, exports at Rs 4.24 lakh cr: Meity - Press Trust of India",
+  "tokens": [
+   "1311",
+   "424",
+   "electronics",
+   "exports",
+   "fy26",
+   "lakh",
+   "meity",
+   "production",
+   "times"
+  ],
+  "size": 1,
+  "domains": [
+   "ptinews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "d67d7a81a13b",
+  "headline": "1984 anti-Sikh riots case: Witness seeks virtual deposition from US citing security concerns, court to consider request - ANI News",
+  "tokens": [
+   "1984",
+   "antisikh",
+   "case",
+   "citing",
+   "concerns",
+   "consider",
+   "court",
+   "deposition",
+   "request",
+   "riots",
+   "security",
+   "seeks",
+   "virtual",
+   "witness"
+  ],
+  "size": 1,
+  "domains": [
+   "aninews.in"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "dcf19882ab9e",
+  "headline": "India’s millet exports hit USD 61.57 million in 2025-26; shipments cross 100 countries - ANI News",
+  "tokens": [
+   "100",
+   "202526",
+   "6157",
+   "countries",
+   "cross",
+   "exports",
+   "hit",
+   "indias",
+   "millet",
+   "million",
+   "shipments",
+   "usd"
+  ],
+  "size": 1,
+  "domains": [
+   "aninews.in"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "99ebf8ff1284",
+  "headline": "Indo-German summit 2026: India-Europe FTA opens new doors for education, healthcare, and investment - ANI News",
+  "tokens": [
+   "2026",
+   "doors",
+   "education",
+   "fta",
+   "healthcare",
+   "indiaeurope",
+   "indogerman",
+   "investment",
+   "opens",
+   "summit"
+  ],
+  "size": 1,
+  "domains": [
+   "aninews.in"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "890e080e155e",
+  "headline": "Judicial Proceedings India - ANI News",
+  "tokens": [
+   "india",
+   "judicial",
+   "proceedings"
+  ],
+  "size": 1,
+  "domains": [
+   "aninews.in"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "d2add5add5db",
+  "headline": "NIA attaches property in Patna linked to PFI terror conspiracy case - ANI News",
+  "tokens": [
+   "attaches",
+   "case",
+   "conspiracy",
+   "linked",
+   "nia",
+   "patna",
+   "pfi",
+   "property",
+   "terror"
+  ],
+  "size": 1,
+  "domains": [
+   "aninews.in"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "ee2f33f0ba80",
+  "headline": "Government's replies in Parliament on critical questions are misleading and evasive: CPI's Sandosh Kumar - ANI News",
+  "tokens": [
+   "cpis",
+   "critical",
+   "evasive",
+   "governments",
+   "kumar",
+   "misleading",
+   "parliament",
+   "questions",
+   "replies",
+   "sandosh"
+  ],
+  "size": 1,
+  "domains": [
+   "aninews.in"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "fa4519db8fbc",
+  "headline": "India's Maruti Suzuki flags 35,000 units production hit after fire at supplier facility - Reuters",
+  "tokens": [
+   "35000",
+   "facility",
+   "fire",
+   "flags",
+   "hit",
+   "indias",
+   "maruti",
+   "production",
+   "supplier",
+   "suzuki",
+   "units"
+  ],
+  "size": 1,
+  "domains": [
+   "reuters.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "f2c19f56189d",
+  "headline": "Chinese semiconductor body calls for countermeasures against US action - Reuters",
+  "tokens": [
+   "action",
+   "against",
+   "body",
+   "calls",
+   "chinese",
+   "countermeasures",
+   "semiconductor"
+  ],
+  "size": 1,
+  "domains": [
+   "reuters.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "a3719e09823a",
+  "headline": "In Russia's frozen far east, it's business as usual for couriers and locals - Reuters",
+  "tokens": [
+   "business",
+   "couriers",
+   "east",
+   "far",
+   "frozen",
+   "locals",
+   "russias",
+   "usual"
+  ],
+  "size": 1,
+  "domains": [
+   "reuters.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "f045f5a7f2e7",
+  "headline": "Squeeze threatens LME aluminium benchmark status, sources say - Reuters",
+  "tokens": [
+   "aluminium",
+   "benchmark",
+   "lme",
+   "say",
+   "sources",
+   "squeeze",
+   "status",
+   "threatens"
+  ],
+  "size": 1,
+  "domains": [
+   "reuters.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "312d59d3a4d7",
+  "headline": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+  "tokens": [
+   "500",
+   "chipexport",
+   "curbs",
+   "downgrade",
+   "end",
+   "lower",
+   "nasdaq",
+   "nvidia"
+  ],
+  "size": 1,
+  "domains": [
+   "reuters.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "d304e5c7747d",
+  "headline": "Trump, Israel's new leader to test ties in first talks on Iran, Gaza - Reuters",
+  "tokens": [
+   "first",
+   "gaza",
+   "iran",
+   "israels",
+   "leader",
+   "talks",
+   "test",
+   "ties",
+   "trump"
+  ],
+  "size": 1,
+  "domains": [
+   "reuters.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "c275d5a7f7ef",
+  "headline": "AstraZeneca scraps experimental cancer drug programme; lupus drug succeeds trial - Reuters",
+  "tokens": [
+   "astrazeneca",
+   "cancer",
+   "drug",
+   "experimental",
+   "lupus",
+   "programme",
+   "scraps",
+   "succeeds",
+   "trial"
+  ],
+  "size": 1,
+  "domains": [
+   "reuters.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "3125ce630655",
+  "headline": "Germany makes scant digital progress since 2021, trails EU peers, institute says - Reuters",
+  "tokens": [
+   "2021",
+   "digital",
+   "germany",
+   "institute",
+   "makes",
+   "peers",
+   "progress",
+   "scant",
+   "since",
+   "trails"
+  ],
+  "size": 1,
+  "domains": [
+   "reuters.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "0b306a53e0e3",
+  "headline": "Shell to sell Silicon Ranch stake to Apollo Global for $1.46 billion - Reuters",
+  "tokens": [
+   "146",
+   "apollo",
+   "billion",
+   "global",
+   "ranch",
+   "sell",
+   "shell",
+   "silicon",
+   "stake"
+  ],
+  "size": 1,
+  "domains": [
+   "reuters.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "d66fbc39606e",
+  "headline": "AI firms seek to shape US rules before Democrats take control of Congress - Reuters",
+  "tokens": [
+   "before",
+   "congress",
+   "control",
+   "democrats",
+   "firms",
+   "rules",
+   "seek",
+   "shape",
+   "take"
+  ],
+  "size": 1,
+  "domains": [
+   "reuters.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "84ccf305f951",
+  "headline": "Holiday shoppers step up spending at a surprising pace despite some economic pressures - AP News",
+  "tokens": [
+   "despite",
+   "economic",
+   "holiday",
+   "pace",
+   "pressures",
+   "shoppers",
+   "some",
+   "spending",
+   "step",
+   "surprising"
+  ],
+  "size": 1,
+  "domains": [
+   "apnews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "cf148d6c973c",
+  "headline": "Patel’s 4-26 takes spotlight from Sooryavanshi as India wins 1st T20 from Sri Lanka easily - AP News",
+  "tokens": [
+   "1st",
+   "426",
+   "easily",
+   "india",
+   "lanka",
+   "patels",
+   "sooryavanshi",
+   "spotlight",
+   "sri",
+   "t20",
+   "takes",
+   "wins"
+  ],
+  "size": 1,
+  "domains": [
+   "apnews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "0d025f6ec78b",
+  "headline": "Photos of Santa Claus turning up in unexpected places around the world this Christmas - AP News",
+  "tokens": [
+   "around",
+   "christmas",
+   "claus",
+   "photos",
+   "places",
+   "santa",
+   "turning",
+   "unexpected",
+   "world"
+  ],
+  "size": 1,
+  "domains": [
+   "apnews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "957c28dfe732",
+  "headline": "Ecuador's military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands - AP News",
+  "tokens": [
+   "boat",
+   "cocaine",
+   "ecuadors",
+   "fishing",
+   "galapagos",
+   "islands",
+   "military",
+   "nearly",
+   "off",
+   "seizes",
+   "tons"
+  ],
+  "size": 1,
+  "domains": [
+   "apnews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "1c91a134e43c",
+  "headline": "Austin-area hospitals cleared of wrongdoing in federal miscarriage investigation - AP News",
+  "tokens": [
+   "austinarea",
+   "cleared",
+   "federal",
+   "hospitals",
+   "investigation",
+   "miscarriage",
+   "wrongdoing"
+  ],
+  "size": 1,
+  "domains": [
+   "apnews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "aa0a3c19ea86",
+  "headline": "Idiaru’s 18 lead IU Indianapolis past Charleston Southern 98-78 - AP News",
+  "tokens": [
+   "9878",
+   "charleston",
+   "idiarus",
+   "indianapolis",
+   "lead",
+   "past",
+   "southern"
+  ],
+  "size": 1,
+  "domains": [
+   "apnews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "01f82d9836a2",
+  "headline": "Utah hosts Feroah and Southern Utah - AP News",
+  "tokens": [
+   "feroah",
+   "hosts",
+   "southern",
+   "utah"
+  ],
+  "size": 1,
+  "domains": [
+   "apnews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "ce1c5d00b1ef",
+  "headline": "Clark scores 25 as William & Mary beats Coastal Carolina 88-80 - AP News",
+  "tokens": [
+   "8880",
+   "beats",
+   "carolina",
+   "clark",
+   "coastal",
+   "mary",
+   "scores",
+   "william"
+  ],
+  "size": 1,
+  "domains": [
+   "apnews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "8eea82681e3c",
+  "headline": "Mexican soccer federation suspends 10 players for 100 years over betting and match-fixing - AP News",
+  "tokens": [
+   "100",
+   "betting",
+   "federation",
+   "matchfixing",
+   "mexican",
+   "players",
+   "soccer",
+   "suspends",
+   "years"
+  ],
+  "size": 1,
+  "domains": [
+   "apnews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "09a4d099315d",
+  "headline": "St. Louis brings 3-game win streak into matchup against Tampa Bay - AP News",
+  "tokens": [
+   "3game",
+   "against",
+   "bay",
+   "brings",
+   "into",
+   "louis",
+   "matchup",
+   "streak",
+   "tampa",
+   "win"
+  ],
+  "size": 1,
+  "domains": [
+   "apnews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "98c61aaa4c70",
+  "headline": "A militant’s son is not a militant: Omar Abdullah on separatists’ kin joining mainstream",
+  "tokens": [
+   "abdullah",
+   "joining",
+   "kin",
+   "mainstream",
+   "militant",
+   "militants",
+   "omar",
+   "separatists",
+   "son"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "dc4b9ddcae9f",
+  "headline": "No decision yet to build Siang dam, Central team tells Arunachal Pradesh residents",
+  "tokens": [
+   "arunachal",
+   "build",
+   "central",
+   "dam",
+   "decision",
+   "pradesh",
+   "residents",
+   "siang",
+   "team",
+   "tells",
+   "yet"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "12d45f018bb0",
+  "headline": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
+  "tokens": [
+   "132nd",
+   "amendment",
+   "assembly",
+   "bill",
+   "constitution",
+   "jharkhand",
+   "rejects"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "779f8f77f98b",
+  "headline": "Ladakh Police seek I-T probe against Wangchuk’s Himalayan Institute of Alternatives, Ladakh and linked firm over donations",
+  "tokens": [
+   "against",
+   "alternatives",
+   "donations",
+   "firm",
+   "himalayan",
+   "institute",
+   "ladakh",
+   "linked",
+   "police",
+   "probe",
+   "seek",
+   "wangchuks"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "17d631965783",
+  "headline": "Bombay High Court sets aside Maharashtra’s 2014 law for homeopaths",
+  "tokens": [
+   "2014",
+   "aside",
+   "bombay",
+   "court",
+   "high",
+   "homeopaths",
+   "law",
+   "maharashtras",
+   "sets"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "c1e719024535",
+  "headline": "Modi on the banner, Charan Singh in the heart: Noorpur readies for PM’s visit",
+  "tokens": [
+   "banner",
+   "charan",
+   "heart",
+   "modi",
+   "noorpur",
+   "pms",
+   "readies",
+   "singh",
+   "visit"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "bbaf554f9211",
+  "headline": "Kerala High Court asks government to report whether car involved in Mangalapuram rape case used unauthorised sun control film",
+  "tokens": [
+   "asks",
+   "car",
+   "case",
+   "control",
+   "court",
+   "film",
+   "government",
+   "high",
+   "involved",
+   "kerala",
+   "mangalapuram",
+   "rape",
+   "report",
+   "sun",
+   "unauthorised",
+   "used",
+   "whether"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "7bf36c1e3b99",
+  "headline": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
+  "tokens": [
+   "amendment",
+   "bjp",
+   "constitution",
+   "delimitationlinked",
+   "karnataka",
+   "legislature",
+   "passes",
+   "protests",
+   "rejecting",
+   "resolution"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "6151d8e408c0",
+  "headline": "Development should not come at the expense of tribals’ rights: Kharge",
+  "tokens": [
+   "come",
+   "development",
+   "expense",
+   "kharge",
+   "rights",
+   "should",
+   "tribals"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "b4a0c7fcc685",
+  "headline": "Trial for online booking of tickets for two temples from Jan. 6",
+  "tokens": [
+   "booking",
+   "jan",
+   "online",
+   "temples",
+   "tickets",
+   "trial",
+   "two"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "77afb3f2a778",
+  "headline": "Journalism must uphold truth, harmony and public trust: Jukkal MLA",
+  "tokens": [
+   "harmony",
+   "journalism",
+   "jukkal",
+   "mla",
+   "must",
+   "public",
+   "trust",
+   "truth",
+   "uphold"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "82a6097b5ab6",
+  "headline": "Telangana to aim for hosting bigger sporting events: Revanth Reddy",
+  "tokens": [
+   "aim",
+   "bigger",
+   "events",
+   "hosting",
+   "reddy",
+   "revanth",
+   "sporting",
+   "telangana"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "a4dbac90d3bb",
+  "headline": "Investment in sports is an effort towards nation-building: President Murmu",
+  "tokens": [
+   "effort",
+   "investment",
+   "nation",
+   "sports",
+   "towards"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "e0e9b9bc4e71",
+  "headline": "Scaler takes Wipro’s 20-acre campus at E-City on a 30-year lease for ₹1,700 crore",
+  "tokens": [
+   "20acre",
+   "campus",
+   "ecity",
+   "scaler",
+   "takes",
+   "wipros"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "5a76ea90f8c2",
+  "headline": "Vizag’s medical clowns to perform at Mumbai’s Kala Ghoda festival",
+  "tokens": [
+   "clowns",
+   "festival",
+   "ghoda",
+   "kala",
+   "medical",
+   "mumbais",
+   "perform",
+   "vizags"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "368bdb9fb7a5",
+  "headline": "BPCL flags off first consignment of organic manure from Brahmapuram plant to FACT",
+  "tokens": [
+   "bpcl",
+   "brahmapuram",
+   "consignment",
+   "fact",
+   "first",
+   "flags",
+   "manure",
+   "off",
+   "organic",
+   "plant"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "a79c25c25001",
+  "headline": "Swaralaya festival opens on a musical note with Mohan Sithara’s songs",
+  "tokens": [
+   "festival",
+   "mohan",
+   "musical",
+   "note",
+   "opens",
+   "sitharas",
+   "songs",
+   "swaralaya"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "af0423f75dfa",
+  "headline": "93 new excise officers join the force after training in Thrissur",
+  "tokens": [
+   "excise",
+   "force",
+   "join",
+   "officers",
+   "thrissur",
+   "training"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "f84471e7a576",
+  "headline": "FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States",
+  "tokens": [
+   "budget",
+   "inflation",
+   "measures",
+   "opposition",
+   "planning",
+   "poll",
+   "rupee",
+   "sitharaman",
+   "takes"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "9aa425fdf193",
+  "headline": "Uttar Pradesh Assembly polls 2027: Congress, SP move closer to seat-sharing pact",
+  "tokens": [
+   "2027",
+   "assembly",
+   "closer",
+   "congress",
+   "move",
+   "polls",
+   "pradesh",
+   "seat",
+   "uttar"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "d16db3633df0",
+  "headline": "Keralam headmasters’ union seeks daily-wage posts to replace Census duty absences",
+  "tokens": [
+   "absences",
+   "census",
+   "dailywage",
+   "duty",
+   "headmasters",
+   "keralam",
+   "posts",
+   "replace",
+   "seeks",
+   "union"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "47463ede9306",
+  "headline": "Farmers’ outfits to consult Opposition parties on joint protests against FTAs",
+  "tokens": [
+   "against",
+   "consult",
+   "farmers",
+   "ftas",
+   "joint",
+   "opposition",
+   "outfits",
+   "parties",
+   "protests"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "82993da1f061",
+  "headline": "Defence Ministry signs contract with BEL for two Shakti electronic warfare systems for Navy",
+  "tokens": [
+   "bel",
+   "contract",
+   "defence",
+   "electronic",
+   "ministry",
+   "navy",
+   "shakti",
+   "signs",
+   "systems",
+   "two",
+   "warfare"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "3c66d57ed9dd",
+  "headline": "Naam Tamilar Katchi seeks clarification on age of Ranipet MLA",
+  "tokens": [
+   "age",
+   "clarification",
+   "katchi",
+   "mla",
+   "naam",
+   "ranipet",
+   "seeks",
+   "tamilar"
+  ],
+  "size": 1,
+  "domains": [
+   "thehindu.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "e2592d5af807",
+  "headline": "Gas leak at private steel plant in West Bengal's Durgapur kills 4 workers",
+  "tokens": [
+   "bengals",
+   "durgapur",
+   "gas",
+   "kills",
+   "leak",
+   "plant",
+   "private",
+   "steel",
+   "west",
+   "workers"
+  ],
+  "size": 1,
+  "domains": [
+   "hindustantimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "53d9174c5158",
+  "headline": "Par panel recommends govt to consider 'corporatising' BRO on lines of other DPSUs",
+  "tokens": [
+   "bro",
+   "consider",
+   "corporatising",
+   "dpsus",
+   "govt",
+   "lines",
+   "other",
+   "panel",
+   "par",
+   "recommends"
+  ],
+  "size": 1,
+  "domains": [
+   "hindustantimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "1e1a8c91ef56",
+  "headline": "Akhilesh meets Priyanka Gandhi as SP-Congress seat-sharing talks gain momentum, says ‘everything is closed in file’",
+  "tokens": [
+   "akhilesh",
+   "closed",
+   "everything",
+   "file",
+   "gain",
+   "gandhi",
+   "meets",
+   "momentum",
+   "priyanka",
+   "seatsharing",
+   "spcongress",
+   "talks"
+  ],
+  "size": 1,
+  "domains": [
+   "hindustantimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "2e84f551a9e8",
+  "headline": "Viral videos of quarrel outside Mukherjee Nagar cafe prompt Delhi Police action; owner apprehended",
+  "tokens": [
+   "action",
+   "apprehended",
+   "cafe",
+   "delhi",
+   "mukherjee",
+   "nagar",
+   "outside",
+   "owner",
+   "police",
+   "prompt",
+   "quarrel",
+   "videos",
+   "viral"
+  ],
+  "size": 1,
+  "domains": [
+   "hindustantimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "7662c76e1cd5",
+  "headline": "No decision on construction of Siang dam without consultations with affected communities in Arunachal, says Centre",
+  "tokens": [
+   "affected",
+   "arunachal",
+   "centre",
+   "communities",
+   "construction",
+   "consultations",
+   "dam",
+   "decision",
+   "siang",
+   "without"
+  ],
+  "size": 1,
+  "domains": [
+   "hindustantimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "530be2e85445",
+  "headline": "6 years on, government eases e-visa regime for Chinese business travellers",
+  "tokens": [
+   "business",
+   "chinese",
+   "eases",
+   "evisa",
+   "government",
+   "regime",
+   "travellers",
+   "years"
+  ],
+  "size": 1,
+  "domains": [
+   "timesofindia.indiatimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "336d2f33eca4",
+  "headline": "Kharge mounts unprecedented attack on Rajya Sabha chair, draws fire",
+  "tokens": [
+   "attack",
+   "chair",
+   "draws",
+   "fire",
+   "kharge",
+   "mounts",
+   "rajya",
+   "sabha",
+   "unprecedented"
+  ],
+  "size": 1,
+  "domains": [
+   "timesofindia.indiatimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "d0e7ca4da6cb",
+  "headline": "NHRC junks ‘parents nod for Xmas’ order",
+  "tokens": [
+   "junks",
+   "nhrc",
+   "nod",
+   "order",
+   "parents",
+   "xmas"
+  ],
+  "size": 1,
+  "domains": [
+   "timesofindia.indiatimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "1da1ab185c9b",
+  "headline": "20 years on, Supreme Court relief for man in gutka murder case",
+  "tokens": [
+   "case",
+   "court",
+   "gutka",
+   "man",
+   "murder",
+   "relief",
+   "supreme",
+   "years"
+  ],
+  "size": 1,
+  "domains": [
+   "timesofindia.indiatimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "6fe5c834c1d7",
+  "headline": "Boy’s dragon doodle takes Ladakh story to Oscar shortlist",
+  "tokens": [
+   "boys",
+   "doodle",
+   "dragon",
+   "ladakh",
+   "oscar",
+   "shortlist",
+   "story",
+   "takes"
+  ],
+  "size": 1,
+  "domains": [
+   "timesofindia.indiatimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "1a16d3f2c5bf",
+  "headline": "'With deep sadness and sorrow': Death toll in UAE road accident rises to 11 Indians",
+  "tokens": [
+   "accident",
+   "death",
+   "deep",
+   "indians",
+   "rises",
+   "road",
+   "sadness",
+   "sorrow",
+   "toll",
+   "uae"
+  ],
+  "size": 1,
+  "domains": [
+   "timesofindia.indiatimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "20aaca3daf48",
+  "headline": "New safety regime for buses from April: Three checks, video proof before registration",
+  "tokens": [
+   "april",
+   "before",
+   "buses",
+   "checks",
+   "proof",
+   "regime",
+   "registration",
+   "safety",
+   "three",
+   "video"
+  ],
+  "size": 1,
+  "domains": [
+   "timesofindia.indiatimes.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "7389636bc764",
+  "headline": "UP Polls: Cricketer Mohammed Shami To Share Stage With PM In Hapur Today",
+  "tokens": [
+   "cricketer",
+   "hapur",
+   "mohammed",
+   "polls",
+   "shami",
+   "share",
+   "stage",
+   "today"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "d5441d722ba0",
+  "headline": "4 Workers Die Of Carbon Monoxide Poisoning At Steel Plant In West Bengal",
+  "tokens": [
+   "bengal",
+   "carbon",
+   "die",
+   "monoxide",
+   "plant",
+   "poisoning",
+   "steel",
+   "west",
+   "workers"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "82459260d018",
+  "headline": "A Statue For Raja Porus, Who Countered Alexander, Rises In Pakistan's Punjab. But Whose King Is He, Anyway?",
+  "tokens": [
+   "alexander",
+   "anyway",
+   "but",
+   "countered",
+   "king",
+   "pakistans",
+   "porus",
+   "punjab",
+   "raja",
+   "rises",
+   "statue",
+   "who",
+   "whose"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "36059879d66b",
+  "headline": "'Will Be Both Mother, Father To The Girls': Delhi Crash Leaves Family Shattered",
+  "tokens": [
+   "both",
+   "crash",
+   "delhi",
+   "family",
+   "father",
+   "girls",
+   "leaves",
+   "mother",
+   "shattered"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "5f7953a14d02",
+  "headline": "27 Years On, 5th Sikh Takht Finally Gets A Place In Delhi's Gurdwara Rules",
+  "tokens": [
+   "5th",
+   "delhis",
+   "finally",
+   "gets",
+   "gurdwara",
+   "place",
+   "rules",
+   "sikh",
+   "takht",
+   "years"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "26293d4b2b36",
+  "headline": "Harassed Over Rs 5,000 Loan Instalment, Woman Dies By Suicide In Faridabad",
+  "tokens": [
+   "5000",
+   "dies",
+   "faridabad",
+   "harassed",
+   "instalment",
+   "loan",
+   "suicide",
+   "woman"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "409231862b42",
+  "headline": "Parliament Winter Session 2026 Highlights: \"Punjab's Economy, Security Compromised,\" Says Niramala Sitharaman In Lok Sabha",
+  "tokens": [
+   "2026",
+   "compromised",
+   "economy",
+   "highlights",
+   "lok",
+   "niramala",
+   "parliament",
+   "punjabs",
+   "sabha",
+   "security",
+   "session",
+   "sitharaman",
+   "winter"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "5c5476f9b403",
+  "headline": "Ladakh Police Seeks Tax Probe Into Sonam Wangchuk-Linked Firm's Donations",
+  "tokens": [
+   "into",
+   "ladakh",
+   "police",
+   "probe",
+   "seeks",
+   "sonam",
+   "tax",
+   "wangchuk"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "3f7b95b9d4fb",
+  "headline": "Foreigners Banned From Protesting Against Government, Congress MP Objects",
+  "tokens": [
+   "against",
+   "banned",
+   "congress",
+   "foreigners",
+   "government",
+   "objects",
+   "protesting"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "086b8fec62c5",
+  "headline": "Railways Failed To Use Passenger Data For Ticket Machines: Parliament Panel",
+  "tokens": [
+   "data",
+   "failed",
+   "machines",
+   "panel",
+   "parliament",
+   "passenger",
+   "railways",
+   "ticket",
+   "use"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "850c2905da14",
+  "headline": "ISRO's Cryogenic Engine Technology: How India Mastered What America Denied",
+  "tokens": [
+   "america",
+   "cryogenic",
+   "denied",
+   "engine",
+   "how",
+   "india",
+   "isros",
+   "mastered",
+   "technology",
+   "what"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "8a6174faef65",
+  "headline": "Farmers, Jats, And Charan Singh Legacy: The Signficance Of PM Modi's Hapur Rally",
+  "tokens": [
+   "charan",
+   "farmers",
+   "hapur",
+   "jats",
+   "legacy",
+   "modis",
+   "rally",
+   "signficance",
+   "singh"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "b10ed1f4b807",
+  "headline": "Instant Torque, Old Driving Habits: Risks Of Driving Delhi's Electric Buses",
+  "tokens": [
+   "buses",
+   "delhis",
+   "driving",
+   "electric",
+   "habits",
+   "instant",
+   "old",
+   "risks",
+   "torque"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "4eb8bff9b6b8",
+  "headline": "'Security Concern': Row Over Mehbooba Mufti's Outreach To Separatists' Families",
+  "tokens": [
+   "concern",
+   "families",
+   "mehbooba",
+   "muftis",
+   "outreach",
+   "row",
+   "security",
+   "separatists"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "99e0ac637439",
+  "headline": "Teen Killed, 2 Injured After Motorbikes Crash On Highway Near Bengaluru",
+  "tokens": [
+   "bengaluru",
+   "crash",
+   "highway",
+   "injured",
+   "killed",
+   "motorbikes",
+   "near",
+   "teen"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "73106bb4e430",
+  "headline": "After Bengal Mine Blast, Chinakuri Workers Stare At Another Existential Crisis",
+  "tokens": [
+   "another",
+   "bengal",
+   "blast",
+   "chinakuri",
+   "crisis",
+   "existential",
+   "mine",
+   "stare",
+   "workers"
+  ],
+  "size": 1,
+  "domains": [
+   "ndtv.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "6585bab0bf65",
+  "headline": "’ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے‘، صدر ٹرمپ کا اسرائیلی وزیر اعظم سے ملاقات سے قبل دعویٰ",
+  "tokens": [
+   "اسرائیلی",
+   "اعظم",
+   "ایران",
+   "دعویٰ",
+   "صدر",
+   "قبل",
+   "معاہدہ",
+   "ملاقات",
+   "وزیر",
+   "ٹرمپ",
+   "چاہتا",
+   "ڈالنا",
+   "کرنا",
+   "ہتھیار",
+   "ہے،"
+  ],
+  "size": 1,
+  "domains": [
+   "bbc.co.uk"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "ur": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "76e7ddc10d79",
+  "headline": "16 Security Force Members Killed in Baghlan Attack: Source - TOLOnews",
+  "tokens": [
+   "attack",
+   "baghlan",
+   "force",
+   "killed",
+   "members",
+   "security",
+   "source"
+  ],
+  "size": 1,
+  "domains": [
+   "tolonews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "8c8e3d3c9759",
+  "headline": "Mujahid: We Expect Türkiye to Recognize Islamic Emirate Soon - TOLOnews",
+  "tokens": [
+   "emirate",
+   "expect",
+   "islamic",
+   "mujahid",
+   "recognize",
+   "soon",
+   "türkiye"
+  ],
+  "size": 1,
+  "domains": [
+   "tolonews.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "2e7de7b71e49",
+  "headline": "Maradona’s medical team sentenced over football legend’s death",
+  "tokens": [
+   "death",
+   "football",
+   "legends",
+   "maradonas",
+   "medical",
+   "sentenced",
+   "team"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "38a20a109a2c",
+  "headline": "Father tries to build a life in Spain after Israel killed his wife and son",
+  "tokens": [
+   "build",
+   "father",
+   "israel",
+   "killed",
+   "life",
+   "son",
+   "spain",
+   "tries",
+   "wife"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "57a79fddc35a",
+  "headline": "Blackouts and high prices dim Christmas in Cuba",
+  "tokens": [
+   "blackouts",
+   "christmas",
+   "cuba",
+   "dim",
+   "high",
+   "prices"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "564566ae4285",
+  "headline": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+  "tokens": [
+   "225bn",
+   "compensation",
+   "egypt",
+   "ethiopia",
+   "nile",
+   "projects",
+   "seeks"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "84bfdcc2e4e3",
+  "headline": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+  "tokens": [
+   "aid",
+   "appeal",
+   "barriers",
+   "costs",
+   "hike",
+   "israeli",
+   "palestinian",
+   "raises"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "90e671581ac4",
+  "headline": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+  "tokens": [
+   "answer",
+   "control",
+   "democrats",
+   "hegseth",
+   "iran",
+   "senate",
+   "summoned",
+   "take",
+   "war",
+   "when"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "816806e6240d",
+  "headline": "Trump picks energy official Jarrod Agen as new White House comms director",
+  "tokens": [
+   "agen",
+   "comms",
+   "director",
+   "energy",
+   "house",
+   "jarrod",
+   "official",
+   "picks",
+   "trump",
+   "white"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "7486c901725c",
+  "headline": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+  "tokens": [
+   "eisenkot",
+   "florida",
+   "fox",
+   "lands",
+   "netanyahu",
+   "news",
+   "takes"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "f03c64c2f4c7",
+  "headline": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
+  "tokens": [
+   "eisenkot",
+   "first",
+   "foreign",
+   "israels",
+   "live",
+   "marking",
+   "meets",
+   "trip",
+   "trump"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "718023a945d4",
+  "headline": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+  "tokens": [
+   "into",
+   "killed",
+   "landslide",
+   "least",
+   "peru",
+   "river",
+   "sweeps",
+   "vehicles"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "bb974e478e9f",
+  "headline": "Can the war in Sudan widen into a regional conflict?",
+  "tokens": [
+   "can",
+   "conflict",
+   "into",
+   "regional",
+   "sudan",
+   "war",
+   "widen"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "d187caae27da",
+  "headline": "Jerusalem Daily: French FM visits Gaza crossing",
+  "tokens": [
+   "crossing",
+   "daily",
+   "french",
+   "gaza",
+   "jerusalem",
+   "visits"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "6a65b1db1004",
+  "headline": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+  "tokens": [
+   "arab",
+   "debate",
+   "hed",
+   "israeli",
+   "nazi",
+   "rather",
+   "school",
+   "student",
+   "than"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "0558f6981788",
+  "headline": "US FCC appeals a court ruling in Disney licence renewal dispute",
+  "tokens": [
+   "appeals",
+   "court",
+   "disney",
+   "dispute",
+   "fcc",
+   "licence",
+   "renewal",
+   "ruling"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "799925a268eb",
+  "headline": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+  "tokens": [
+   "abuse",
+   "british",
+   "jailed",
+   "man",
+   "pelicot",
+   "sexual",
+   "sixth",
+   "woman"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "517493bc70b3",
+  "headline": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+  "tokens": [
+   "alleged",
+   "arrested",
+   "corruption",
+   "could",
+   "expm",
+   "next",
+   "serbian",
+   "vucic"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "7dc924e6817f",
+  "headline": "France’s Macron proposes new multinational force in Lebanon",
+  "tokens": [
+   "force",
+   "frances",
+   "lebanon",
+   "macron",
+   "multinational",
+   "proposes"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "6d89b0403df0",
+  "headline": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+  "tokens": [
+   "animals",
+   "call",
+   "israeli",
+   "nazi",
+   "palestinian",
+   "prisoners",
+   "students"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "60aaa1ea8e0d",
+  "headline": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+  "tokens": [
+   "abhishek",
+   "axar",
+   "beat",
+   "india",
+   "lanka",
+   "shine",
+   "sooryavanshi",
+   "sri",
+   "wickets"
+  ],
+  "size": 1,
+  "domains": [
+   "aljazeera.com"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
+  }
+ },
+ {
+  "id": "5b7784f10887",
+  "headline": "Delhi Court Finds BJP Leader's Remarks On Demolishing Babri Masjid To Build Ram Temple Prima Facie... - Live Law",
+  "tokens": [
+   "babri",
+   "bjp",
+   "build",
+   "court",
+   "delhi",
+   "demolishing",
+   "facie",
+   "finds",
+   "leaders",
+   "masjid",
+   "prima",
+   "ram",
+   "remarks",
+   "temple"
+  ],
+  "size": 1,
+  "domains": [
+   "livelaw.in"
+  ],
+  "first_seen": "2026-12-22T22:19:26+00:00",
+  "last_seen": "2026-12-22T22:19:26+00:00",
+  "first_by_lang": {
+   "en": "2026-12-22T22:19:26+00:00"
   }
  }
 ]

@@ -1,152 +1,17 @@
 [
   {
-    "ts": "2026-12-25T19:09:02+00:00",
-    "slug": "coal",
-    "name": "Coal",
-    "url": "https://coal.nic.in/",
-    "type": "error",
-    "detail": "ConnectionError: HTTPSConnectionPool(host='coal.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='coal.nic.in', port=443): Failed to resolve 'coal.nic.in' ([Errno -2] Name or service not known)\"))"
-  },
-  {
-    "ts": "2026-12-25T19:09:21+00:00",
-    "slug": "heavy-industries",
-    "name": "Heavy Industries",
-    "url": "https://heavyindustries.gov.in/en",
-    "type": "error",
-    "detail": "HTTPError: 404 Client Error: Not Found for url: https://heavyindustries.gov.in/en"
-  },
-  {
-    "ts": "2026-12-25T19:10:08+00:00",
-    "slug": "mines",
-    "name": "Mines",
-    "url": "https://mines.gov.in/webportal/home",
-    "notes": "",
-    "type": "change",
-    "added": 3,
-    "removed": 3,
-    "sample_added": [
-      "OM on 'Threshold values for launching exploration projects and estimation of resources for...",
-      "Draft RRs of Superintending Officer (Ore Dressing) and Junior Mechanical Engineer for seeking...",
-      "Cancellation notice of RFB for hiring of PMU for NMEDT"
-    ],
-    "sample_removed": [
-      "Remote Sensing Instruments LLP",
-      "M/s Bansal Geo Solutions Private Limited",
-      "Capex Support Scheme to Promote Critical Mineral Processing"
-    ],
-    "diff": "@@ -194,9 +194,9 @@\n chevron_right\n+OM on 'Threshold values for launching exploration projects and estimation of resources for...\n+chevron_right\n+Draft RRs of Superintending Officer (Ore Dressing) and Junior Mechanical Engineer for seeking...\n+chevron_right\n+Cancellation notice of RFB for hiring of PMU for NMEDT\n+chevron_right\n OGPEX GEOSCIENCE(OPC) PRIVATE LIMITED\n-chevron_right\n-Remote Sensing Instruments LLP\n-chevron_right\n-M/s Bansal Geo Solutions Private Limited\n-chevron_right\n-Capex Support Scheme to Promote Critical Mineral Processing\n chevron_right"
-  },
-  {
-    "ts": "2026-12-25T19:10:25+00:00",
-    "slug": "morth",
-    "name": "Road Transport and Highways",
-    "url": "https://morth.gov.in/",
-    "notes": "Hash-routed single-page app: fetched with a headless browser after the JS settles. The bare domain is used because the #/ fragment is never sent to the server.",
+    "ts": "2026-12-25T22:43:56+00:00",
+    "slug": "pib-releases",
+    "name": "PIB \u2014 release stream (reg 48)",
+    "url": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1",
+    "notes": "Primary government announcement wire. Timestamps are stripped before diffing.",
     "type": "change",
     "added": 0,
-    "removed": 11,
+    "removed": 1,
     "sample_added": [],
     "sample_removed": [
-      "(PDF, 643 KB)",
-      "(PDF, 106 KB)",
-      "(PDF, 95 KB)",
-      "(PDF, 4.9 MB)",
-      "(PDF, 449 KB)",
-      "(PDF, 616 KB)",
-      "(PDF, 636 KB)",
-      "(PDF, 28 KB)",
-      "(PDF, 796 KB)",
-      "(PDF, 784 KB)",
-      "(PDF, 195 KB)"
+      "Vice-President calls upon youth to become creators of successful enterprises at Globa..."
     ],
-    "diff": "@@ -420,9 +420,6 @@\n ::\n-(PDF, 643 KB)\n NHAI-PIU-NSK \u2013 Pimpalgaon \u2013 Nashik \u2013 Gonde - Pimpri Sado (Km 380.000 to Km 460.000) section of NH-3 in the State of Maharashtra \u2013 Maharashtra Natural Gas Ltd.\u2019s (MNGL) Proposal for Laying of MDPE Gas Pipeline from i) Km. 417.890 to Km. 418.840 on LHS, ii) Km. 425.610 to Km. 425.875 on LHS & iii) Km. 439.230 to Km. 439.310 on RHS (Total Length \u2013 0.440 Km) along NH-3 and 06 nos. of Crossings at Km. 424.610, Km. 437.320, Km. 438.120, Km. 439.220, Km. 439.720 & Km. 441.220 across NH-3 in the State of Maharashtra.\n ::\n-(PDF, 106 KB)\n NHAI-PIU-NSK - Six Laning of Pimpalgaon-Nashik-Gonde Section of NH-03 from Km 380/00 to 440/00 in the State of Maharashtra \u2013 Maharashtra Natural Gas Ltd.\u2019s (MNGL) Proposal for Crossing of Gas Pipeline at Km. 406.100 across NH-3 in the State of Maharashtra\n ::\n-(PDF, 95 KB)\n O.M. dated 20th August, 2026 with draft SO Amendment in CMVR to address Automotive Glare\n@@ -431,30 +428,20 @@\n ::\n-(PDF, 4.9 MB)\n Criteria for allocation of funds for development of State Roads under the CRIF Act, 2000 - Amendments Reg.\n ::\n-(PDF, 1.0 MB)\n Criteria for allocation of funds for development of State Roads under the CRIF Act, 2000 - Reg.\n ::\n-(PDF, 449 KB)\n Revised Allocation of funds to the National Highways Authority of India (NHAI) for projects under National Highways (Original)-General during the Financial Year 2026-27.\n ::\n-(PDF, 616 KB)\n Revised Allocation and release of funds to the National Highways Authority of India (NHAI) for projects under National Highways (Original)-TSP during the Financial Year 2026-27.\n ::\n-(PDF, 636 KB)\n National Pledge against Drug Abuse\n ::\n-(PDF, 28 KB)\n Distribution of Consolidated Fee deposited in the All Indian Tourist Vehicles Permit among the States & territories on pro-rata basis for the month of July'2026\n ::\n-(PDF, 796 KB)\n Distribution of Consolidated Fee deposited in the National Permit Account among the States & territories on pro-rata basis for the month of July'26\n ::\n-(PDF, 784 KB)\n Compliance with Clause 14.15 of the Motor Vehicle Aggregator Guidelines, 2025 regarding display of voluntary tipping feature \u2013 Reg\n ::\n-(PDF, 195 KB)\n Instructions for dealing with Court Cases/ Applications claiming Solatium and Interest in compliance of the Hon\u2019ble Supreme Court Judgement dated 25.03.2026 in Supreme Court Judgement dated 25.03.2026 in Review Petition (Civil) No. 2528 of 2025 Review Petition (Civil) No. 2528 of 2025 titled National Highways Authority of India vs. Tarsem Singh and others-reg\n ::\n-(PDF, 1.7 MB)\n Entrustment of the NH-48 in the UT of New Delhi - regarding."
-  },
-  {
-    "ts": "2026-12-25T19:11:05+00:00",
-    "slug": "petroleum",
-    "name": "Petroleum and Natural Gas",
-    "url": "https://mopng.gov.in/en",
-    "type": "error",
-    "detail": "HTTPError: 404 Client Error: Not Found for url: https://mopng.gov.in/en"
-  },
-  {
-    "ts": "2026-12-25T19:11:06+00:00",
-    "slug": "mnre",
-    "name": "New and Renewable Energy",
-    "url": "https://mnre.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-25T19:11:08+00:00",
-    "slug": "dst",
-    "name": "Science and Technology",
-    "url": "https://dst.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-25T19:12:20+00:00",
-    "slug": "finmin",
-    "name": "Finance Ministry",
-    "url": "https://finmin.gov.in/",
-    "type": "error",
-    "detail": "ConnectTimeout: HTTPSConnectionPool(host='finmin.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='finmin.gov.in', port=443) at 0x7f74d485db80>, 'Connection to finmin.gov.in timed out. (connect timeout=30)'))"
-  },
-  {
-    "ts": "2026-12-25T19:12:22+00:00",
-    "slug": "commerce-dept",
-    "name": "Department of Commerce",
-    "url": "https://commerce.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-25T19:12:23+00:00",
-    "slug": "rbi-press",
-    "name": "RBI \u2014 press releases",
-    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
-    "notes": "Highest-yield page on the list for a business desk.",
-    "type": "change",
-    "added": 1,
-    "removed": 0,
-    "sample_added": [
-      "Dec 25, 2026"
-    ],
-    "sample_removed": [],
-    "diff": "@@ -95,2 +95,4 @@\n Press Releases\n+Dec 25, 2026\n+Reserve Bank of India \u2013 Bulletin Weekly Statistical Supplement \u2013 Extract\n Dec 24, 2026"
-  },
-  {
-    "ts": "2026-12-25T19:12:41+00:00",
-    "slug": "egazette",
-    "name": "eGazette \u2014 extraordinary",
-    "url": "https://egazette.gov.in/RecentUploads.aspx?Category=6",
-    "type": "error",
-    "detail": "SSLError: HTTPSConnectionPool(host='egazette.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
-  },
-  {
-    "ts": "2026-12-25T19:13:20+00:00",
-    "slug": "cbic",
-    "name": "CBIC \u2014 indirect taxes and customs",
-    "url": "https://www.cbic.gov.in/",
-    "type": "error",
-    "detail": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cbic.gov.in/\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "ts": "2026-12-25T19:13:41+00:00",
-    "slug": "trai",
-    "name": "TRAI",
-    "url": "https://www.trai.gov.in/",
-    "notes": "",
-    "type": "change",
-    "added": 1,
-    "removed": 1,
-    "sample_added": [
-      "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026"
-    ],
-    "sample_removed": [
-      "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026"
-    ],
-    "diff": "@@ -244,3 +244,3 @@\n 1st December 2026\n-TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026\n+Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026\n Explore"
+    "diff": "@@ -138,3 +138,2 @@\n LOK SABHA SPEAKER PAYS FLORAL TRIBUTES TO MAHAMANA PANDIT MADAN MOHAN MALAVIYA AND SH...\n-Vice-President calls upon youth to become creators of successful enterprises at Globa...\n LOK SABHA SPEAKER EXTENDS GREETINGS ON THE EVE OF CHRISTMAS"
   }
 ]

@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "ts": "2026-12-26T09:42:07+00:00",
+    "slug": "pib-releases",
+    "name": "PIB \u2014 release stream (reg 48)",
+    "url": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1",
+    "notes": "Primary government announcement wire. Timestamps are stripped before diffing.",
+    "type": "change",
+    "added": 10,
+    "removed": 9,
+    "sample_added": [
+      "India Takes Major Leap in Pension Reforms; \u2018One Pensioner, One Portal\u2019 to Bring Multiple Pension Services Under One Digi...",
+      "List of Pradhan Mantri Rashtriya Bal Puraskar 2026 Awardees",
+      "India Strengthens Energy Security, Expands Domestic Exploration and Accelerates Clean...",
+      "30 Years of PESA",
+      "Inauguration of Dynamic Hydrostatic Pressure Testing Facility for Valves and Taps, NT...",
+      "Department of Chemicals and Petrochemicals (DCPC) Strengthens Industrial Safety Aware...",
+      "Prime Minister pays tribute to the brave Sahibzades and Mata Gujri Ji on Veer Baal Di...",
+      "Capital Goods: Powering India\u2019s Industrial Growth",
+      "30 Years of PESA",
+      "Capital Goods: Powering India\u2019s Industrial Growth"
+    ],
+    "sample_removed": [
+      "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle",
+      "India Takes Major Leap in Pension Reforms; \u2018One Pensioner, One Portal\u2019 to Bring Multi...",
+      "Atal Ji\u2019s Birth Anniversary: Shivraj Singh Chouhan Announces \u20b9401 Crore for Rural Roa...",
+      "Union Home Minister and Minister of Cooperation Shri Amit Shah unveils the statue of ...",
+      "Vice-President participates in Pinchi Parivartan Samaroha in Bengaluru; highlights Ja...",
+      "LOK SABHA SPEAKER PAYS FLORAL TRIBUTES TO MAHAMANA PANDIT MADAN MOHAN MALAVIYA AND SH...",
+      "LOK SABHA SPEAKER EXTENDS GREETINGS ON THE EVE OF CHRISTMAS",
+      "Heritage, Arts and Tourism in 2026",
+      "Industrial Infrastructure: Building the Foundations of Manufacturing Growth"
+    ],
+    "diff": "@@ -129,3 +129,10 @@\n MOST VIEWED\n-DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle\n+India Takes Major Leap in Pension Reforms; \u2018One Pensioner, One Portal\u2019 to Bring Multiple Pension Services Under One Digi...\n+List of Pradhan Mantri Rashtriya Bal Puraskar 2026 Awardees\n+India Strengthens Energy Security, Expands Domestic Exploration and Accelerates Clean...\n+30 Years of PESA\n+Inauguration of Dynamic Hydrostatic Pressure Testing Facility for Valves and Taps, NT...\n+Department of Chemicals and Petrochemicals (DCPC) Strengthens Industrial Safety Aware...\n+Prime Minister pays tribute to the brave Sahibzades and Mata Gujri Ji on Veer Baal Di...\n+Capital Goods: Powering India\u2019s Industrial Growth\n MDoNER Convenes Brainstorming Session with Chief Secretaries of North Eastern States\n@@ -133,9 +140,5 @@\n Union Home Minister and Minister of Cooperation, Shri Amit Shah, pays tribute to form...\n-India Takes Major Leap in Pension Reforms; \u2018One Pensioner, One Portal\u2019 to Bring Multi...\n-Atal Ji\u2019s Birth Anniversary: Shivraj Singh Chouhan Announces \u20b9401 Crore for Rural Roa...\n-Union Home Minister and Minister of Cooperation Shri Amit Shah unveils the statue of ...\n-Vice-President participates in Pinchi Parivartan Samaroha in Bengaluru; highlights Ja...\n-LOK SABHA SPEAKER PAYS FLORAL TRIBUTES TO MAHAMANA PANDIT MADAN MOHAN MALAVIYA AND SH...\n-LOK SABHA SPEAKER EXTENDS GREETINGS ON THE EVE OF CHRISTMAS\n Latest Explainers\n+30 Years of PESA\n+Capital Goods: Powering India\u2019s Industrial Growth\n Her Progress, India\u2019s Progress\n@@ -143,4 +146,2 @@\n Pradhan Mantri Gram Sadak Yojana (PMGSY)\n-Heritage, Arts and Tourism in 2026\n-Industrial Infrastructure: Building the Foundations of Manufacturing Growth\n Media Corner"
+  },
+  {
+    "ts": "2026-12-26T09:42:15+00:00",
+    "slug": "pib-rss-releases",
+    "name": "PIB \u2014 releases RSS",
+    "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "type": "error",
+    "detail": "only 0 chars extracted (floor 100)"
+  }
+]

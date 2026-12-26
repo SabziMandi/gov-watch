@@ -1,44 +1,135 @@
 [
   {
-    "ts": "2026-12-26T09:42:07+00:00",
-    "slug": "pib-releases",
-    "name": "PIB \u2014 release stream (reg 48)",
-    "url": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1",
-    "notes": "Primary government announcement wire. Timestamps are stripped before diffing.",
-    "type": "change",
-    "added": 10,
-    "removed": 9,
-    "sample_added": [
-      "India Takes Major Leap in Pension Reforms; \u2018One Pensioner, One Portal\u2019 to Bring Multiple Pension Services Under One Digi...",
-      "List of Pradhan Mantri Rashtriya Bal Puraskar 2026 Awardees",
-      "India Strengthens Energy Security, Expands Domestic Exploration and Accelerates Clean...",
-      "30 Years of PESA",
-      "Inauguration of Dynamic Hydrostatic Pressure Testing Facility for Valves and Taps, NT...",
-      "Department of Chemicals and Petrochemicals (DCPC) Strengthens Industrial Safety Aware...",
-      "Prime Minister pays tribute to the brave Sahibzades and Mata Gujri Ji on Veer Baal Di...",
-      "Capital Goods: Powering India\u2019s Industrial Growth",
-      "30 Years of PESA",
-      "Capital Goods: Powering India\u2019s Industrial Growth"
-    ],
-    "sample_removed": [
-      "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle",
-      "India Takes Major Leap in Pension Reforms; \u2018One Pensioner, One Portal\u2019 to Bring Multi...",
-      "Atal Ji\u2019s Birth Anniversary: Shivraj Singh Chouhan Announces \u20b9401 Crore for Rural Roa...",
-      "Union Home Minister and Minister of Cooperation Shri Amit Shah unveils the statue of ...",
-      "Vice-President participates in Pinchi Parivartan Samaroha in Bengaluru; highlights Ja...",
-      "LOK SABHA SPEAKER PAYS FLORAL TRIBUTES TO MAHAMANA PANDIT MADAN MOHAN MALAVIYA AND SH...",
-      "LOK SABHA SPEAKER EXTENDS GREETINGS ON THE EVE OF CHRISTMAS",
-      "Heritage, Arts and Tourism in 2026",
-      "Industrial Infrastructure: Building the Foundations of Manufacturing Growth"
-    ],
-    "diff": "@@ -129,3 +129,10 @@\n MOST VIEWED\n-DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle\n+India Takes Major Leap in Pension Reforms; \u2018One Pensioner, One Portal\u2019 to Bring Multiple Pension Services Under One Digi...\n+List of Pradhan Mantri Rashtriya Bal Puraskar 2026 Awardees\n+India Strengthens Energy Security, Expands Domestic Exploration and Accelerates Clean...\n+30 Years of PESA\n+Inauguration of Dynamic Hydrostatic Pressure Testing Facility for Valves and Taps, NT...\n+Department of Chemicals and Petrochemicals (DCPC) Strengthens Industrial Safety Aware...\n+Prime Minister pays tribute to the brave Sahibzades and Mata Gujri Ji on Veer Baal Di...\n+Capital Goods: Powering India\u2019s Industrial Growth\n MDoNER Convenes Brainstorming Session with Chief Secretaries of North Eastern States\n@@ -133,9 +140,5 @@\n Union Home Minister and Minister of Cooperation, Shri Amit Shah, pays tribute to form...\n-India Takes Major Leap in Pension Reforms; \u2018One Pensioner, One Portal\u2019 to Bring Multi...\n-Atal Ji\u2019s Birth Anniversary: Shivraj Singh Chouhan Announces \u20b9401 Crore for Rural Roa...\n-Union Home Minister and Minister of Cooperation Shri Amit Shah unveils the statue of ...\n-Vice-President participates in Pinchi Parivartan Samaroha in Bengaluru; highlights Ja...\n-LOK SABHA SPEAKER PAYS FLORAL TRIBUTES TO MAHAMANA PANDIT MADAN MOHAN MALAVIYA AND SH...\n-LOK SABHA SPEAKER EXTENDS GREETINGS ON THE EVE OF CHRISTMAS\n Latest Explainers\n+30 Years of PESA\n+Capital Goods: Powering India\u2019s Industrial Growth\n Her Progress, India\u2019s Progress\n@@ -143,4 +146,2 @@\n Pradhan Mantri Gram Sadak Yojana (PMGSY)\n-Heritage, Arts and Tourism in 2026\n-Industrial Infrastructure: Building the Foundations of Manufacturing Growth\n Media Corner"
+    "ts": "2026-12-26T10:48:47+00:00",
+    "slug": "coal",
+    "name": "Coal",
+    "url": "https://coal.nic.in/",
+    "type": "error",
+    "detail": "ConnectionError: HTTPSConnectionPool(host='coal.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='coal.nic.in', port=443): Failed to resolve 'coal.nic.in' ([Errno -2] Name or service not known)\"))"
   },
   {
-    "ts": "2026-12-26T09:42:15+00:00",
-    "slug": "pib-rss-releases",
-    "name": "PIB \u2014 releases RSS",
-    "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "ts": "2026-12-26T10:49:06+00:00",
+    "slug": "heavy-industries",
+    "name": "Heavy Industries",
+    "url": "https://heavyindustries.gov.in/en",
     "type": "error",
-    "detail": "only 0 chars extracted (floor 100)"
+    "detail": "HTTPError: 404 Client Error: Not Found for url: https://heavyindustries.gov.in/en"
+  },
+  {
+    "ts": "2026-12-26T10:50:11+00:00",
+    "slug": "morth",
+    "name": "Road Transport and Highways",
+    "url": "https://morth.gov.in/",
+    "notes": "Hash-routed single-page app: fetched with a headless browser after the JS settles. The bare domain is used because the #/ fragment is never sent to the server.",
+    "type": "change",
+    "added": 0,
+    "removed": 1,
+    "sample_added": [],
+    "sample_removed": [
+      "(PDF, 512 KB)"
+    ],
+    "diff": "@@ -414,6 +414,4 @@\n ::\n-(PDF, 714 KB)\n Internal Complaints Committee (ICC) is re-constituted in accordance with the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act\n ::\n-(PDF, 512 KB)\n Revised Allocation of funds under MH-5054 under EAP and EAP counterpart schemes during the financial year 2026-27-reg."
+  },
+  {
+    "ts": "2026-12-26T10:50:21+00:00",
+    "slug": "rural",
+    "name": "Rural Development",
+    "url": "https://www.rural.gov.in/",
+    "type": "error",
+    "detail": "only 204 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2026-12-26T10:50:52+00:00",
+    "slug": "petroleum",
+    "name": "Petroleum and Natural Gas",
+    "url": "https://mopng.gov.in/en",
+    "type": "error",
+    "detail": "HTTPError: 404 Client Error: Not Found for url: https://mopng.gov.in/en"
+  },
+  {
+    "ts": "2026-12-26T10:50:53+00:00",
+    "slug": "mnre",
+    "name": "New and Renewable Energy",
+    "url": "https://mnre.gov.in/",
+    "type": "error",
+    "detail": "only 0 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2026-12-26T10:50:55+00:00",
+    "slug": "dst",
+    "name": "Science and Technology",
+    "url": "https://dst.gov.in/",
+    "type": "error",
+    "detail": "only 0 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2026-12-26T10:50:59+00:00",
+    "slug": "cag",
+    "name": "Comptroller and Auditor General",
+    "url": "https://cag.gov.in/en",
+    "notes": "Audit reports land here before they are tabled in the press.",
+    "type": "change",
+    "added": 0,
+    "removed": 0,
+    "sample_added": [],
+    "sample_removed": [],
+    "diff": "@@ -296,5 +296,5 @@\n 12-August, 2026\n+Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...\n+12-August, 2026\n Report No. 32 of 2026 - Compliance Audit on Taxation of Unexplained Transactions Under the Income Tax Act, 1961, Union ...\n-12-August, 2026\n-Report No. 8 of 2026 - Subject Specific Compliance Audit on Direct Tax Vivad se Vishwas Scheme, 2020, Union Government (...\n 02-April, 2026"
+  },
+  {
+    "ts": "2026-12-26T10:52:12+00:00",
+    "slug": "finmin",
+    "name": "Finance Ministry",
+    "url": "https://finmin.gov.in/",
+    "type": "error",
+    "detail": "ConnectTimeout: HTTPSConnectionPool(host='finmin.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='finmin.gov.in', port=443) at 0x7f540ef89c40>, 'Connection to finmin.gov.in timed out. (connect timeout=30)'))"
+  },
+  {
+    "ts": "2026-12-26T10:52:14+00:00",
+    "slug": "commerce-dept",
+    "name": "Department of Commerce",
+    "url": "https://commerce.gov.in/",
+    "type": "error",
+    "detail": "only 0 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2026-12-26T10:52:34+00:00",
+    "slug": "egazette",
+    "name": "eGazette \u2014 extraordinary",
+    "url": "https://egazette.gov.in/RecentUploads.aspx?Category=6",
+    "type": "error",
+    "detail": "SSLError: HTTPSConnectionPool(host='egazette.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+  },
+  {
+    "ts": "2026-12-26T10:53:32+00:00",
+    "slug": "trai",
+    "name": "TRAI",
+    "url": "https://www.trai.gov.in/",
+    "notes": "",
+    "type": "change",
+    "added": 7,
+    "removed": 11,
+    "sample_added": [
+      "TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026",
+      "Consumer Awareness Program at Dungarpur (Rajasthan) by Mount Abu International Ham Radio Club",
+      "Dungarpur, Rajasthan",
+      "Consumer Awareness Program at Barmer (Rajasthan) by P\\MRY Club, Rajasthan",
+      "Barmer, Rajasthan",
+      "Consumer Awareness Program at Mahisagar (Gujarat) by Jhalod Taluka Grahak Surksha Mandal Jhalod",
+      "Mahisagar, Gujarat"
+    ],
+    "sample_removed": [
+      "Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026",
+      "Consumer Awareness Program at Nandyal (Andhra Pradesh) by P.S.S. Educational Development Society",
+      "26/12/2026",
+      "Nandyal , Andhra Pradesh",
+      "Consumer Awareness Program at Morigaon (Assam) by Gram Vikas Parishad",
+      "26/12/2026",
+      "Morigaon, Assam",
+      "Consumer Awareness Program at Churu (Rajasthan) by Upbhokta Sanrakshan Samiti",
+      "26/12/2026",
+      "11:15 AM",
+      "Churu, Rajasthan"
+    ],
+    "diff": "@@ -217,5 +217,2 @@\n 24th December 2026\n-TRAI releases Telecom Subscription Report for the month of November 2026\n-Explore\n-24th December 2026\n TRAI Assesses Mobile Network Quality Across Khordha District, Odisha.\n@@ -225,2 +222,5 @@\n Explore\n+24th December 2026\n+TRAI releases Telecom Subscription Report for the month of November 2026\n+Explore\n 22nd December 2026\n@@ -244,3 +244,3 @@\n 1st December 2026\n-Press Release on Indian Telecom Services Performance Indicator Report for the Quarter ending September, 2026\n+TRAI releases The Standards of Quality of Service of Access (Wireline and Wireless) and Broadband (Wireline and Wireless) Service (Amendment) Regulations, 2026\n Explore\n@@ -251,23 +251,2 @@\n View All\n-Consumer Awareness Program at Nandyal (Andhra Pradesh) by P.S.S. Educational Development Society\n-Date :\n-26/12/2026\n-Time :\n-11:00 AM\n-Location :\n-Nandyal , Andhra Pradesh\n-Consumer Awareness Program at Morigaon (Assam) by Gram Vikas Parishad\n-Date :\n-26/12/2026\n-Time :\n-11:00 AM\n-Location :\n-Morigaon, Assam\n-Consumer Awareness Program at Churu (Rajasthan) by Upbhokta Sanrakshan Samiti\n-Date :\n-26/12/2026\n-Time :\n-11:15 AM\n-Location :\n-Churu, Rajasthan\n Consumer Awareness Program at Chandigarh (Chandigarh) by Radio Madhuban Community Society\n@@ -314,2 +293,9 @@\n Rajkot, Gujarat\n+Consumer Awareness Program at Dungarpur (Rajasthan) by Mount Abu International Ham Radio Club\n+Date :\n+29/12/2026\n+Time :\n+11:00 AM\n+Location :\n+Dungarpur, Rajasthan\n Consumer Awareness Program at Hardoi (Uttar Pradesh) by PMRY Club, UP\n@@ -321,2 +307,16 @@\n Hardoi , Uttar Pradesh\n+Consumer Awareness Program at Barmer (Rajasthan) by P\\MRY Club, Rajasthan\n+Date :\n+29/12/2026\n+Time :\n+11:00 AM\n+Location :\n+Barmer, Rajasthan\n+Consumer Awareness Program at Mahisagar (Gujarat) by Jhalod Taluka Grahak Surksha Mandal Jhalod\n+Date :\n+29/12/2026\n+Time :\n+11:00 AM\n+Location :\n+Mahisagar, Gujarat\n TRAI Dashboard"
   }
 ]

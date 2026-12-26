@@ -1,79 +1,21 @@
 [
   {
-    "ts": "2026-12-26T17:54:17+00:00",
-    "slug": "coal",
-    "name": "Coal",
-    "url": "https://coal.nic.in/",
-    "type": "error",
-    "detail": "ConnectionError: HTTPSConnectionPool(host='coal.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='coal.nic.in', port=443): Failed to resolve 'coal.nic.in' ([Errno -2] Name or service not known)\"))"
-  },
-  {
-    "ts": "2026-12-26T17:54:36+00:00",
-    "slug": "heavy-industries",
-    "name": "Heavy Industries",
-    "url": "https://heavyindustries.gov.in/en",
-    "type": "error",
-    "detail": "HTTPError: 404 Client Error: Not Found for url: https://heavyindustries.gov.in/en"
-  },
-  {
-    "ts": "2026-12-26T17:56:22+00:00",
-    "slug": "petroleum",
-    "name": "Petroleum and Natural Gas",
-    "url": "https://mopng.gov.in/en",
-    "type": "error",
-    "detail": "HTTPError: 404 Client Error: Not Found for url: https://mopng.gov.in/en"
-  },
-  {
-    "ts": "2026-12-26T17:56:23+00:00",
-    "slug": "mnre",
-    "name": "New and Renewable Energy",
-    "url": "https://mnre.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-26T17:56:25+00:00",
-    "slug": "dst",
-    "name": "Science and Technology",
-    "url": "https://dst.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-26T17:57:38+00:00",
-    "slug": "finmin",
-    "name": "Finance Ministry",
-    "url": "https://finmin.gov.in/",
-    "type": "error",
-    "detail": "ConnectTimeout: HTTPSConnectionPool(host='finmin.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='finmin.gov.in', port=443) at 0x7f1661cfda90>, 'Connection to finmin.gov.in timed out. (connect timeout=30)'))"
-  },
-  {
-    "ts": "2026-12-26T17:57:40+00:00",
-    "slug": "commerce-dept",
-    "name": "Department of Commerce",
-    "url": "https://commerce.gov.in/",
-    "type": "error",
-    "detail": "only 0 chars extracted (floor 400)"
-  },
-  {
-    "ts": "2026-12-26T17:58:11+00:00",
-    "slug": "egazette",
-    "name": "eGazette \u2014 extraordinary",
-    "url": "https://egazette.gov.in/RecentUploads.aspx?Category=6",
-    "type": "error",
-    "detail": "SSLError: HTTPSConnectionPool(host='egazette.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
-  },
-  {
-    "ts": "2026-12-26T17:59:09+00:00",
-    "slug": "trai",
-    "name": "TRAI",
-    "url": "https://www.trai.gov.in/",
-    "notes": "",
+    "ts": "2026-12-26T20:46:00+00:00",
+    "slug": "pib-rss-releases",
+    "name": "PIB \u2014 releases RSS",
+    "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "notes": "Hindi feed, but full untruncated headlines with a direct link per release. PIB ignores the Lang parameter and serves from the session; the English listing page is watched separately as pib-releases.",
     "type": "change",
-    "added": 0,
-    "removed": 0,
-    "sample_added": [],
-    "sample_removed": [],
-    "diff": "@@ -293,9 +293,2 @@\n Rajkot, Gujarat\n-Consumer Awareness Program at Dungarpur (Rajasthan) by Mount Abu International Ham Radio Club\n-Date :\n-29/12/2026\n-Time :\n-11:00 AM\n-Location :\n-Dungarpur, Rajasthan\n Consumer Awareness Program at Hardoi (Uttar Pradesh) by PMRY Club, UP\n@@ -321,2 +314,9 @@\n Mahisagar, Gujarat\n+Consumer Awareness Program at Dungarpur (Rajasthan) by Mount Abu International Ham Radio Club\n+Date :\n+29/12/2026\n+Time :\n+11:00 AM\n+Location :\n+Dungarpur, Rajasthan\n TRAI Dashboard"
+    "added": 2,
+    "removed": 2,
+    "sample_added": [
+      "\u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u0935\u0940\u0930 \u092c\u093e\u0932 \u0926\u093f\u0935\u0938 2026 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e \u0915\u093e \u0928\u0908 \u0926\u093f\u0932\u094d\u0932\u0940 \u0915\u0947 \u092d\u093e\u0930\u0924 \u092e\u0902\u0921\u092a\u092e \u092e\u0947\u0902 \u0906\u092f\u094b\u091c\u0928",
+      "    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355598"
+    ],
+    "sample_removed": [
+      "\u092a\u0942\u0902\u091c\u0940\u0917\u0924 \u0935\u0938\u094d\u0924\u0941\u090f\u0902: \u092d\u093e\u0930\u0924 \u0915\u0940 \u0914\u0926\u094d\u092f\u094b\u0917\u093f\u0915 \u092a\u094d\u0930\u0917\u0924\u093f \u0915\u0940 \u0936\u0915\u094d\u0924\u093f",
+      "    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355431"
+    ],
+    "diff": "@@ -2,2 +2,4 @@\n     https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355583\n+\u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u0935\u0940\u0930 \u092c\u093e\u0932 \u0926\u093f\u0935\u0938 2026 \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e \u0915\u093e \u0928\u0908 \u0926\u093f\u0932\u094d\u0932\u0940 \u0915\u0947 \u092d\u093e\u0930\u0924 \u092e\u0902\u0921\u092a\u092e \u092e\u0947\u0902 \u0906\u092f\u094b\u091c\u0928\n+    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355598\n \u092f\u0941\u0935\u093e \u0915\u093e\u0930\u094d\u092f\u0915\u094d\u0930\u092e \u0914\u0930 \u0916\u0947\u0932 \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f \u0928\u0947 \u0926\u0947\u0939\u0930\u093e\u0926\u0942\u0928 \u092e\u0947\u0902 \u0909\u0924\u094d\u0924\u0930\u093e\u0916\u0902\u0921 \u092e\u093e\u092f \u092d\u093e\u0930\u0924 \u092f\u0941\u0935\u093e \u0938\u094d\u0935\u092f\u0902\u0938\u0947\u0935\u0915 \u0938\u092e\u094d\u092e\u0947\u0932\u0928 \u0915\u093e \u0906\u092f\u094b\u091c\u0928 \u0915\u093f\u092f\u093e\n@@ -38,3 +40 @@\n     https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355434\n-\u092a\u0942\u0902\u091c\u0940\u0917\u0924 \u0935\u0938\u094d\u0924\u0941\u090f\u0902: \u092d\u093e\u0930\u0924 \u0915\u0940 \u0914\u0926\u094d\u092f\u094b\u0917\u093f\u0915 \u092a\u094d\u0930\u0917\u0924\u093f \u0915\u0940 \u0936\u0915\u094d\u0924\u093f\n-    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355431"
   }
 ]

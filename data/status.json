@@ -675,15 +675,15 @@
     "url": "https://mopng.gov.in/en"
   },
   "pib-releases": {
-    "chars": 5886,
+    "chars": 5843,
     "checked_url": true,
     "error": "",
     "fails": 0,
-    "last_change": "2026-12-31T22:36:20+00:00",
-    "last_check": "2027-01-01T03:42:38+00:00",
+    "last_change": "2027-01-01T12:31:37+00:00",
+    "last_check": "2027-01-01T12:31:37+00:00",
     "name": "PIB \u2014 release stream (reg 48)",
     "notes": "Primary government announcement wire. Timestamps are stripped before diffing.",
-    "state": "unchanged",
+    "state": "changed",
     "tier": "hourly",
     "url": "https://www.pib.gov.in/indexd.aspx?reg=48&lang=1"
   },
@@ -700,12 +700,12 @@
     "url": "https://pib.gov.in/RssMain.aspx?ModId=10&Lang=1&Regid=3"
   },
   "pib-rss-releases": {
-    "chars": 3392,
+    "chars": 3542,
     "checked_url": false,
     "error": "",
     "fails": 0,
-    "last_change": "2027-01-01T03:43:18+00:00",
-    "last_check": "2027-01-01T03:42:42+00:00",
+    "last_change": "2027-01-01T12:31:44+00:00",
+    "last_check": "2027-01-01T12:31:37+00:00",
     "name": "PIB \u2014 releases RSS",
     "notes": "Hindi feed, but full untruncated headlines with a direct link per release. PIB ignores the Lang parameter and serves from the session; the English listing page is watched separately as pib-releases.",
     "state": "changed",

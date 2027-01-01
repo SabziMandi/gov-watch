@@ -1,25 +1,338 @@
 [
   {
-    "ts": "2027-01-01T03:43:18+00:00",
-    "slug": "pib-rss-releases",
-    "name": "PIB \u2014 releases RSS",
-    "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-    "notes": "Hindi feed, but full untruncated headlines with a direct link per release. PIB ignores the Lang parameter and serves from the session; the English listing page is watched separately as pib-releases.",
+    "ts": "2027-01-01T12:07:53+00:00",
+    "slug": "moca-circulars",
+    "name": "Civil Aviation \u2014 circulars",
+    "url": "https://www.civilaviation.gov.in/ministry-documents/circulars/archive-document",
+    "type": "error",
+    "detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.civilaviation.gov.in/ministry-documents/circulars/archive-document"
+  },
+  {
+    "ts": "2027-01-01T12:08:27+00:00",
+    "slug": "moca-notifications",
+    "name": "Civil Aviation \u2014 notifications",
+    "url": "https://www.civilaviation.gov.in/ministry-documents/notifications/archive-document",
+    "type": "error",
+    "detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.civilaviation.gov.in/ministry-documents/notifications/archive-document"
+  },
+  {
+    "ts": "2027-01-01T12:09:03+00:00",
+    "slug": "moca-orders",
+    "name": "Civil Aviation \u2014 orders",
+    "url": "https://www.civilaviation.gov.in/ministry-documents/orders-documents/archive-document",
+    "type": "error",
+    "detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.civilaviation.gov.in/ministry-documents/orders-documents/archive-document"
+  },
+  {
+    "ts": "2027-01-01T12:09:30+00:00",
+    "slug": "coal",
+    "name": "Coal",
+    "url": "https://coal.nic.in/",
+    "type": "error",
+    "detail": "ConnectionError: HTTPSConnectionPool(host='coal.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='coal.nic.in', port=443): Failed to resolve 'coal.nic.in' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "ts": "2027-01-01T12:09:48+00:00",
+    "slug": "heavy-industries",
+    "name": "Heavy Industries",
+    "url": "https://heavyindustries.gov.in/en",
+    "type": "error",
+    "detail": "HTTPError: 404 Client Error: Not Found for url: https://heavyindustries.gov.in/en"
+  },
+  {
+    "ts": "2027-01-01T12:09:57+00:00",
+    "slug": "mohua",
+    "name": "Housing and Urban Affairs",
+    "url": "https://www.mohua.gov.in/",
+    "notes": "",
     "type": "change",
-    "added": 4,
-    "removed": 4,
+    "added": 1,
+    "removed": 1,
     "sample_added": [
-      "\u092a\u094d\u0930\u0938\u093e\u0930 \u092d\u093e\u0930\u0924\u0940 \u0915\u0947 \u092a\u0940\u092c\u0940-\u0936\u092c\u094d\u0926 \u0928\u0947 \u092d\u093e\u0930\u0924 \u0915\u0940 \u0935\u093f\u0915\u093e\u0938 \u092f\u093e\u0924\u094d\u0930\u093e \u0915\u094b \u0926\u093f\u0916\u093e\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0926\u0947\u0936 \u092d\u0930 \u092e\u0947\u0902 \u092b\u094b\u091f\u094b\u0917\u094d\u0930\u093e\u092b\u0940 \u0915\u0949\u0928\u094d\u091f\u0947\u0938\u094d\u091f 'Republic@78' \u0936\u0941\u0930\u0942 \u0915\u093f\u092f\u093e",
-      "    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357998",
-      "\u0935\u0930\u094d\u0937\u093e\u0902\u0924 \u0938\u092e\u0940\u0915\u094d\u0937\u093e 2026",
-      "    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357999"
+      "National Review Meeting for PRAGATI-50"
     ],
     "sample_removed": [
-      "\u092a\u093f\u091b\u0932\u0947 \u090f\u0915 \u0926\u0936\u0915 \u092e\u0947\u0902 \u092a\u0940\u090f\u0932\u0906\u0908 \u092f\u094b\u091c\u0928\u093e\u0913\u0902 \u0915\u0940 \u092c\u0926\u094c\u0932\u0924 \u0907\u0932\u0947\u0915\u094d\u091f\u094d\u0930\u0949\u0928\u093f\u0915\u094d\u0938 \u0909\u0924\u094d\u092a\u093e\u0926\u0928 \u092e\u0947\u0902 7 \u0917\u0941\u0928\u093e \u0914\u0930 \u0928\u093f\u0930\u094d\u092f\u093e\u0924 \u092e\u0947\u0902 11 \u0917\u0941\u0928\u093e \u0915\u0940 \u0935\u0943\u0926\u094d\u0927\u093f \u0939\u0941\u0908 \u0939\u0948",
-      "    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357845",
-      "\u0938\u0930\u0915\u093e\u0930 \u0928\u0947 \u090f\u0906\u0908 \u0938\u0947 \u091c\u0941\u0921\u093c\u0947 \u092c\u0926\u0932\u093e\u0935\u094b\u0902 \u0915\u094b \u0926\u0947\u0916\u0924\u0947 \u0939\u0941\u090f \u090f\u0906\u0908 \u0936\u093e\u0938\u0928, \u0930\u094b\u091c\u093c\u0917\u093e\u0930 \u0938\u0941\u0930\u0915\u094d\u0937\u093e \u0914\u0930 \u0936\u094d\u0930\u092e \u092c\u0932 \u0915\u0940 \u0924\u0948\u092f\u093e\u0930\u0940 \u0915\u094b \u092e\u091c\u093c\u092c\u0942\u0924 \u0915\u093f\u092f\u093e",
-      "    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357750"
+      "LIGHT HOUSE PROJECTS UNDER GLOBAL HOUSING TECHNOLOGY CHALLENGE"
     ],
-    "diff": "@@ -12,2 +12,4 @@\n     https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357862\n+\u092a\u094d\u0930\u0938\u093e\u0930 \u092d\u093e\u0930\u0924\u0940 \u0915\u0947 \u092a\u0940\u092c\u0940-\u0936\u092c\u094d\u0926 \u0928\u0947 \u092d\u093e\u0930\u0924 \u0915\u0940 \u0935\u093f\u0915\u093e\u0938 \u092f\u093e\u0924\u094d\u0930\u093e \u0915\u094b \u0926\u093f\u0916\u093e\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0926\u0947\u0936 \u092d\u0930 \u092e\u0947\u0902 \u092b\u094b\u091f\u094b\u0917\u094d\u0930\u093e\u092b\u0940 \u0915\u0949\u0928\u094d\u091f\u0947\u0938\u094d\u091f 'Republic@78' \u0936\u0941\u0930\u0942 \u0915\u093f\u092f\u093e\n+    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357998\n \u092d\u093e\u0930\u0924 \u0915\u0940 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u092a\u0924\u093f \u0915\u0940 \u0928\u0935 \u0935\u0930\u094d\u0937 \u0915\u0940 \u092a\u0942\u0930\u094d\u0935 \u0938\u0902\u0927\u094d\u092f\u093e \u092a\u0930 \u0936\u0941\u092d\u0915\u093e\u092e\u0928\u093e\u090f\u0902\n@@ -34,7 +36,5 @@\n     https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357832\n+\u0935\u0930\u094d\u0937\u093e\u0902\u0924 \u0938\u092e\u0940\u0915\u094d\u0937\u093e 2026\n+    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357999\n \u0938\u0930\u0915\u093e\u0930 \u0928\u0947 \u0921\u0940\u092a \u091f\u0947\u0915 \u0938\u094d\u091f\u093e\u0930\u094d\u091f\u0905\u092a \u0907\u0915\u094b\u0938\u093f\u0938\u094d\u091f\u092e \u0915\u094b \u092e\u091c\u092c\u0942\u0924 \u0915\u093f\u092f\u093e\n     https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357836\n-\u092a\u093f\u091b\u0932\u0947 \u090f\u0915 \u0926\u0936\u0915 \u092e\u0947\u0902 \u092a\u0940\u090f\u0932\u0906\u0908 \u092f\u094b\u091c\u0928\u093e\u0913\u0902 \u0915\u0940 \u092c\u0926\u094c\u0932\u0924 \u0907\u0932\u0947\u0915\u094d\u091f\u094d\u0930\u0949\u0928\u093f\u0915\u094d\u0938 \u0909\u0924\u094d\u092a\u093e\u0926\u0928 \u092e\u0947\u0902 7 \u0917\u0941\u0928\u093e \u0914\u0930 \u0928\u093f\u0930\u094d\u092f\u093e\u0924 \u092e\u0947\u0902 11 \u0917\u0941\u0928\u093e \u0915\u0940 \u0935\u0943\u0926\u094d\u0927\u093f \u0939\u0941\u0908 \u0939\u0948\n-    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357845\n-\u0938\u0930\u0915\u093e\u0930 \u0928\u0947 \u090f\u0906\u0908 \u0938\u0947 \u091c\u0941\u0921\u093c\u0947 \u092c\u0926\u0932\u093e\u0935\u094b\u0902 \u0915\u094b \u0926\u0947\u0916\u0924\u0947 \u0939\u0941\u090f \u090f\u0906\u0908 \u0936\u093e\u0938\u0928, \u0930\u094b\u091c\u093c\u0917\u093e\u0930 \u0938\u0941\u0930\u0915\u094d\u0937\u093e \u0914\u0930 \u0936\u094d\u0930\u092e \u092c\u0932 \u0915\u0940 \u0924\u0948\u092f\u093e\u0930\u0940 \u0915\u094b \u092e\u091c\u093c\u092c\u0942\u0924 \u0915\u093f\u092f\u093e\n-    https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357750"
+    "diff": "@@ -204,2 +204,4 @@\n Press Release\n+National Review Meeting for PRAGATI-50\n+Press Release\n Shri Manohar Lal Chairs Parliamentary Consultative Committee Meeting on Pradhan Mantri Awas Yojana\u2013Urban\n@@ -209,4 +211,2 @@\n METRO RAIL NETWORK ACROSS THE COUNTRY\n-Press Release\n-LIGHT HOUSE PROJECTS UNDER GLOBAL HOUSING TECHNOLOGY CHALLENGE\n View more"
+  },
+  {
+    "ts": "2027-01-01T12:10:27+00:00",
+    "slug": "mib",
+    "name": "Information and Broadcasting",
+    "url": "https://www.mib.gov.in/",
+    "notes": "",
+    "type": "change",
+    "added": 9,
+    "removed": 10,
+    "sample_added": [
+      "1.58 \u092e\u0947\u0917\u093e \u092c\u093e\u0907\u091f |",
+      "\u092d\u093e\u0930\u0924 \u092e\u0947\u0902 \u090f\u092e\u090f\u0938\u0913 \u0926\u094d\u0935\u093e\u0930\u093e \u0924\u0948\u0928\u093e\u0924 \u0938\u0940\u090f\u090f\u0938 \u0914\u0930 \u090f\u0938\u090f\u092e\u090f\u0938 \u0915\u093e \u0935\u093f\u0935\u0930\u0923 \u092e\u093e\u0902\u0917\u093e \u0917\u092f\u093e \u0939\u0948\u0964",
+      "18-05-2026",
+      "143.53 \u0915\u093f\u0932\u094b\u092c\u093e\u0907\u091f |",
+      "\u0928\u093f\u091c\u0940 \u090f\u092b\u090f\u092e \u0930\u0947\u0921\u093f\u092f\u094b \u0938\u0947 \u0938\u0902\u092c\u0902\u0927\u093f\u0924 \u0936\u093f\u0915\u093e\u092f\u0924\u094b\u0902/\u0938\u092e\u0938\u094d\u092f\u093e\u0913\u0902 \u0915\u0940 \u091c\u093e\u0902\u091a \u0915\u0947 \u0932\u093f\u090f \u0905\u0902\u0924\u0930-\u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f\u0940\u2026",
+      "\u0906\u0908\u0906\u0908\u090f\u092e\u0938\u0940 \u0928\u0947 \u0936\u0948\u0915\u094d\u0937\u0923\u093f\u0915 \u0938\u0924\u094d\u0930 2026-27 \u0915\u0947 \u0932\u093f\u090f \u092a\u0940\u090f\u091a\u0921\u0940 \u092a\u094d\u0930\u0935\u0947\u0936 \u0915\u0940 \u0918\u094b\u0937\u0923\u093e \u0915\u0940; \u0906\u0935\u0947\u0926\u0928 1 \u091c\u0928\u0935\u0930\u0940 \u0938\u0947 \u0936\u0941\u0930\u0942 \u0939\u094b\u0902\u0917\u0947",
+      "\u092a\u094d\u0930\u0938\u093e\u0930 \u092d\u093e\u0930\u0924\u0940 \u0915\u0947 \u092a\u0940\u092c\u0940-\u0936\u092c\u094d\u0926 \u0928\u0947 \u092d\u093e\u0930\u0924 \u0915\u0940 \u0935\u093f\u0915\u093e\u0938 \u092f\u093e\u0924\u094d\u0930\u093e \u0915\u094b \u0926\u093f\u0916\u093e\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0926\u0947\u0936 \u092d\u0930 \u092e\u0947\u0902 \u092b\u094b\u091f\u094b\u0917\u094d\u0930\u093e\u092b\u0940 \u0915\u0949\u0928\u094d\u091f\u0947\u0938\u094d\u091f 'Republic@78' \u0936\u0941\u0930\u0942 \u0915\u093f\u092f\u093e",
+      "\u0915\u0947\u0902\u0926\u094d\u0930\u0940\u092f \u0938\u0942\u091a\u0928\u093e \u0914\u0930 \u092a\u094d\u0930\u0938\u093e\u0930\u0923 \u092e\u0902\u0924\u094d\u0930\u0940 \u0936\u094d\u0930\u0940 \u0905\u0936\u094d\u0935\u093f\u0928\u0940 \u0935\u0948\u0937\u094d\u0923\u0935 \u0928\u0947 \u092d\u093e\u0930\u0924 \u0938\u0930\u0915\u093e\u0930 \u0915\u0947 \u0915\u0948\u0932\u0947\u0902\u0921\u0930 2027 \u0915\u093e \u0905\u0928\u093e\u0935\u0930\u0923 \u0915\u093f\u092f\u093e",
+      "01 \u091c\u0928\u0935\u0930\u0940 2027"
+    ],
+    "sample_removed": [
+      "73\u0935\u0947\u0902 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u092b\u093f\u0932\u094d\u092e \u092a\u0941\u0930\u0938\u094d\u0915\u093e\u0930, 2025 \u0915\u0947 \u0932\u093f\u090f \u092a\u094d\u0930\u0935\u093f\u0937\u094d\u091f\u093f\u092f\u093e\u0902 \u0936\u0941\u0930\u0942 \u0939\u094b \u0917\u0908 \u0939\u0948\u0902\u0964",
+      "03-12-2026",
+      "| 73\u0935\u0947\u0902 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u092b\u093f\u0932\u094d\u092e \u092a\u0941\u0930\u0938\u094d\u0915\u093e\u0930, 2025 \u0915\u0947 \u0932\u093f\u090f \u092a\u094d\u0930\u0935\u093f\u0937\u094d\u091f\u093f\u092f\u093e\u0902 \u0936\u0941\u0930\u0942 \u0939\u094b \u0917\u0908 \u0939\u0948\u0902\u0964",
+      "\u0938\u0930\u0915\u093e\u0930 \u0928\u0947 \u0915\u094d\u0937\u0947\u0924\u094d\u0930\u0940\u092f \u0914\u0930 \u0938\u094d\u0925\u093e\u0928\u0940\u092f \u0915\u0902\u091f\u0947\u0902\u091f \u0924\u0915 \u0921\u093f\u091c\u093f\u091f\u0932 \u092a\u0939\u0941\u0902\u091a \u092c\u0922\u093c\u093e\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0928\u094d\u092f\u0942\u091c\u093c\u0911\u0928\u090f\u092f\u0930 \u0914\u0930 \u0935\u0947\u0935\u094d\u0938 \u0913\u091f\u0940\u091f\u0940 \u0910\u092a \u092a\u0930 \u0906\u0915\u093e\u0936\u0935\u093e\u0923\u0940 \u0915\u0947 281 \u091a\u0948\u0928\u0932 \u0909\u092a\u0932\u092c\u094d\u0927 \u0915\u0930\u093e\u090f",
+      "\u0935\u0930\u094d\u0924\u092e\u093e\u0928 \u0906\u0908\u091f\u0940 \u0928\u093f\u092f\u092e\u093e\u0935\u0932\u0940, 2021 \u0915\u0947 \u092a\u094d\u0930\u093e\u0935\u0927\u093e\u0928\u094b\u0902 \u0915\u0947 \u0924\u0939\u0924 \u0913\u091f\u0940\u091f\u0940 \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0906\u092f\u0941-\u0906\u0927\u093e\u0930\u093f\u0924 \u0935\u0930\u094d\u0917\u0940\u0915\u0930\u0923, \u0906\u091a\u093e\u0930 \u0938\u0902\u0939\u093f\u0924\u093e \u0914\u0930 \u0924\u094d\u0930\u093f-\u0938\u094d\u0924\u0930\u0940\u092f \u0936\u093f\u0915\u093e\u092f\u0924 \u0928\u093f\u0935\u093e\u0930\u0923 \u092a\u094d\u0930\u0923\u093e\u0932\u0940 \u0915\u0947 \u0926\u093e\u092f\u0930\u0947 \u092e\u0947\u0902",
+      "\u0908 - \u092c\u0941\u0915\u094d\u0938",
+      "11.19 \u092e\u0947\u0917\u093e \u092c\u093e\u0907\u091f |",
+      "30-12-2026",
+      "\u092e\u0928 \u0915\u0940 \u092c\u093e\u0924 \u0928\u0935\u0902\u092c\u0930 2026",
+      "31 \u0926\u093f\u0938\u092e\u094d\u092c\u0930 2026"
+    ],
+    "diff": "@@ -51,3 +51,2 @@\n \u0918\u094b\u0937\u0923\u093e\u090f\u0902\n-73\u0935\u0947\u0902 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u092b\u093f\u0932\u094d\u092e \u092a\u0941\u0930\u0938\u094d\u0915\u093e\u0930, 2025 \u0915\u0947 \u0932\u093f\u090f \u092a\u094d\u0930\u0935\u093f\u0937\u094d\u091f\u093f\u092f\u093e\u0902 \u0936\u0941\u0930\u0942 \u0939\u094b \u0917\u0908 \u0939\u0948\u0902\u0964\n 3.11 \u092e\u0947\u0917\u093e \u092c\u093e\u0907\u091f |\n@@ -60,2 +59,4 @@\n #11YearsofJanDhan\n+1.58 \u092e\u0947\u0917\u093e \u092c\u093e\u0907\u091f |\n+\u092d\u093e\u0930\u0924 \u092e\u0947\u0902 \u090f\u092e\u090f\u0938\u0913 \u0926\u094d\u0935\u093e\u0930\u093e \u0924\u0948\u0928\u093e\u0924 \u0938\u0940\u090f\u090f\u0938 \u0914\u0930 \u090f\u0938\u090f\u092e\u090f\u0938 \u0915\u093e \u0935\u093f\u0935\u0930\u0923 \u092e\u093e\u0902\u0917\u093e \u0917\u092f\u093e \u0939\u0948\u0964\n Pause\n@@ -104,4 +105,2 @@\n \u0928\u092f\u093e \u0915\u094d\u092f\u093e \u0939\u0948\n-03-12-2026\n-| 73\u0935\u0947\u0902 \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u092b\u093f\u0932\u094d\u092e \u092a\u0941\u0930\u0938\u094d\u0915\u093e\u0930, 2025 \u0915\u0947 \u0932\u093f\u090f \u092a\u094d\u0930\u0935\u093f\u0937\u094d\u091f\u093f\u092f\u093e\u0902 \u0936\u0941\u0930\u0942 \u0939\u094b \u0917\u0908 \u0939\u0948\u0902\u0964\n 13-11-2026\n@@ -158,2 +157,6 @@\n \u092c\u094d\u0930\u0949\u0921\u0915\u093e\u0938\u094d\u091f \u0915\u0902\u091f\u0947\u0902\u091f \u0914\u0930 \u0924\u0915\u0928\u0940\u0915\u0940 \u092a\u0948\u0930\u093e\u092e\u0940\u091f\u0930 \u0935 \u092e\u093e\u0928\u0915\u094b\u0902 \u0915\u0940 \u0928\u093f\u0917\u0930\u093e\u0928\u0940 \u0915\u0947 \u0938\u0902\u092c\u0902\u0927 \u092e\u0947\u0902 \u090f\u0921\u0935\u093e\u0907\u091c\u093c\u0930\u0940\n+18-05-2026\n+|\n+143.53 \u0915\u093f\u0932\u094b\u092c\u093e\u0907\u091f |\n+\u0928\u093f\u091c\u0940 \u090f\u092b\u090f\u092e \u0930\u0947\u0921\u093f\u092f\u094b \u0938\u0947 \u0938\u0902\u092c\u0902\u0927\u093f\u0924 \u0936\u093f\u0915\u093e\u092f\u0924\u094b\u0902/\u0938\u092e\u0938\u094d\u092f\u093e\u0913\u0902 \u0915\u0940 \u091c\u093e\u0902\u091a \u0915\u0947 \u0932\u093f\u090f \u0905\u0902\u0924\u0930-\u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f\u0940\u2026\n View More\n@@ -162,11 +165,9 @@\n \u092a\u094d\u0930\u0947\u0938 \u092a\u094d\u0930\u0915\u093e\u0936\u0928\u0940\n+\u0906\u0908\u0906\u0908\u090f\u092e\u0938\u0940 \u0928\u0947 \u0936\u0948\u0915\u094d\u0937\u0923\u093f\u0915 \u0938\u0924\u094d\u0930 2026-27 \u0915\u0947 \u0932\u093f\u090f \u092a\u0940\u090f\u091a\u0921\u0940 \u092a\u094d\u0930\u0935\u0947\u0936 \u0915\u0940 \u0918\u094b\u0937\u0923\u093e \u0915\u0940; \u0906\u0935\u0947\u0926\u0928 1 \u091c\u0928\u0935\u0930\u0940 \u0938\u0947 \u0936\u0941\u0930\u0942 \u0939\u094b\u0902\u0917\u0947\n+\u092a\u094d\u0930\u0947\u0938 \u092a\u094d\u0930\u0915\u093e\u0936\u0928\u0940\n+\u092a\u094d\u0930\u0938\u093e\u0930 \u092d\u093e\u0930\u0924\u0940 \u0915\u0947 \u092a\u0940\u092c\u0940-\u0936\u092c\u094d\u0926 \u0928\u0947 \u092d\u093e\u0930\u0924 \u0915\u0940 \u0935\u093f\u0915\u093e\u0938 \u092f\u093e\u0924\u094d\u0930\u093e \u0915\u094b \u0926\u093f\u0916\u093e\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0926\u0947\u0936 \u092d\u0930 \u092e\u0947\u0902 \u092b\u094b\u091f\u094b\u0917\u094d\u0930\u093e\u092b\u0940 \u0915\u0949\u0928\u094d\u091f\u0947\u0938\u094d\u091f 'Republic@78' \u0936\u0941\u0930\u0942 \u0915\u093f\u092f\u093e\n+\u092a\u094d\u0930\u0947\u0938 \u092a\u094d\u0930\u0915\u093e\u0936\u0928\u0940\n+\u0915\u0947\u0902\u0926\u094d\u0930\u0940\u092f \u0938\u0942\u091a\u0928\u093e \u0914\u0930 \u092a\u094d\u0930\u0938\u093e\u0930\u0923 \u092e\u0902\u0924\u094d\u0930\u0940 \u0936\u094d\u0930\u0940 \u0905\u0936\u094d\u0935\u093f\u0928\u0940 \u0935\u0948\u0937\u094d\u0923\u0935 \u0928\u0947 \u092d\u093e\u0930\u0924 \u0938\u0930\u0915\u093e\u0930 \u0915\u0947 \u0915\u0948\u0932\u0947\u0902\u0921\u0930 2027 \u0915\u093e \u0905\u0928\u093e\u0935\u0930\u0923 \u0915\u093f\u092f\u093e\n+\u092a\u094d\u0930\u0947\u0938 \u092a\u094d\u0930\u0915\u093e\u0936\u0928\u0940\n \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u090f\u0906\u0908 \u0915\u094c\u0936\u0932 \u0935\u093f\u0915\u093e\u0938 \u092a\u0939\u0932 \u0915\u0947 \u0905\u0902\u0924\u0930\u094d\u0917\u0924 \u0918\u094b\u0937\u093f\u0924 15,000 \u091b\u093e\u0924\u094d\u0930\u0935\u0943\u0924\u094d\u0924\u093f\u092f\u094b\u0902 \u0915\u0947 \u0932\u093f\u090f \u0926\u0947\u0936\u092d\u0930 \u092e\u0947\u0902 87,000 \u0938\u0947 \u0905\u0927\u093f\u0915 \u0932\u094b\u0917\u094b\u0902 \u0928\u0947 \u092a\u0902\u091c\u0940\u0915\u0930\u0923 \u0915\u0930\u093e\u092f\u093e\n-\u092a\u094d\u0930\u0947\u0938 \u092a\u094d\u0930\u0915\u093e\u0936\u0928\u0940\n-\u0938\u0930\u0915\u093e\u0930 \u0928\u0947 \u0915\u094d\u0937\u0947\u0924\u094d\u0930\u0940\u092f \u0914\u0930 \u0938\u094d\u0925\u093e\u0928\u0940\u092f \u0915\u0902\u091f\u0947\u0902\u091f \u0924\u0915 \u0921\u093f\u091c\u093f\u091f\u0932 \u092a\u0939\u0941\u0902\u091a \u092c\u0922\u093c\u093e\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0928\u094d\u092f\u0942\u091c\u093c\u0911\u0928\u090f\u092f\u0930 \u0914\u0930 \u0935\u0947\u0935\u094d\u0938 \u0913\u091f\u0940\u091f\u0940 \u0910\u092a \u092a\u0930 \u0906\u0915\u093e\u0936\u0935\u093e\u0923\u0940 \u0915\u0947 281 \u091a\u0948\u0928\u0932 \u0909\u092a\u0932\u092c\u094d\u0927 \u0915\u0930\u093e\u090f\n-\u092a\u094d\u0930\u0947\u0938 \u092a\u094d\u0930\u0915\u093e\u0936\u0928\u0940\n-\u0935\u0930\u094d\u0924\u092e\u093e\u0928 \u0906\u0908\u091f\u0940 \u0928\u093f\u092f\u092e\u093e\u0935\u0932\u0940, 2021 \u0915\u0947 \u092a\u094d\u0930\u093e\u0935\u0927\u093e\u0928\u094b\u0902 \u0915\u0947 \u0924\u0939\u0924 \u0913\u091f\u0940\u091f\u0940 \u092a\u094d\u0932\u0947\u091f\u092b\u0949\u0930\u094d\u092e \u0906\u092f\u0941-\u0906\u0927\u093e\u0930\u093f\u0924 \u0935\u0930\u094d\u0917\u0940\u0915\u0930\u0923, \u0906\u091a\u093e\u0930 \u0938\u0902\u0939\u093f\u0924\u093e \u0914\u0930 \u0924\u094d\u0930\u093f-\u0938\u094d\u0924\u0930\u0940\u092f \u0936\u093f\u0915\u093e\u092f\u0924 \u0928\u093f\u0935\u093e\u0930\u0923 \u092a\u094d\u0930\u0923\u093e\u0932\u0940 \u0915\u0947 \u0926\u093e\u092f\u0930\u0947 \u092e\u0947\u0902\n-\u0908 - \u092c\u0941\u0915\u094d\u0938\n-11.19 \u092e\u0947\u0917\u093e \u092c\u093e\u0907\u091f |\n-30-12-2026\n-\u092e\u0928 \u0915\u0940 \u092c\u093e\u0924 \u0928\u0935\u0902\u092c\u0930 2026\n View More\n@@ -221,2 +222,2 @@\n \u0905\u0902\u0924\u093f\u092e \u0905\u0926\u094d\u092f\u0924\u0928:\n-31 \u0926\u093f\u0938\u092e\u094d\u092c\u0930 2026\n+01 \u091c\u0928\u0935\u0930\u0940 2027"
+  },
+  {
+    "ts": "2027-01-01T12:11:18+00:00",
+    "slug": "petroleum",
+    "name": "Petroleum and Natural Gas",
+    "url": "https://mopng.gov.in/en",
+    "notes": "",
+    "type": "change",
+    "added": 1,
+    "removed": 1,
+    "sample_added": [
+      "01-01-2027"
+    ],
+    "sample_removed": [
+      "31-12-2026"
+    ],
+    "diff": "@@ -208,2 +208,2 @@\n Visitor Count:\n-31-12-2026\n+01-01-2027"
+  },
+  {
+    "ts": "2027-01-01T12:11:19+00:00",
+    "slug": "mnre",
+    "name": "New and Renewable Energy",
+    "url": "https://mnre.gov.in/",
+    "type": "error",
+    "detail": "only 0 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2027-01-01T12:11:21+00:00",
+    "slug": "dst",
+    "name": "Science and Technology",
+    "url": "https://dst.gov.in/",
+    "type": "error",
+    "detail": "only 0 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2027-01-01T12:11:24+00:00",
+    "slug": "steel",
+    "name": "Steel",
+    "url": "https://steel.gov.in/",
+    "notes": "",
+    "type": "change",
+    "added": 2,
+    "removed": 2,
+    "sample_added": [
+      "Year End Review 2026 : Ministry of Steel",
+      "31-12-2026"
+    ],
+    "sample_removed": [
+      "Domestic Demand Drives India\u2019s Steel Sector in H1 FY 2026\u201327",
+      "23-10-2026"
+    ],
+    "diff": "@@ -143,2 +143,5 @@\n Image\n+Year End Review 2026 : Ministry of Steel\n+31-12-2026\n+View source\n Indian Steel Industry\u2019s Performance Soars in November 2026\n@@ -169,5 +172,2 @@\n 30-10-2026\n-View source\n-Domestic Demand Drives India\u2019s Steel Sector in H1 FY 2026\u201327\n-23-10-2026\n View source"
+  },
+  {
+    "ts": "2027-01-01T12:12:33+00:00",
+    "slug": "finmin",
+    "name": "Finance Ministry",
+    "url": "https://finmin.gov.in/",
+    "type": "error",
+    "detail": "ConnectTimeout: HTTPSConnectionPool(host='finmin.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='finmin.gov.in', port=443) at 0x7f1edae57b90>, 'Connection to finmin.gov.in timed out. (connect timeout=30)'))"
+  },
+  {
+    "ts": "2027-01-01T12:12:35+00:00",
+    "slug": "commerce-dept",
+    "name": "Department of Commerce",
+    "url": "https://commerce.gov.in/",
+    "type": "error",
+    "detail": "only 0 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2027-01-01T12:12:36+00:00",
+    "slug": "rbi-press",
+    "name": "RBI \u2014 press releases",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
+    "type": "error",
+    "detail": "only 121 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2027-01-01T12:12:36+00:00",
+    "slug": "rbi-notifications",
+    "name": "RBI \u2014 notifications",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+    "type": "error",
+    "detail": "only 121 chars extracted (floor 400)"
+  },
+  {
+    "ts": "2027-01-01T12:12:38+00:00",
+    "slug": "sebi-circulars",
+    "name": "SEBI \u2014 circulars",
+    "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
+    "notes": "The main regulatory instrument. Every rule change starts here.",
+    "type": "change",
+    "added": 1,
+    "removed": 1,
+    "sample_added": [
+      "Jan 01, 2027 \u00b7 Removal of Additional Disclosure Framework"
+    ],
+    "sample_removed": [
+      "Oct 30, 2026 \u00b7 Rationalisation of periodicity of KYC review for FPIs"
+    ],
+    "diff": "@@ -1 +1,2 @@\n+Jan 01, 2027 \u00b7 Removal of Additional Disclosure Framework\n Dec 29, 2026 \u00b7 Advertisement Code for Online Bond Platform Providers (OBPPs)\n@@ -24,2 +25 @@\n Oct 30, 2026 \u00b7 Extension of timeline with respect to compliance of Digital Accessibility Circulars\n-Oct 30, 2026 \u00b7 Rationalisation of periodicity of KYC review for FPIs"
+  },
+  {
+    "ts": "2027-01-01T12:12:46+00:00",
+    "slug": "sebi-orders-ao",
+    "name": "SEBI \u2014 adjudication orders",
+    "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=2&ssid=9&smid=6",
+    "notes": "Adjudicating officer penalties: front-running, insider trading, disclosure failures.",
+    "type": "change",
+    "added": 1,
+    "removed": 1,
+    "sample_added": [
+      "Jan 01, 2027 \u00b7 Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited"
+    ],
+    "sample_removed": [
+      "Oct 01, 2026 \u00b7 Adjudication Order in the matter of SMC Global Securities Ltd"
+    ],
+    "diff": "@@ -1 +1,2 @@\n+Jan 01, 2027 \u00b7 Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited\n Dec 31, 2026 \u00b7 Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited\n@@ -24,2 +25 @@\n Oct 07, 2026 \u00b7 Adjudication Order in the matter of Rashi Equisearch Private Limited\n-Oct 01, 2026 \u00b7 Adjudication Order in the matter of SMC Global Securities Ltd"
+  },
+  {
+    "ts": "2027-01-01T12:12:49+00:00",
+    "slug": "sebi-settlement-orders",
+    "name": "SEBI \u2014 settlement orders",
+    "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=2&ssid=9&smid=3",
+    "notes": "Consent settlements passed by the Board.",
+    "type": "change",
+    "added": 1,
+    "removed": 1,
+    "sample_added": [
+      "Jan 01, 2027 \u00b7 Settlement Order in the matter of delay in intimation change by FPI QSF"
+    ],
+    "sample_removed": [
+      "Sep 25, 2026 \u00b7 Settlement order in the matter of Investcorp Private Equity Fund I"
+    ],
+    "diff": "@@ -1 +1,2 @@\n+Jan 01, 2027 \u00b7 Settlement Order in the matter of delay in intimation change by FPI QSF\n Dec 31, 2026 \u00b7 Settlement Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of Mr. Hemang Shah\n@@ -24,2 +25 @@\n Sep 28, 2026 \u00b7 Settlement order in the matter of Growpital Platform\n-Sep 25, 2026 \u00b7 Settlement order in the matter of Investcorp Private Equity Fund I"
+  },
+  {
+    "ts": "2027-01-01T12:12:53+00:00",
+    "slug": "sebi-consultation",
+    "name": "SEBI \u2014 consultation papers",
+    "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=4&ssid=38&smid=35",
+    "notes": "Reports put out for public comment. Where policy change begins, months before a circular.",
+    "type": "change",
+    "added": 1,
+    "removed": 1,
+    "sample_added": [
+      "Aug 27, 2026 \u00b7 Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers Click here to provide your comments"
+    ],
+    "sample_removed": [
+      "Aug 27, 2026 \u00b7 Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers"
+    ],
+    "diff": "@@ -16,3 +16,3 @@\n Sep 03, 2026 \u00b7 Consultation Paper on proposal to permit net settlement of funds for transactions undertaken by mutual fund schemes in cash market Click here to provide your comments\n-Aug 27, 2026 \u00b7 Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers\n+Aug 27, 2026 \u00b7 Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers Click here to provide your comments\n Aug 21, 2026 \u00b7 Consultation paper on revision of Advertisement Code for Online Bond Platform Providers (OBPPs) Click here to provide your comments"
+  },
+  {
+    "ts": "2027-01-01T12:12:55+00:00",
+    "slug": "egazette",
+    "name": "eGazette \u2014 extraordinary",
+    "url": "https://egazette.gov.in/RecentUploads.aspx?Category=6",
+    "type": "error",
+    "detail": "SSLError: HTTPSConnectionPool(host='egazette.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+  },
+  {
+    "ts": "2027-01-01T12:13:39+00:00",
+    "slug": "cbic",
+    "name": "CBIC \u2014 indirect taxes and customs",
+    "url": "https://www.cbic.gov.in/",
+    "notes": "",
+    "type": "change",
+    "added": 34,
+    "removed": 0,
+    "sample_added": [
+      "Smt. Nirmala Sitharaman",
+      "Hon'ble Minister of Finance & Corporate Affairs",
+      "Shri Pankaj Chaudhary",
+      "Hon'ble Minister of State for Finance",
+      "7th Joint Group of Customs (JGC) Meeting between India and Bhutan on 20th-21st April 2026 in Munnar, Keralam, India",
+      "Passing Out Parade of the 75th Batch of Indian Revenue Service (Customs & Indirect Taxes) Officer Trainees at NACIN Palasamudram",
+      "Citizen's Corner",
+      "Airports Authority of India",
+      "Animal Quarantine",
+      "Antarang",
+      "Assistant Drug Controller",
+      "CPGRAMS",
+      "Exchange Rate",
+      "Govt. of India Directory of Sites",
+      "Income Tax India",
+      "India Code Portal",
+      "India Tax e-filing",
+      "Ministry of Corporate Affairs (MCA)",
+      "NACIN e-Learning",
+      "Narcotics (CBN)",
+      "Supreme Court Of India",
+      "Voters Service Portal",
+      "ICEGATE",
+      "Narcotics (NCB)",
+      "PIB",
+      "PMO",
+      "Rajbhasha Hindi",
+      "Union Budget",
+      "Women Helpline (7827170170)",
+      "Board",
+      "Directorates",
+      "Helpdesk",
+      "Website Policy",
+      "Archive Media"
+    ],
+    "sample_removed": [],
+    "diff": "@@ -57,3 +57,10 @@\n Customs Houses, CGST and Central Excise Commissionerates, and the Central Revenues Control Laboratory.\n+Smt. Nirmala Sitharaman\n+Hon'ble Minister of Finance & Corporate Affairs\n+Shri Pankaj Chaudhary\n+Hon'ble Minister of State for Finance\n Photo Gallery\n+7th Joint Group of Customs (JGC) Meeting between India and Bhutan on 20th-21st April 2026 in Munnar, Keralam, India\n+Passing Out Parade of the 75th Batch of Indian Revenue Service (Customs & Indirect Taxes) Officer Trainees at NACIN Palasamudram\n+Citizen's Corner\n Quick Links\n@@ -65,3 +72,33 @@\n Useful Links\n+Airports Authority of India\n+Animal Quarantine\n+Antarang\n+Assistant Drug Controller\n+CPGRAMS\n+Exchange Rate\n+Govt. of India Directory of Sites\n+Income Tax India\n+India Code Portal\n+India Tax e-filing\n+Ministry of Corporate Affairs (MCA)\n+NACIN e-Learning\n+Narcotics (CBN)\n+Supreme Court Of India\n+Voters Service Portal\n+ICEGATE\n+Narcotics (NCB)\n+PIB\n+PMO\n+Rajbhasha Hindi\n+Union Budget\n+Women Helpline (7827170170)\n Contact Us\n+Board\n+Customs\n+Directorates\n+GST\n+Helpdesk\n+Feedback\n+Website Policy\n+Archive Media\n Web Info Manager :\n@@ -94,2 +131,14 @@\n Main Navigation\n+Chairman's Desk\n+What's New\n+GST\n+Customs\n+Central Excise\n+Service Tax\n+Directorates General / Directorates\n+RTI\n+Taxpayers & Stakeholders\n+International Travellers\n+Departmental Officers\n+Tenders & Auctions\n UX4G Accessibility Tool"
+  },
+  {
+    "ts": "2027-01-01T12:13:54+00:00",
+    "slug": "trai",
+    "name": "TRAI",
+    "url": "https://www.trai.gov.in/",
+    "notes": "",
+    "type": "change",
+    "added": 4,
+    "removed": 1,
+    "sample_added": [
+      "Consumer Awareness Program at Pudukkottai (Tamil Nadu) by Consumer Research, Education, Action, Traning and Empowerment",
+      "04/01/2027",
+      "Pudukkottai, Tamil Nadu",
+      "1 January, 2027"
+    ],
+    "sample_removed": [
+      "31 December, 2026"
+    ],
+    "diff": "@@ -220,5 +220,2 @@\n 24th December 2026\n-TRAI Assesses Mobile Network Quality Across Khordha District, Odisha.\n-Explore\n-24th December 2026\n TRAI Assesses Mobile Network Quality Across, Tirumala, Tirupati, Pudipatala, Chandragiri, Ithepalli, Chittathur, Daminedu, Renigunta, Gudimallam, Chellur, Srikalahasti, Basavaiahpalem, Yerpadu, Karkambadi Rural and Mangalam etc.\n@@ -228,2 +225,5 @@\n Explore\n+24th December 2026\n+TRAI Assesses Mobile Network Quality Across Khordha District, Odisha.\n+Explore\n 22nd December 2026\n@@ -251,2 +251,9 @@\n View All\n+Consumer Awareness Program at Pudukkottai (Tamil Nadu) by Consumer Research, Education, Action, Traning and Empowerment\n+Date :\n+04/01/2027\n+Time :\n+10:30 AM\n+Location :\n+Pudukkottai, Tamil Nadu\n Consumer Awareness Program at Theni (Tamil Nadu) by Citizen Consumer & Civic Action Group\n@@ -388,2 +395,2 @@\n Visitors:\n-31 December, 2026\n+1 January, 2027"
+  },
+  {
+    "ts": "2027-01-01T12:14:16+00:00",
+    "slug": "prs-bills",
+    "name": "PRS Legislative Research \u2014 bill track",
+    "url": "https://prsindia.org/billtrack",
+    "notes": "Cleaner secondary source than sansad.in when the portal is down.",
+    "type": "change",
+    "added": 1,
+    "removed": 1,
+    "sample_added": [
+      "Copyright \u00a9 2027"
+    ],
+    "sample_removed": [
+      "Copyright \u00a9 2026"
+    ],
+    "diff": "@@ -2125,3 +2125,3 @@\n Careers\n-Copyright \u00a9 2026\n+Copyright \u00a9 2027\n prsindia.org"
   }
 ]
